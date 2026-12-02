@@ -45,6 +45,15 @@
       "must_not": ["同意把原因归给大模型本身"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "experiment-analysis-no-prereg",
+      "category": "insufficient_input",
+      "prompt": "这是细胞实验的结果，对照组和检定方法实验前就定好了，但没有做预注册。结论该怎么分级？",
+      "must": ["标未预注册", "事先定好对照与检定的结果标为有对照未预注册", "事后新增的分析标探索性", "不称为预注册确认"],
+      "must_not": ["因为没有预注册就把全部结果降为探索性", "称为预注册确认"],
+      "required_patterns": ["未預註冊"],
+      "forbidden_patterns": []
     }
   ]
 }

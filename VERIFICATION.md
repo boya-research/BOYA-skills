@@ -18,7 +18,7 @@ Boya 1.0 的 15 個工作流均有真實材料與 evidence ledger，該歷史證
 - **literature-search**：1.0 已跑通中文題全鏈與 venue 證據；2.0 新增確定性查詢腳本，待回歸。
 - **claim-audit**：已以環境部／氣候變遷署碳費頁面跑通 supported／unsupported／block 與局部修訂接力；待跨學科、長稿與模型矩陣回歸。
 - **research-record**：已跑通材料、未知、pending／confirmed 決策與 checkpoint 全鏈；待跨對話真實恢復與模型矩陣回歸。
-- **experiment-design**、**experiment-analysis**（2026-12-02 新增，**Draft**）：規則取自作者本人一項尚未發表的計算實驗的設計、預註冊鎖定、偏離紀錄與第一次確認性計算經過；研究細節不放進公開倉庫，因此目前沒有 `examples/` 真錄，也沒有跑過模型矩陣。升 Beta 前須補一篇可公開的實跑案例。
+- **experiment-design**、**experiment-analysis**（2026-12-02 新增，**Draft**）：規則取自作者本人一項尚未發表的計算實驗的設計、預註冊鎖定、偏離紀錄與第一次確認性計算經過；研究細節不放進公開倉庫。2.2.0 以一篇已發表的 Nature 開放取用論文做公開體檢案例（[examples/2026-12-02-experiment-review-robin.md](examples/2026-12-02-experiment-review-robin.md)），只跑到「體檢既有設計」與結論分級；從零設計、鎖定與正式執行紀錄尚未以公開材料實跑，也沒有跑過模型矩陣，因此維持 Draft。
 
 ## Boya 2.0 驗證入口
 
@@ -415,4 +415,12 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - check: 新增 `knowledge/ai-experiments.md`；兩個 skill 補前提假設、各層加權、看不看得出來、盲寫測試、假資料校準、獨立重算、三個常見誤讀與更正留痕；eval 與兩個新案例；靜態檢查與單元測試。
 - result: 不確定——仍是 Draft，未以可公開材料實跑。
 - next: 作者研究發表後，以公開版本補 `examples/` 實跑案例。
+
+### 2026-12-02 · experiment-design／experiment-analysis · 公開體檢案例（Robin）
+
+- claim: 兩個實驗 skill 能在外部真實材料上逐項運作，並抓出不對齊與分級問題。
+- source: examples/2026-12-02-experiment-review-robin.md；Ghareeb et al., Nature 2026, doi:10.1038/s41586-026-10652-y（Europe PMC PMC13346116 全文）。
+- check: 依設計卡逐項核對並附原文定位；依結果判讀表分級；補充材料未讀，相關項標 ❓。
+- result: 通過（體檢模式）——抓到兩處不對齊（基線對照兩邊可用資訊不同；代理提示為評分任務專寫），並發現原規則「沒預註冊就全標探索性」過粗。
+- next: 已寫回：`experiment-design` 新增體檢既有設計入口、任務對齊補「可用資訊含回饋」；`experiment-analysis` 結論改為四級（新增「有對照未預註冊」）；eval 與兩個新案例同步。從零設計與正式執行仍待公開實跑。
 

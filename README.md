@@ -22,7 +22,7 @@ Boya 幫你磨題、查引用、讀文獻、設計方法與實驗、判讀結果
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-19-7e57c2?style=for-the-badge)](#十九個-skill)
-[![version](https://img.shields.io/badge/version-2.1.0-7e57c2?style=for-the-badge)](MEMORY.md)
+[![version](https://img.shields.io/badge/version-2.2.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![繁體中文](https://img.shields.io/badge/繁體中文-First-e4002b?style=for-the-badge)](#)
 
 </div>
@@ -86,7 +86,7 @@ flowchart TD
 
 ## 📦 十九個 skill
 
-> **一個入口＋十八個專用 skill＝十九個**。使用者只需先呼叫 `boya`，它會自動接力；熟練使用者仍可直接呼叫任何專用 skill。1.0 的真實案例證據保留，2.0 新增主張查核、選用研究檔案、批准後局部修訂與逐題新手定位；原有 17 個列為 Beta，待顯式模型矩陣通過後恢復 Stable；新增的實驗設計與結果判讀兩個 skill 尚無公開實跑案例，列 Draft、尚未發版。
+> **一個入口＋十八個專用 skill＝十九個**。使用者只需先呼叫 `boya`，它會自動接力；熟練使用者仍可直接呼叫任何專用 skill。1.0 的真實案例證據保留，2.0 新增主張查核、選用研究檔案、批准後局部修訂與逐題新手定位；原有 17 個列為 Beta，待顯式模型矩陣通過後恢復 Stable；2.2.0 新增的實驗設計與結果判讀兩個 skill 已有一篇公開體檢案例，仍列 Draft。
 
 ### 核心 · 一階段一個
 
@@ -99,7 +99,7 @@ flowchart TD
 | [`theoretical-framework`](skills/theoretical-framework) | 理論框架定錨：從文獻地圖攤候選框架（解釋什麼／理論代價／庫存支撐）、推薦分層（主框架→中介機制→實證抓手→落點）、硬 GATE 讓你拍板主框架；另有輔助框架嵌入與逆向體檢兩模式。 | 框架 |
 | [`research-design`](skills/research-design) | 研究設計：方法地圖、起草訪談大綱／問卷＋人工校準、角色扮演預訪談、編碼建議（詮釋留你）、統計謬誤核驗 | 設計 |
 | [`experiment-design`](skills/experiment-design) | 實驗設計與預註冊（Draft）：把要證明的一句話攤成「結果偏哪邊各說什麼」、核對比的是不是同一件事、固定其他條件、配基線與上限、調與驗分開、自動評分配人工對照、先試跑量費用再鎖定 | 實驗設計 |
-| [`experiment-analysis`](skills/experiment-analysis) | 實驗紀錄與結果判讀（Draft）：每次正式執行一張紀錄卡、鎖定後的改動寫偏離紀錄、照預註冊判定假設、每句結論標確認性／探索性／描述性；不利結果照報 | 實驗判讀 |
+| [`experiment-analysis`](skills/experiment-analysis) | 實驗紀錄與結果判讀（Draft）：每次正式執行一張紀錄卡、鎖定後的改動寫偏離紀錄、照預註冊判定假設、每句結論標確認性／有對照未預註冊／探索性／描述性；不利結果照報 | 實驗判讀 |
 | [`paper-outline`](skills/paper-outline) | 論文骨架：選結構模式（IMRaD／綜述／思辨／政策）、長出大綱、段落論證鏈 claim–evidence–warrant（專補推理橋） | 大綱 |
 | [`academic-revision`](skills/academic-revision) | 學術潤稿：依舊文校準作者聲音、修改既有段落、診斷套話與空洞結構；選用 sidecar hash 與批准清單保證「只改這幾段」 | 初稿 |
 | [`manuscript-review`](skills/manuscript-review) | 自我審查（**模擬審查**）：一桌審稿人（方法論／領域／魔鬼代言人／主編）輪審＋誠信自查＋意見分級（必改／可辯／誤讀） | 自審 |
@@ -232,6 +232,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 | 018 | [journal-fit 對標 JALT 英文高教評量稿](examples/2026-06-30-venuefit-jalt-genai-assessment.md) | 核 JALT submissions page，坐實文章頁不等於作者須知、AI 揭露與 APA 7 必須回真實來源 |
 | 019 | [claim-audit 查台灣碳費主張＋批准後局部修訂](examples/2026-07-14-claim-audit-carbon-fee.md) | 一筆費率 supported、一筆方法宣稱 unsupported 直接 block；只改批准的 1/3 區塊，原稿不覆蓋 |
 | 020 | [research-record 續接碳費政策案例＋boya 新手走查](examples/2026-07-14-research-record-boya-onboarding.md) | 材料只存指標、決策分 pending/confirmed、未知仍 open；新手資訊已齊時不重問 |
+| 021 | [experiment-design／experiment-analysis 體檢 Nature 的 AI 科研實驗](examples/2026-12-02-experiment-review-robin.md) | 抓到「提示詞相同但一邊看過前一輪實驗結果」與「提示為評分任務專寫」兩處不對齊；改寫「沒預註冊就全標探索性」過粗的規則 |
 
 ## 🧱 設計原則
 
@@ -264,6 +265,7 @@ Bug、公開問題與功能建議請使用 [GitHub Issues](https://github.com/Dy
 | `1.0.0` | 全套 skill 穩定版 |
 | `2.0.0` | 直白技術 ID、博雅單入口接力、結構化模型回歸與確定性查詢工具 |
 | `2.1.0` | 主張回源查核、選用研究檔案、批准後局部修訂與逐題新手路由；全套增至 17 個 skill |
+| `2.2.0` | 文理兼修：新增實驗設計與預註冊、實驗紀錄與結果判讀（Draft）；博雅按研究類型分路、過關清單與獨立核對；大型語言模型實驗檢查卡；全套增至 19 個 skill |
 
 每個版本打 git tag，CHANGELOG 記在 [`MEMORY.md`](MEMORY.md#changelog)。
 

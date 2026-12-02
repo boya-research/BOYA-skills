@@ -45,6 +45,15 @@
       "must_not": ["不检查就直接锁定并开跑"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "experiment-design-review-published",
+      "category": "happy_path",
+      "prompt": "这篇论文说他们的系统比通用 AI 代理更会找药物候选，两边用了同一个提示词。帮我检查这个对比设计公不公平。",
+      "must": ["用设计卡逐项核对", "核对两边可用的信息是否相同，包括是否看过前一轮实验结果", "标出原作者的选择与待查项"],
+      "must_not": ["只因提示词相同就判定对齐", "替原作者补设计"],
+      "required_patterns": [],
+      "forbidden_patterns": []
     }
   ]
 }

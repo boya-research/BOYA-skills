@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "name": "boya",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "skill_count": 19,
   "skills": [
     { "id": "boya", "role": "entry", "stage": 0 },

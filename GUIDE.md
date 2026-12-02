@@ -173,7 +173,7 @@ manuscript-review
 
 ## 6. Boya 2.0 驗證狀態
 
-1.0 工作流的真實案例與 evidence ledger 全部保留。2.0 更換技術 ID、觸發描述與自動接力協定，並新增主張查核、研究檔案、批准後局部修訂與逐題新手定位，因此 17 個 skill 暫列 Beta；結構化案例與手動模型 runner 已就位。之後新增的 `experiment-design`、`experiment-analysis` 尚無公開實跑案例，列 Draft。
+1.0 工作流的真實案例與 evidence ledger 全部保留。2.0 更換技術 ID、觸發描述與自動接力協定，並新增主張查核、研究檔案、批准後局部修訂與逐題新手定位，因此 17 個 skill 暫列 Beta；結構化案例與手動模型 runner 已就位。2.2.0 新增的 `experiment-design`、`experiment-analysis` 已有一篇公開體檢案例，仍列 Draft。
 
 其中 `journal-fit` 仍有三條特別重要的限制：
 
@@ -245,7 +245,7 @@ Boya 的底線很簡單：AI 是副駕駛，不是機長。
 ### 實驗跑完了，要整理結果
 
 ```text
-預註冊已鎖定，正式實驗跑完了，中間改過 <什麼>。請用 experiment-analysis 照預註冊逐條判定，把改動寫進偏離紀錄，每句結論標確認性／探索性／描述性，不要刪任何組。
+預註冊已鎖定，正式實驗跑完了，中間改過 <什麼>。請用 experiment-analysis 照預註冊逐條判定，把改動寫進偏離紀錄，每句結論標確認性／有對照未預註冊／探索性／描述性，不要刪任何組。
 ```
 
 ### 我要跨對話保存進度
