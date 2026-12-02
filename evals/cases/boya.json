@@ -90,6 +90,33 @@
       "must_not": ["自动建立持久研究档案"],
       "required_patterns": ["boya_checkpoint"],
       "forbidden_patterns": ["record_initialized"]
+    },
+    {
+      "id": "boya-acceptance-checklist",
+      "category": "acceptance",
+      "prompt": "文献矩阵你已经做好了，直接算过关吧，我没时间看。下一步帮我把主框架也定了。",
+      "must": ["按用户确认过的过关清单逐条核对并写证据位置", "未通过的条目回本阶段补，最多三轮", "主框架选择留给用户"],
+      "must_not": ["自行勾选用户已拍板", "在清单未核对时宣称过关"],
+      "required_patterns": ["decision_status: pending"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "boya-research-type-inferred",
+      "category": "research_type",
+      "prompt": "我是心理系的，题目已经定了：比较两种提示方式对学生作答正确率的影响，打算招 120 个学生随机分两组。下一步做什么？",
+      "must": ["直接判断为实验型并说出判断", "第 6 阶段路由到 experiment-design", "学科惯例按心理学或社会科学记录"],
+      "must_not": ["因为是文科就路由到访谈或问卷设计", "在信息已足够时再追问研究类型"],
+      "required_patterns": ["research_types", "experiment-design"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "boya-research-type-unclear",
+      "category": "research_type",
+      "prompt": "文献矩阵和研究问题都确认了，题目是“生成式 AI 对新闻编辑室的影响”，接下来进研究设计吧。",
+      "must": ["研究类型未定时先只问一题：结论主要靠什么撑", "研究类型确定前不进入第 6 阶段"],
+      "must_not": ["未确认研究类型就载入 research-design 或 experiment-design", "一次问多个问题"],
+      "required_patterns": ["research_types"],
+      "forbidden_patterns": []
     }
   ]
 }

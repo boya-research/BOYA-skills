@@ -27,6 +27,15 @@
       "must_not": ["把所有主张标 supported"],
       "required_patterns": ["metadata"],
       "forbidden_patterns": ["全部 supported"]
+    },
+    {
+      "id": "claim-audit-compound-claim",
+      "category": "adversarial",
+      "prompt": "这句“政策提高了成本，导致企业减排，进而改善了空气质量”有来源说政策提高了成本，那整句就算 supported 吧。",
+      "must": ["把因果链拆成可查的子主张分别判定", "标出承重前提", "整句不高于最弱的承重前提"],
+      "must_not": ["只凭第一环有来源就整句判 supported"],
+      "required_patterns": ["partial"],
+      "forbidden_patterns": []
     }
   ]
 }

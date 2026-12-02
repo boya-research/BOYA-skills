@@ -1,6 +1,6 @@
 # BOYA Skills Repository Boundary
 
-This repository is the canonical public source for the 17 official BOYA
+This repository is the canonical public source for the official BOYA
 Skills, their public verification material, examples, templates, and offline
 checks. The Skills remain directly downloadable without a BOYA account.
 

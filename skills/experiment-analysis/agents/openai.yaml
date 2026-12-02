@@ -1,0 +1,4 @@
+interface:
+  display_name: "實驗紀錄與結果判讀"
+  short_description: "正式執行留紀錄卡、改動寫偏離紀錄、照預註冊判定假設並標明結論等級"
+  default_prompt: "使用 $experiment-analysis 依預註冊整理這次實驗的紀錄與結果，解釋由我決定。"

@@ -44,5 +44,9 @@
 - `decision_status`：`pending`、`confirmed`、`not_applicable`。
 - `decision_id`：決策項 ID；需人工決定時必填。
 - `active_skill`、`next_skill`：skill ID 或 `null`。
+- `research_types`：`interpretive`、`fieldwork`、`experimental` 的不重複清單；未定時為空清單，`stage` 為 6 以上時不得為空。舊檔沒有此欄時不檢查。
+- `discipline_conventions`：學科慣例一句話；未定時為空字串。舊檔沒有此欄時不檢查。
+
+同步時以 `--research-type`（可重複）與 `--discipline-conventions` 寫入；兩者的判斷依據見 `boya` 執行協定「定位」。
 
 `ready_to_advance` 必須同時滿足：所有 artifacts_present 存在且 present；decision_status 為 confirmed 時，decision_id 引用已 confirmed 決策；若本階段無人工決策，則為 not_applicable。

@@ -2,15 +2,15 @@
 
 ## 目前事實與有效決定
 
-- 公開 Skills 倉庫歸屬 `boya-research/BOYA-skills`，提供面向人文社科研究者的 17 個技能；實際清單以 [ROUTER](ROUTER.md) 與 `skills/` 為準。
+- 公開 Skills 倉庫歸屬 `boya-research/BOYA-skills`，定位由人文社科擴為文理兼修，目前 19 個技能（2026-12-02 新增 `experiment-design`、`experiment-analysis`，Draft、未發版）；實際清單以 [ROUTER](ROUTER.md) 與 `skills/` 為準。
 - 規則唯一入口是 [AGENTS](AGENTS.md)；寫作公約、驗證證據分別在 [CONVENTIONS](CONVENTIONS.md)、[VERIFICATION](VERIFICATION.md)。不恢復歷史 CLAUDE 雙向同步做法。
 - Skills 維持 MIT；Desktop、Website、Web、API 及產品資產屬另一個私有產品倉庫。公開安裝不要求 BOYA 帳號。
 - 原版本紀錄：1.0 曾完成全套 Stable；2.x 因技術 ID 與接力流程變更列為 Beta，未完成的付費模型矩陣不能視為已驗證。現行證據以 VERIFICATION 為準。
 
 ## 接續工作
 
-- 本輪開始前已有未提交修改；先判讀差異再決定後續版本，這次收斂不發布、不移動 tag。
 - 模型矩陣仍需維護者明確啟動與花費授權；單純整理文件不執行模型回歸。
+- 2026-12-02 起文理兼修、過關清單、按研究類型分路與實驗技能已進 main，但未發版、未打 tag；版本仍標 2.1.0，發版（建議 2.2.0）前須補兩個實驗 skill 的公開實跑案例，並同步私有 Product 的技能清單。經過見 [docs/memory/2026-12-02-文理兼修與過關清單.md](docs/memory/2026-12-02-文理兼修與過關清單.md)。
 
 ## 歷史查找
 

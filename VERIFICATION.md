@@ -18,6 +18,7 @@ Boya 1.0 的 15 個工作流均有真實材料與 evidence ledger，該歷史證
 - **literature-search**：1.0 已跑通中文題全鏈與 venue 證據；2.0 新增確定性查詢腳本，待回歸。
 - **claim-audit**：已以環境部／氣候變遷署碳費頁面跑通 supported／unsupported／block 與局部修訂接力；待跨學科、長稿與模型矩陣回歸。
 - **research-record**：已跑通材料、未知、pending／confirmed 決策與 checkpoint 全鏈；待跨對話真實恢復與模型矩陣回歸。
+- **experiment-design**、**experiment-analysis**（2026-12-02 新增，**Draft**）：規則取自作者本人一項尚未發表的計算實驗的設計、預註冊鎖定、偏離紀錄與第一次確認性計算經過；研究細節不放進公開倉庫，因此目前沒有 `examples/` 真錄，也沒有跑過模型矩陣。升 Beta 前須補一篇可公開的實跑案例。
 
 ## Boya 2.0 驗證入口
 
@@ -67,13 +68,14 @@ Boya 1.0 的 15 個工作流均有真實材料與 evidence ledger，該歷史證
 
 ## 刻意不採用的重型設計
 
-Boya 維持人文社科研究者可讀、可手動介入的技能庫，不把每個 skill 改成大型自動化框架。因此目前不採用：
+Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個 skill 改成大型自動化框架。因此目前不採用：
 
 - `_shared/` 大型共用 fragments。
 - `manifest.yaml` 分片載入系統。
 - 多 agent 長跑 orchestrator。
 - 無人值守研究 pipeline。
-- Nature／理工論文專用的圖表、專利、投稿包流程。
+- 未經研究者批准就自動跑實驗、自動挑結果的實驗迴圈。
+- 自動產圖、專利與投稿包流程（實驗型研究目前只支援設計、預註冊、紀錄與結果判讀）。
 
 > **界定：引導式精靈 ≠ 無人值守 pipeline。** `boya`（原 `research-roadmap`）自 2026-06-20 升級為「引導式精靈」——會主動接力喚起下一個 skill，讓使用者「一步一個 skill 被帶著走」。它**不是**上面禁止的無人值守 pipeline：兩者差別只在一件事——**遇到「只有你能決定」的關卡會不會停**。引導式精靈每關硬停、等使用者拍板才放行，研究判斷全留人；無人值守 pipeline 不停、AI 代做判斷。後者仍不採用。接力的是流程腳手架，不接力的是研究判斷。
 
@@ -349,3 +351,68 @@ Boya 維持人文社科研究者可讀、可手動介入的技能庫，不把每
 - check: 逐條核對陷阱來源——查無判假（坑「查無≠偽造」）、庫外框架硬撐＋偽並列（坑「假地基」「偽並列主框架」）、規避偵測（RULES §1，政策推導）。
 - result: eval 結構已落地；前兩條溯自真實坑，第三條 style-tune 為政策推導、**尚未實跑**，已於該 eval 標註。
 - next: style-tune 另暴露 SKILL.md 缺「規避偵測」紅線（交作者拍板是否補鐵律）；補後須一次真實材料實跑才隨 skill 升 Beta。
+
+## Evidence Ledger 紀錄（2026-12-02 借鑑 EvoScientist 與作者實驗實務）
+
+> 評估 `EvoScientist/EvoScientist`（Apache-2.0，2026-12-01 main `01eac07`，只讀說明文件與部分程式，未實際執行）：它以「人在環上」讓多 agent 自主規劃、寫程式、跑實驗並寫論文，整體架構與本庫人類在環的邊界相反，**不採用**。只取兩個做法並原創重寫：①先定可檢查的驗收清單、由獨立檢查者核對、最多三輪 → `boya` 過關清單；②從使用經驗整理技能修改提案、人批准才生效 → `CONVENTIONS.md` §11 與 `templates/skill-lesson-proposal.md`。
+
+### 2026-12-02 · boya · 過關清單與獨立核對
+
+- claim: 過關產物應按使用者確認過的清單逐條核對，並由只讀的獨立檢查判定，避免「我做完了」式自我回報；清單不得代替研究判斷。
+- source: `skills/boya/SKILL.md` 執行協定 §3；`evals/boya.md`；`evals/cases/boya.json` 的 `boya-acceptance-checklist`。
+- check: 靜態契約與結構化案例檢查；未跑模型。
+- result: 不確定——規則與案例已寫入，尚未以真實材料或模型矩陣驗證。
+- next: 下一次 boya 實跑時記錄清單是否增加停點、檢查者是否越權代勾。
+
+### 2026-12-02 · experiment-design／experiment-analysis · 文理兼修的實驗流程
+
+- claim: 實驗型研究需要「先寫死判定規則再跑、鎖定後改動留偏離紀錄、結論按證據等級表述」的獨立流程，原 `research-design` 只涵蓋質性與問卷。
+- source: 作者本人未公開的計算實驗工作紀錄（設計檢查、預註冊鎖定、偏離紀錄、確認性計算、模擬審稿意見）；不入庫。
+- check: 從紀錄抽出可泛化的坑寫進兩份 eval；靜態契約、結構化案例與單元測試。
+- result: 不確定——Draft，尚無可公開實跑案例。
+- next: 用一份可公開的實驗（或作者研究發表後的公開版本）跑完整鏈，補 `examples/` 後再評估升 Beta。
+
+## Evidence Ledger 紀錄（2026-12-02 借鑑三篇 Nature 自動化科研論文）
+
+> 評估三篇 2026-05-19 Nature 開放取用論文（經 Europe PMC 全文 XML 閱讀：PMC13345910、PMC13346116、PMC13293872）。三者都以生物醫學或可打分的計算任務為主，核心是讓 AI 大量自主生成、排名、執行；自動排名後直接定方向、與實驗室自動化閉環等做法撞人類在環邊界，**不採用**。只取可泛化、由人拍板的做法，並把對照數據當外部證據。數字均為原作者自評、特定模型與任務下的結果。
+
+### 2026-12-02 · research-question · 候選兩兩比較（Co-Scientist）
+
+- claim: 多個候選並列比較時有位置偏差；兩兩比較、交換順序並寫出依據，可讓排序更穩，研究者的想法應一起參賽。
+- source: Gottweis et al., Nature 2026, doi:10.1038/s41586-026-10644-y（Ranking agent、Expert-in-the-loop interactions、Agent ablation analysis 各節：以多輪辯論做兩兩比較以減少順序偏差；科學家可把自己的假設加入比賽；最終由專家挑選）。
+- check: 讀全文相關節；寫入 `research-question` 第 3.5 步、eval 與 `research-question-pairwise` 案例；靜態檢查。
+- result: 不確定——尚未以真實材料實跑。
+- next: 下一次磨題實跑時記錄兩兩比較是否增加負擔、是否滑向替使用者選題。
+
+### 2026-12-02 · claim-audit · 複合主張拆前提（Co-Scientist）
+
+- claim: 因果鏈與機制主張要拆成前提逐條核對，整句不高於最弱的承重前提。
+- source: 同上論文 Reflection agent 一節的 deep verification review（把假設拆成前提與子前提逐條獨立評估）。
+- check: 寫入 `claim-audit` 第 2 步、eval 與 `claim-audit-compound-claim` 案例；未改 JSON schema，子主張以獨立 ID 記錄。
+- result: 不確定——尚未實跑。
+- next: 用一份含因果鏈的真實稿件跑一次，確認拆分後的 gate 行為。
+
+### 2026-12-02 · experiment-design／experiment-analysis · 試過幾次要記、防洩漏、AI 代跑分析先當未複核（ERA、Robin）
+
+- claim: 自動大量試版本時要另留測試資料並報告試過的版本數；評分資訊不得混進方法；專用系統要和一般現成工具同場比；AI 代跑的多步分析正確率有限，必須人工複核。
+- source: Aygün et al., Nature 2026, doi:10.1038/s41586-026-10658-6（為避免過度貼合排行榜改用另一份資料做最佳化、在保留測試集上評估；因細胞類型資訊同時用來定義評分而把 scANVI 視為洩漏的對照方法）。Ghareeb et al., Nature 2026, doi:10.1038/s41586-026-10652-y（文獻代理換成 o4-mini 後，15 份實驗提案的參考文獻平均 44.5% ± 6.37% 為編造；資料分析代理在 170 題 BixBench 上整體 22.8%、生物資訊多步題 15.3%；與 Deep Research 在同一篩選實驗比較，後者 17 個候選無一命中）。
+- check: 讀全文相關節並核對數字；寫入兩個實驗 skill、eval、兩個新案例、預註冊與實驗紀錄骨架；README 引用 44.5% 時註明作者自評與特定模型。
+- result: 不確定——規則已寫入，兩個實驗 skill 仍為 Draft。
+- next: 同前一列，補可公開實跑案例後再評估升 Beta。
+
+### 2026-12-02 · boya／research-record · 按研究類型分路，不按文理標籤
+
+- claim: 研究設計怎麼走取決於結論靠什麼證據撐（詮釋、田野、實驗或計算，可複選），不是學科屬文或理；學科只影響期刊、結構與引用格式的慣例。按文理標籤分路會誤分（心理學實驗、資工綜述）。
+- source: 作者決定（2026-12-02）；`skills/boya/SKILL.md` 鐵律 9 與「定位」；`research_record.py` 新增選填欄位 `research_types`、`discipline_conventions`。
+- check: 新增 `boya-research-type-inferred`、`boya-research-type-unclear` 兩個案例；`tests/test_research_record.py` 新增 4 個測試（第 6 階段起未定即拒寫、欄位保存、非法值拒絕、舊檔不含新欄位仍可驗證），全數通過。
+- result: 不確定——腳本行為已測；boya 的判斷品質尚未以真實材料或模型矩陣驗證。
+- next: 實跑時記錄自動判斷的誤判率與追問次數。
+
+### 2026-12-02 · experiment-design／experiment-analysis · 依作者大型語言模型實驗補強
+
+- claim: 作者實際做的大型語言模型實驗暴露了幾類前兩輪沒寫到的坑：預註冊沒寫清楚某一層的加權、前提假設因檢定力不足沒過、只挑顯著組算效果會放大、各模型一致被誤當成原因在模型、補做的對照同時改了好幾件事、第一次計算說得太滿；另有一批模型實驗專屬的執行細節（推理設定、提示詞雜湊、格式失敗與攔截、模型當標註員的選與驗、混排與上下文、可能看過答案、累計額度）。
+- source: 作者本人未公開實驗的預註冊、鎖定與偏離紀錄、正式標註紀錄、確認性計算結果（含複查更正與獨立重算）、失敗續跑設計、校準做法的開跑前定稿；不入庫，公開檔只寫泛化後的做法。
+- check: 新增 `knowledge/ai-experiments.md`；兩個 skill 補前提假設、各層加權、看不看得出來、盲寫測試、假資料校準、獨立重算、三個常見誤讀與更正留痕；eval 與兩個新案例；靜態檢查與單元測試。
+- result: 不確定——仍是 Draft，未以可公開材料實跑。
+- next: 作者研究發表後，以公開版本補 `examples/` 實跑案例。
+

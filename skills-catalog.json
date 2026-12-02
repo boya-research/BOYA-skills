@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "boya",
   "version": "2.1.0",
-  "skillCount": 17,
+  "skillCount": 19,
   "skills": [
     {
       "id": "boya",
@@ -67,6 +67,22 @@
       "displayName": "研究設計",
       "shortDescription": "依研究問題規劃方法、資料、工具、分析與研究倫理，交回方法選擇",
       "defaultPrompt": "使用 $research-design 為我的研究問題提出研究設計方案，方法選擇由我決定。"
+    },
+    {
+      "id": "experiment-design",
+      "role": "workflow",
+      "stage": 6,
+      "displayName": "實驗設計與預註冊",
+      "shortDescription": "把要證明的一句話設計成任務對齊、有基線、可重跑並在開跑前鎖定的實驗方案",
+      "defaultPrompt": "使用 $experiment-design 幫我把這個想法設計成可鎖定的實驗方案，假設、指標與預算由我決定。"
+    },
+    {
+      "id": "experiment-analysis",
+      "role": "workflow",
+      "stage": 6,
+      "displayName": "實驗紀錄與結果判讀",
+      "shortDescription": "正式執行留紀錄卡、改動寫偏離紀錄、照預註冊判定假設並標明結論等級",
+      "defaultPrompt": "使用 $experiment-analysis 依預註冊整理這次實驗的紀錄與結果，解釋由我決定。"
     },
     {
       "id": "paper-outline",

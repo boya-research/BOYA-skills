@@ -1,0 +1,4 @@
+interface:
+  display_name: "實驗設計與預註冊"
+  short_description: "把要證明的一句話設計成任務對齊、有基線、可重跑並在開跑前鎖定的實驗方案"
+  default_prompt: "使用 $experiment-design 幫我把這個想法設計成可鎖定的實驗方案，假設、指標與預算由我決定。"

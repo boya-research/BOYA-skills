@@ -35,6 +35,8 @@ python3 scripts/claim_audit.py init manuscript.md --output claim-audit.json --do
 
 優先抽出數字、類別、趨勢、比較、因果、方法與核心解釋，每筆保留原句與文稿位置。當使用者要求全文查核，列完整編號清單後分批，不抽樣。
 
+**複合主張先拆前提。** 「A 導致 B，進而 C」這類因果鏈、機制或多段推論，拆成各自可查的子主張（例：`C-003a`、`C-003b`、`C-003c`，位置都指回原句），標出哪幾條是承重前提，再逐條回源。整句的判定最多只能和最弱的承重前提一樣強：只有第一環有來源時，整句不得標 `supported`。
+
 ### 第 3 步：回到原文
 
 對每筆主張找指定來源的對應位置。先寫入 source pointer、locator、access level、查證日期與短摘錄，再做判定。完整判定表見 [references/verdicts.md](references/verdicts.md)。

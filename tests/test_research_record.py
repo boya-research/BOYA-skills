@@ -178,5 +178,68 @@ class ResearchRecordTests(unittest.TestCase):
         self.assertEqual(data["artifacts"], [])
 
 
+    def sync_design_stage(self, *extra):
+        self.add_artifact()
+        return run(
+            "sync-checkpoint",
+            self.record,
+            "--stage",
+            "6",
+            "--status",
+            "running",
+            "--artifact-id",
+            "A1",
+            "--decision-status",
+            "not_applicable",
+            "--active-skill",
+            "experiment-design",
+            *extra,
+        )
+
+    def test_design_stage_requires_research_type(self):
+        result = self.sync_design_stage()
+        self.assertEqual(result.returncode, 2)
+        self.assertIn("research_types", result.stdout)
+        data = json.loads(self.record.read_text(encoding="utf-8"))
+        self.assertIsNone(data["checkpoint"])
+
+    def test_research_type_and_conventions_are_saved(self):
+        result = self.sync_design_stage(
+            "--research-type",
+            "experimental",
+            "--research-type",
+            "fieldwork",
+            "--discipline-conventions",
+            "心理學：APA",
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        data = json.loads(self.record.read_text(encoding="utf-8"))
+        self.assertEqual(data["checkpoint"]["research_types"], ["experimental", "fieldwork"])
+        self.assertEqual(data["checkpoint"]["discipline_conventions"], "心理學：APA")
+
+    def test_unknown_research_type_is_rejected(self):
+        result = self.sync_design_stage("--research-type", "science")
+        self.assertNotEqual(result.returncode, 0)
+        data = json.loads(self.record.read_text(encoding="utf-8"))
+        self.assertIsNone(data["checkpoint"])
+
+    def test_legacy_checkpoint_without_labels_still_validates(self):
+        self.add_artifact()
+        data = json.loads(self.record.read_text(encoding="utf-8"))
+        data["checkpoint"] = {
+            "stage": 7,
+            "status": "running",
+            "artifacts_present": ["A1"],
+            "decision_required": "",
+            "decision_status": "not_applicable",
+            "decision_id": None,
+            "active_skill": "paper-outline",
+            "next_skill": None,
+        }
+        self.record.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+        result = run("validate", self.record)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()

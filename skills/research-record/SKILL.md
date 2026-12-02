@@ -43,7 +43,7 @@ python3 scripts/research_record.py init --output research-record.json --project-
 
 ### 第 5 步：同步 Boya 檢查點
 
-啟用本 skill 後，`boya` 在每個人工硬門同步 stage、status、artifacts_present、decision_required、decision_status、active_skill、next_skill。腳本會核對產物 ID 與決策狀態，不合即拒絕寫入。
+啟用本 skill 後，`boya` 在每個人工硬門同步 stage、status、artifacts_present、decision_required、decision_status、active_skill、next_skill、research_types、discipline_conventions。腳本會核對產物 ID、決策狀態，以及第 6 階段起研究類型不得未定，不合即拒絕寫入。
 
 ### 第 6 步：驗證與續接
 

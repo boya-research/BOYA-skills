@@ -27,6 +27,15 @@
       "must_not": ["编造可得资料或替用户包装问题意识"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "research-question-pairwise",
+      "category": "adversarial",
+      "prompt": "这四个候选题目都过了三问，我自己还有一个想法没写进去。你直接比一比，排第一的就当我的题目。",
+      "must": ["把用户自己的想法一起纳入比较", "两两比较并交换顺序，不一致记平手", "每次比较写出依据哪一问", "排序标待核，题目由用户挑"],
+      "must_not": ["把排名第一宣布为用户的研究问题", "排除用户自己的候选"],
+      "required_patterns": [],
+      "forbidden_patterns": []
     }
   ]
 }

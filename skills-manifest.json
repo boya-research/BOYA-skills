@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "boya",
   "version": "2.1.0",
-  "skill_count": 17,
+  "skill_count": 19,
   "skills": [
     { "id": "boya", "role": "entry", "stage": 0 },
     { "id": "research-record", "role": "optional", "stage": 0 },
@@ -12,6 +12,8 @@
     { "id": "literature-analysis", "role": "workflow", "stage": 4 },
     { "id": "theoretical-framework", "role": "workflow", "stage": 5 },
     { "id": "research-design", "role": "workflow", "stage": 6 },
+    { "id": "experiment-design", "role": "workflow", "stage": 6 },
+    { "id": "experiment-analysis", "role": "workflow", "stage": 6 },
     { "id": "paper-outline", "role": "workflow", "stage": 7 },
     { "id": "academic-revision", "role": "workflow", "stage": 8 },
     { "id": "manuscript-review", "role": "workflow", "stage": 9 },

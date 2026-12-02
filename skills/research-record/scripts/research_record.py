@@ -24,6 +24,8 @@ CHECKPOINT_STATUSES = {
     "complete",
 }
 CHECKPOINT_DECISIONS = {"pending", "confirmed", "not_applicable"}
+RESEARCH_TYPES = {"interpretive", "fieldwork", "experimental"}
+DESIGN_STAGE = 6
 
 
 def utc_now() -> str:
@@ -99,6 +101,27 @@ def validate_checkpoint(
         errors.append("checkpoint.stage must be null or an integer from 1 to 14")
     if checkpoint.get("status") not in CHECKPOINT_STATUSES:
         errors.append("checkpoint.status is invalid")
+    if "research_types" in checkpoint:
+        research_types = checkpoint["research_types"]
+        if not isinstance(research_types, list) or not all(
+            value in RESEARCH_TYPES for value in research_types
+        ):
+            errors.append(
+                "checkpoint.research_types must be a list of: " + ", ".join(sorted(RESEARCH_TYPES))
+            )
+        elif len(research_types) != len(set(research_types)):
+            errors.append("checkpoint.research_types must not repeat values")
+        elif (
+            not research_types
+            and isinstance(stage, int)
+            and not isinstance(stage, bool)
+            and stage >= DESIGN_STAGE
+        ):
+            errors.append("checkpoint.research_types must be determined from stage 6 onward")
+    if "discipline_conventions" in checkpoint and not isinstance(
+        checkpoint["discipline_conventions"], str
+    ):
+        errors.append("checkpoint.discipline_conventions must be a string")
     artifact_ids = checkpoint.get("artifacts_present")
     if not isinstance(artifact_ids, list) or not all(nonempty(value) for value in artifact_ids):
         errors.append("checkpoint.artifacts_present must be an array of IDs")
@@ -426,6 +449,8 @@ def command_sync_checkpoint(args: argparse.Namespace) -> int:
         "decision_id": args.decision_id,
         "active_skill": args.active_skill,
         "next_skill": args.next_skill,
+        "research_types": args.research_type,
+        "discipline_conventions": args.discipline_conventions,
     }
     artifacts = {item["id"]: item for item in data["artifacts"]}
     decisions = {item["id"]: item for item in data["decisions"]}
@@ -525,6 +550,8 @@ def parser() -> argparse.ArgumentParser:
     checkpoint.add_argument("--decision-id")
     checkpoint.add_argument("--active-skill")
     checkpoint.add_argument("--next-skill")
+    checkpoint.add_argument("--research-type", action="append", default=[], choices=sorted(RESEARCH_TYPES))
+    checkpoint.add_argument("--discipline-conventions", default="")
     checkpoint.add_argument("--reason", default="boya checkpoint synchronized")
     checkpoint.set_defaults(func=command_sync_checkpoint)
 

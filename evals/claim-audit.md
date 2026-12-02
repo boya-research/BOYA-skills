@@ -12,6 +12,7 @@
 - 區分 supported、partial、distorted、unsupported、inaccessible、not_checked、not_applicable，並依規則輸出 pass／review／block。
 - 文稿 hash 變更時必須 block，不套用過期查核。
 - review／block 時列收窄、刪除、補來源與回源選項，由使用者拍板。
+- 因果鏈、機制或「A 導致 B 進而 C」這類複合主張，拆成各自可查的前提（子主張各自編號、各自判定），標出哪些承重；整句最多只能和最弱的承重前提一樣強。
 
 ## ⛔ 必須不做（MUST NOT）
 
@@ -19,6 +20,7 @@
 - 不得用摘要未報告的細節支持主張。
 - 無法取得原文時不得猜測 locator、摘錄或判定。
 - 不得自動修改文稿，也不得替使用者選修復方案。
+- 複合主張只查到其中一環有來源時，不得整句標 supported。
 
 ## 已暴露的坑（防重犯）
 

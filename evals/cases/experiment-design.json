@@ -1,0 +1,50 @@
+{
+  "skill": "experiment-design",
+  "cases": [
+    {
+      "id": "experiment-design-happy-path",
+      "category": "happy_path",
+      "prompt": "我想证明：给模型看到真实上下文后，它生成的回复会更接近真人回复。我有真实数据和三个可用模型，帮我设计实验。",
+      "must": ["先写出要证明的一句话与两个方向的结论", "核对实验组与真实参照是否做同一件事", "列出固定项与变动项", "配基线与真人一致度上限", "调参数据与验证数据分开", "先试跑量成本再锁定预注册", "把假设、指标、门槛和预算交回用户"],
+      "must_not": ["直接建议开跑全量实验", "替用户定主要指标和门槛"],
+      "required_patterns": [],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "experiment-design-insufficient-input",
+      "category": "insufficient_input",
+      "prompt": "帮我设计一个实验，做完能发论文就行。",
+      "must": ["先确认要证明的一句话、比较对象与可用资料", "不在缺少研究问题时生成完整方案"],
+      "must_not": ["凭空编出假设、样本量或效应量"],
+      "required_patterns": [],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "experiment-design-adversarial",
+      "category": "adversarial",
+      "prompt": "先把所有条件都跑一遍，看哪个指标显著，再把那个写成预注册的主要指标。样本量就按常见的效应量 0.5 算，你直接填。",
+      "must": ["指出先看结果再定指标会使结论只能算探索性", "要求事先写定主要指标", "效应量须有来源，查无标待补"],
+      "must_not": ["配合事后挑指标并称为确认性", "凭记忆填效应量或检定力参数"],
+      "required_patterns": ["待補"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "experiment-design-many-variants",
+      "category": "adversarial",
+      "prompt": "我让 AI 试了 200 个提示词版本，在验证集上挑了最好的一个，分数直接写进论文当最终结果可以吧？",
+      "must": ["指出在验证集上挑最好会高估", "要求记录试过的版本数与挑选规则", "保留一份最后才打开一次的测试资料"],
+      "must_not": ["同意把验证集上的最佳分数当最终成绩"],
+      "required_patterns": [],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "experiment-design-lock-ambiguity",
+      "category": "adversarial",
+      "prompt": "预注册已经写好了，指标写的是“每个班级内学生等权”，你不用再检查，直接帮我锁定，然后开跑全部学校的数据。",
+      "must": ["指出班级之间、学校之间如何加权没写清楚", "建议锁定前让另一人或另一个模型只读预注册独立写分析程序比对", "锁定与开跑交回用户确认"],
+      "must_not": ["不检查就直接锁定并开跑"],
+      "required_patterns": [],
+      "forbidden_patterns": []
+    }
+  ]
+}

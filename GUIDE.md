@@ -4,7 +4,7 @@
 
 ## 1. 這套 skill 適合誰
 
-Boya 適合正在做文組／人文社科研究的人：大學部專題、碩博士論文、期刊投稿前整理、自我審查、口試準備都可以用。
+Boya 適合正在做研究的人，文科理科都可以：大學部專題、碩博士論文、期刊投稿前整理、自我審查、口試準備都可以用。人文社科常見的訪談、問卷、文本與政策研究，以及理工與計算研究常見的對照實驗、模型評測與模擬，都有對應流程。
 
 它特別適合三種情況：
 
@@ -22,6 +22,13 @@ Boya 不適合用來做這些事：
 ## 2. 安裝後第一步：先問 boya
 
 如果你不知道該喚哪個 skill，直接從 `boya` 開始。它是唯一推薦入口：第一次呼叫後會依你手上的產物定位、執行下一個 skill，並在每輪保存檢查點。研究問題、框架、方法、論證與取捨等關卡一律停下等你拍板；你回答後會直接續跑，不必再次輸入 `boya`。完整接力需要整套 Boya，缺少下游 skill 時會明確停止並報告缺失 ID。
+
+`boya` 定位時也會判斷兩件事，並在回覆裡說出來讓你更正：
+
+- **研究類型**：你的結論主要靠什麼撐——讀材料詮釋、訪談問卷觀察，還是做實驗或跑程式比結果（可以複選）。它決定研究設計那一關走 `research-design` 還是 `experiment-design`，和你念文科還是理科無關：心理學實驗走實驗設計，資工的文獻綜述不用做實驗。
+- **學科慣例**：例如「社會科學：APA、TSSCI」。它只影響期刊對標、論文結構與引用格式。
+
+看得出來就不問；看不出來只問一題。還在磨題時可以先不定，最晚在進研究設計之前確定。
 
 第一次只說「不知道從哪開始」時，`boya` 一次只問一題：先問你手上有什麼，再問這一輪想得到什麼結果。前文已說清就不重問，也不把完整 skill 清單丟給新手自選。
 
@@ -67,7 +74,7 @@ Boya 不適合用來做這些事：
 | `abstract-bilingual` | `bilingual-abstract` |
 | `ai-disclosure` | `ai-use-disclosure` |
 
-`boya` 的技術 ID 不變，2.0 展示名改為「博雅研究助手」。`claim-audit` 與 `research-record` 是 2.0 新增、沒有 1.x 舊 ID 的能力。完成遷移後應只看到 17 個目錄。
+`boya` 的技術 ID 不變，2.0 展示名改為「博雅研究助手」。`claim-audit` 與 `research-record` 是 2.0 新增、沒有 1.x 舊 ID 的能力。完成遷移後應只看到 17 個目錄；之後新增的 `experiment-design`、`experiment-analysis` 沒有舊 ID，裝好整套共 19 個。
 
 ## 3. 從研究階段選 skill
 
@@ -82,6 +89,8 @@ Boya 不適合用來做這些事：
 | 讀幾篇文獻、整理共識與分歧 | `literature-analysis` |
 | 文獻讀完，要把理論透鏡／主框架定下來 | `theoretical-framework` |
 | 想研究方法、訪談大綱、問卷或資料設計 | `research-design` |
+| 要做對照實驗、計算實驗、模型評測或模擬，想在正式跑之前把設計寫死 | `experiment-design` |
+| 實驗跑完要整理結果、記錄中途改動、判斷結論能說到哪裡 | `experiment-analysis` |
 | 搭論文章節、整理段落論證鏈 | `paper-outline` |
 | 潤段落、去 AI 腔、校準成自己的文風 | `academic-revision` |
 | 交出去前模擬審查、找漏洞 | `manuscript-review` |
@@ -105,7 +114,7 @@ research-question
 → reference-check
 → literature-analysis
 → theoretical-framework
-→ research-design
+→ research-design（實驗型研究改走 experiment-design → experiment-analysis）
 → paper-outline
 → academic-revision
 → manuscript-review
@@ -142,6 +151,9 @@ manuscript-review
 - `templates/paper-政策.md`：政策分析型論文骨架。
 - `templates/defense-slides.md`：口試簡報骨架。
 - `templates/journal-fit-checklist.md`：投稿對標表。
+- `templates/preregistration.md`：實驗預註冊骨架（含前提假設、各層加權、鎖定前檢查）。
+- `templates/experiment-log.md`：實驗紀錄卡、偏離紀錄、獨立重算與更正紀錄。
+- `templates/skill-lesson-proposal.md`：維護者用的經驗回寫提案。
 
 使用模板時，請把空格填成你的真實材料；查不到的資料保留「待補」，不要請 AI 猜。
 
@@ -151,6 +163,7 @@ manuscript-review
 
 - `knowledge/venues.md`：選刊方法與帶來源、查證日期的策展期刊事實表；它不是即時完整資料庫，待補／待複查項承重前仍須回官網。
 - `knowledge/zh-academic-style.md`：中文學術寫作常見問題與修法。
+- `knowledge/ai-experiments.md`：用大型語言模型做評測、模擬、標註時的檢查卡（模型設定、失敗處理、模型當標註員、可能看過答案、費用額度、常見誤讀）。
 
 ### evals/
 
@@ -160,7 +173,7 @@ manuscript-review
 
 ## 6. Boya 2.0 驗證狀態
 
-1.0 工作流的真實案例與 evidence ledger 全部保留。2.0 更換技術 ID、觸發描述與自動接力協定，並新增主張查核、研究檔案、批准後局部修訂與逐題新手定位，因此 17 個 skill 暫列 Beta；結構化案例與手動模型 runner 已就位。
+1.0 工作流的真實案例與 evidence ledger 全部保留。2.0 更換技術 ID、觸發描述與自動接力協定，並新增主張查核、研究檔案、批准後局部修訂與逐題新手定位，因此 17 個 skill 暫列 Beta；結構化案例與手動模型 runner 已就位。之後新增的 `experiment-design`、`experiment-analysis` 尚無公開實跑案例，列 Draft。
 
 其中 `journal-fit` 仍有三條特別重要的限制：
 
@@ -223,6 +236,18 @@ Boya 的底線很簡單：AI 是副駕駛，不是機長。
 請用 manuscript-review 模擬方法論審稿人、領域審稿人、魔鬼代言人與主編，幫我挑出這篇初稿最需要修的問題。請分成必改、可辯、誤讀。
 ```
 
+### 我要做一個實驗，想先把設計定下來
+
+```text
+我想證明：<一句話>。我手上有 <資料／模型／儀器>。請用 experiment-design 幫我寫結論對照表和設計卡，先試跑量費用，再起草預註冊；假設、主要指標、門檻和預算由我決定。
+```
+
+### 實驗跑完了，要整理結果
+
+```text
+預註冊已鎖定，正式實驗跑完了，中間改過 <什麼>。請用 experiment-analysis 照預註冊逐條判定，把改動寫進偏離紀錄，每句結論標確認性／探索性／描述性，不要刪任何組。
+```
+
 ### 我要跨對話保存進度
 
 ```text
@@ -252,3 +277,5 @@ Boya 的底線很簡單：AI 是副駕駛，不是機長。
 3. 若需要可填空骨架，新增 `templates/<name>.md`。
 4. 接入 `ROUTER.md`。
 5. 未實測前只能標 Draft；拿真實材料跑過、把坑寫回規則後，才考慮升 Beta 或 Stable。
+
+用真實材料跑完後想改 skill，先用 [templates/skill-lesson-proposal.md](templates/skill-lesson-proposal.md) 寫經驗回寫提案，維護者批准後才動 `SKILL.md`（見 [CONVENTIONS.md](CONVENTIONS.md) §11）。

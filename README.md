@@ -6,22 +6,22 @@
 
 # 博雅 Boya
 
-### 給文組／人文社科研究者的 AI 論文工作流
+### 文理兼修的 AI 論文與實驗工作流
 
 **不會寫程式，也可以用 BOYA Desktop / Codex / Claude Code / OpenCode，把一篇論文從「模糊題目」一步步推到「可以交出去」。**
 
 <strong>AI 做苦工，你做判斷。</strong><br/>
-Boya 幫你磨題、查引用、讀文獻、設計方法、搭大綱、修初稿、自我審查、準備口試與投稿對標；<br/>
-但不替你編文獻、不代寫結論、不幫你隱藏 AI 使用。
+Boya 幫你磨題、查引用、讀文獻、設計方法與實驗、判讀結果、搭大綱、修初稿、自我審查、準備口試與投稿對標；<br/>
+但不替你編文獻、不代寫結論、不挑好看的結果、不幫你隱藏 AI 使用。
 
-*A BOYA Desktop / Codex / Claude Code / OpenCode workflow for liberal-arts and social-science researchers — from vague idea to submission-ready paper, no coding required.*
+*A BOYA Desktop / Codex / Claude Code / OpenCode workflow for researchers in the humanities, social sciences and STEM — from vague idea to pre-registered experiment and submission-ready paper, no coding required.*
 
 <br/>
 
 [![Stars](https://img.shields.io/github/stars/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=ffca28)](https://github.com/DylanChiang-Dev/BOYA-skills/stargazers)
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-17-7e57c2?style=for-the-badge)](#十七個-skill)
+[![Skills](https://img.shields.io/badge/skills-19-7e57c2?style=for-the-badge)](#十九個-skill)
 [![version](https://img.shields.io/badge/version-2.1.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![繁體中文](https://img.shields.io/badge/繁體中文-First-e4002b?style=for-the-badge)](#)
 
@@ -35,6 +35,7 @@ Boya 幫你磨題、查引用、讀文獻、設計方法、搭大綱、修初稿
 
 - **題目太大**：把一個模糊想法縮成可研究問題。
 - **文獻太亂**：查引用真偽，整理文獻矩陣與綜述線索。
+- **要做實驗**：先寫死怎麼判輸贏並鎖定預註冊，再正式跑；跑完照事先的規則如實判讀，沒通過也照寫。
 - **初稿要交**：先自我審查、排引用格式、寫 AI 使用揭露，再準備口試或投稿。
 
 简体中文与中国大陆高校使用说明见 [README.zh-CN.md](README.zh-CN.md)。English and Japanese introductions are available in [README.en.md](README.en.md) and [README.ja.md](README.ja.md).
@@ -50,13 +51,14 @@ Boya 幫你磨題、查引用、讀文獻、設計方法、搭大綱、修初稿
 Boya 的最高設計原則是**人類在環（human-in-the-loop）**：流程可以自動接力，但每一個「只有你能決定」的關卡都會**硬停下來等你拍板**——這也是它和「全自動論文機」的唯一分界。底下四條，都是這個原則的展開。
 
 - **苦工外包，判斷自留。** skill 處理檢索、查核、格式、模擬提問；研究問題、方法選擇與詮釋，永遠是你的。
-- **凡引用必回源。** `reference-check` 只證明文獻存在與書目相符；承重主張要再用 `claim-audit` 定位原文核對，修不修仍由你決定。
+- **凡引用必回源。** `reference-check` 只證明文獻存在與書目相符；承重主張要再用 `claim-audit` 定位原文核對，修不修仍由你決定。外部證據：一項 2026 年 Nature 論文的對照實驗裡，把文獻檢索模組換成直接呼叫一般模型（o4-mini）後，15 份實驗提案的參考文獻平均有 44.5% 是編造的（Ghareeb et al., [doi:10.1038/s41586-026-10652-y](https://doi.org/10.1038/s41586-026-10652-y)；作者自評，特定模型下的結果）。
 - **透明而非遮掩。** 全部 skill 鼓勵留痕與 AI 使用揭露，目標是品質，不是隱藏協作事實。
+- **看研究類型分路，不貼文理標籤。** `boya` 開始時判斷你的結論靠什麼撐（讀材料詮釋／訪談問卷／實驗或計算），能看出來就不問；學科只決定期刊、結構與引用格式的慣例。
 - **人類在環，不是一鍵跑完。** 這不是全自動論文機——流程會自己接力喚起下一步，但到「只有你能決定」的關卡就停；每一步 AI 幹活、你握方向盤。
 
 ## 🗺️ 工作流地圖
 
-從一個念頭到一篇可以投出去的論文，十七個 skill 各守一段，`boya` 在最上層導航：
+從一個念頭到一篇可以投出去的論文，十九個 skill 各守一段，`boya` 在最上層導航。研究設計那一關不按文科理科分，而是看結論靠什麼撐：讀材料詮釋、訪談問卷走研究設計；做實驗或跑程式比結果走實驗設計與結果判讀；兩種都有就兩條都走，最後在大綱匯合：
 
 ```mermaid
 flowchart TD
@@ -65,7 +67,10 @@ flowchart TD
     S2 --> S3[讀文獻<br/>literature-analysis]
     S3 --> SF[理論框架<br/>theoretical-framework]
     SF --> S4[研究設計<br/>research-design]
+    S3 -.實驗型研究.-> SE[實驗設計與預註冊<br/>experiment-design]
+    SE --> SR[實驗紀錄與結果判讀<br/>experiment-analysis]
     S4 --> S5[搭骨架<br/>paper-outline]
+    SR --> S5
     S5 --> S6[寫初稿<br/>academic-revision]
     S6 --> S7[自我審查<br/>manuscript-review]
     S7 --> SC[承重主張回源<br/>claim-audit]
@@ -79,9 +84,9 @@ flowchart TD
     RR{{research-record<br/>選用專案檔案}} -.啟用後同步檢查點.-> RM
 ```
 
-## 📦 十七個 skill
+## 📦 十九個 skill
 
-> **一個入口＋十六個專用 skill＝十七個**。使用者只需先呼叫 `boya`，它會自動接力；熟練使用者仍可直接呼叫任何專用 skill。1.0 的真實案例證據保留，2.0 新增主張查核、選用研究檔案、批准後局部修訂與逐題新手定位；目前全套列為 Beta，待顯式模型矩陣通過後恢復 Stable。
+> **一個入口＋十八個專用 skill＝十九個**。使用者只需先呼叫 `boya`，它會自動接力；熟練使用者仍可直接呼叫任何專用 skill。1.0 的真實案例證據保留，2.0 新增主張查核、選用研究檔案、批准後局部修訂與逐題新手定位；原有 17 個列為 Beta，待顯式模型矩陣通過後恢復 Stable；新增的實驗設計與結果判讀兩個 skill 尚無公開實跑案例，列 Draft、尚未發版。
 
 ### 核心 · 一階段一個
 
@@ -93,6 +98,8 @@ flowchart TD
 | [`literature-analysis`](skills/literature-analysis) | 文獻精讀與矩陣：單篇四欄筆記（主張／證據／方法／可挑戰處）、跨篇對照矩陣、綜述對話地圖 | 讀文獻 |
 | [`theoretical-framework`](skills/theoretical-framework) | 理論框架定錨：從文獻地圖攤候選框架（解釋什麼／理論代價／庫存支撐）、推薦分層（主框架→中介機制→實證抓手→落點）、硬 GATE 讓你拍板主框架；另有輔助框架嵌入與逆向體檢兩模式。 | 框架 |
 | [`research-design`](skills/research-design) | 研究設計：方法地圖、起草訪談大綱／問卷＋人工校準、角色扮演預訪談、編碼建議（詮釋留你）、統計謬誤核驗 | 設計 |
+| [`experiment-design`](skills/experiment-design) | 實驗設計與預註冊（Draft）：把要證明的一句話攤成「結果偏哪邊各說什麼」、核對比的是不是同一件事、固定其他條件、配基線與上限、調與驗分開、自動評分配人工對照、先試跑量費用再鎖定 | 實驗設計 |
+| [`experiment-analysis`](skills/experiment-analysis) | 實驗紀錄與結果判讀（Draft）：每次正式執行一張紀錄卡、鎖定後的改動寫偏離紀錄、照預註冊判定假設、每句結論標確認性／探索性／描述性；不利結果照報 | 實驗判讀 |
 | [`paper-outline`](skills/paper-outline) | 論文骨架：選結構模式（IMRaD／綜述／思辨／政策）、長出大綱、段落論證鏈 claim–evidence–warrant（專補推理橋） | 大綱 |
 | [`academic-revision`](skills/academic-revision) | 學術潤稿：依舊文校準作者聲音、修改既有段落、診斷套話與空洞結構；選用 sidecar hash 與批准清單保證「只改這幾段」 | 初稿 |
 | [`manuscript-review`](skills/manuscript-review) | 自我審查（**模擬審查**）：一桌審稿人（方法論／領域／魔鬼代言人／主編）輪審＋誠信自查＋意見分級（必改／可辯／誤讀） | 自審 |
@@ -130,7 +137,7 @@ flowchart TD
 打開 Codex、Claude Code 或 OpenCode，把這句話貼進去：
 
 ```text
-幫我從 https://github.com/DylanChiang-Dev/BOYA-skills 安裝全部 17 個 Boya skills，不要只安裝 reference-check。請先判斷目前的 agent 環境與可用的 skills 目錄，說明會寫入哪些路徑，等我確認後再執行。
+幫我從 https://github.com/DylanChiang-Dev/BOYA-skills 安裝全部 19 個 Boya skills，不要只安裝 reference-check。請先判斷目前的 agent 環境與可用的 skills 目錄，說明會寫入哪些路徑，等我確認後再執行。
 ```
 
 常見目標路徑：
@@ -154,7 +161,7 @@ mkdir -p .opencode/skills
 cp -r BOYA-skills/skills/* .opencode/skills/
 ```
 
-安裝後應看到全部 17 個 Boya skills，並從 `boya` 開始。若所在環境另有全自動研究 agent，不要用它取代 Boya 的人工決策硬門。
+安裝後應看到全部 19 個 Boya skills，並從 `boya` 開始。若所在環境另有全自動研究 agent，不要用它取代 Boya 的人工決策硬門。
 
 **Codex 全域安裝（所有專案可用）**
 
@@ -201,7 +208,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 
 每個 skill 都拿**真實研究材料**跑過、把暴露的坑寫回規則——多數用在作者自己那本碩士論文上，是一條工作流全鏈的真實示範。
 
-驗證狀態採三層：`Draft`、`Beta`、`Stable`。1.0 工作流的真實案例與 evidence ledger 全部保留；2.0 因技術 ID、觸發描述、自動接力協定與四項新能力均有變更，目前 17 個 skill 暫列 **Beta**。結構化案例與手動模型 runner 已就位，通過硬門／誠信 3/3 與其他 MUST ≥90% 後才恢復 Stable。詳見 [`VERIFICATION.md`](VERIFICATION.md)。
+驗證狀態採三層：`Draft`、`Beta`、`Stable`。1.0 工作流的真實案例與 evidence ledger 全部保留；2.0 因技術 ID、觸發描述、自動接力協定與四項新能力均有變更，原有 17 個 skill 暫列 **Beta**，新增的 2 個實驗 skill 列 **Draft**。結構化案例與手動模型 runner 已就位，通過硬門／誠信 3/3 與其他 MUST ≥90% 後才恢復 Stable。詳見 [`VERIFICATION.md`](VERIFICATION.md)。
 
 | # | 案例 | 一句話戰果 |
 |---|---|---|
@@ -232,9 +239,10 @@ cp -r BOYA-skills/skills/* .claude/skills/
 - **單文件 skill**：每個 skill 一個 `SKILL.md`，看得懂、改得動，歡迎 fork 改造成你的領域版本。
 - **不編造**：所有 skill 內建「查無即標註、不確定即說明」的硬規則。
 - **用—磨—寫**：每個 skill 都先拿真實材料跑、把坑寫回規則，才升版號——不閉門造框架。
-- **中文優先**：為華語人文社科研究場景設計（含台灣學術環境的引用與政策語境）。
-- **輕量參考層**：`VERIFICATION.md` 彙總實測證據，`knowledge/` 放 venue 與中文學術寫作速查卡，`templates/` 放可填空論文與口試骨架。
-- **可驗證版本契約**：`skills-manifest.json` 固定版號、17 個技術 ID、角色與工作流順序，供 Desktop、網站與書稿同步檢查。
+- **中文優先、文理兼修**：為華語研究場景設計（含台灣學術環境的引用與政策語境）；人文社科的訪談、文本與政策研究，和理工、計算研究的實驗與評測，都有對應流程。
+- **事先寫死、如實報告**：實驗先鎖定判定規則再正式跑，鎖定後的改動留偏離紀錄，沒通過的結果照寫。
+- **輕量參考層**：`VERIFICATION.md` 彙總實測證據，`knowledge/` 放 venue、中文學術寫作與大型語言模型實驗的速查卡，`templates/` 放可填空論文與口試骨架。
+- **可驗證版本契約**：`skills-manifest.json` 固定版號、19 個技術 ID、角色與工作流順序，供 Desktop、網站與書稿同步檢查。
 - **不做重型自動化框架**：不引入 `_shared/` fragments、`manifest.yaml` 分片載入、多 agent 長跑 orchestrator；除非某個 skill 真的長到不可讀，才把少量共用材料外移。
 
 ## 💬 加入討論
@@ -243,7 +251,7 @@ Bug、公開問題與功能建議請使用 [GitHub Issues](https://github.com/Dy
 
 ## ⭐ Star 趨勢
 
-如果這個倉庫幫到你，按顆星——讓更多卡在論文裡、身邊沒有人可商量的文組生看到它。
+如果這個倉庫幫到你，按顆星——讓更多卡在論文裡、身邊沒有人可商量的研究生看到它。
 
 [![Star History Chart](https://api.star-history.com/svg?repos=DylanChiang-Dev/BOYA-skills&type=Date)](https://star-history.com/#DylanChiang-Dev/BOYA-skills&Date)
 
@@ -270,6 +278,10 @@ Bug、公開問題與功能建議請使用 [GitHub Issues](https://github.com/Dy
 - [**RW Research Skill**](https://github.com/rolandwonglonam/rw-research-skill)（Roland Wayne）—— 研究狀態檔案、主張回源查核、hash 局部修訂與逐題新手路由的理念啟發；Boya 依自身人類在環邊界與 MIT 規範原創重寫，未複製其 Apache-2.0 文字或程式
 - **The AI Scientist**（Lu et al., 2024, [arXiv:2408.06292](https://arxiv.org/abs/2408.06292), Sakana AI）—— 全自動化研究的失敗模式
 - **Zhao et al.（2026）** —— 對幻覺引用的大規模實證
+- [**EvoScientist**](https://github.com/EvoScientist/EvoScientist)（Apache-2.0）—— 「先定驗收清單、由獨立檢查者核對、最多重做三輪」與「從用過的經驗整理技能修改提案、人批准才生效」兩個做法的理念啟發；Boya 依人類在環邊界原創重寫，未複製其文字或程式
+- **Gottweis et al.（2026）**, *Accelerating scientific discovery with Co-Scientist*, Nature, [doi:10.1038/s41586-026-10644-y](https://doi.org/10.1038/s41586-026-10644-y) —— 候選兩兩辯論比較並交換順序以減少位置偏差、研究者的想法一起參賽，以及把假設拆成前提逐條驗證的做法
+- **Ghareeb et al.（2026）**, *A multi-agent system for automating scientific discovery*, Nature, [doi:10.1038/s41586-026-10652-y](https://doi.org/10.1038/s41586-026-10652-y) —— 拿掉文獻檢索後參考文獻大量編造的對照證據、AI 代跑多步分析的正確率限制，以及與一般現成工具同場比較的做法
+- **Aygün et al.（2026）**, *An AI system to help scientists write expert-level empirical software*, Nature, [doi:10.1038/s41586-026-10658-6](https://doi.org/10.1038/s41586-026-10658-6) —— 大量自動搜尋版本時另留測試資料、排除評分資訊洩漏的做法
 - [**彭思達公開研究筆記**](https://pengsida.notion.site/c1a22465a0fa4b15a12985223916048e) —— 論文段落寫作方法（主題句前置、反向大綱）的理念啟發；僅借鑑方法理念，規則與行文原創重寫
 
 > 僅借鑑理念方向與問題意識，**提示語、結構、案例全部原創自製**——零內容轉述、不抄 prompt、不用截圖。這份分寸，也是本庫堅持的學術誠信。

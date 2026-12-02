@@ -2,7 +2,7 @@
 
 本文件是所有 coding agent 共用的唯一規則入口；開工先讀本文件與 `MEMORY.md`，不再維護 `CLAUDE.md` 或雙向同步副本。
 
-本倉庫是面向文組研究者的開源 AI Agent skill 庫，整理從讀文獻到寫論文的完整研究工作流。Claude（`.claude-plugin/plugin.json`）與 Codex（`.codex-plugin/plugin.json`）兩種 plugin 都指向同一個 `skills/` 目錄。
+本倉庫是文理兼修的開源 AI Agent skill 庫，整理從讀文獻、設計方法與實驗、判讀結果到寫論文的完整研究工作流。Claude（`.claude-plugin/plugin.json`）與 Codex（`.codex-plugin/plugin.json`）兩種 plugin 都指向同一個 `skills/` 目錄。
 
 - 核心設計原則：**人類在環（human-in-the-loop）**——流程可自動接力，但每個「只有你能決定」的關卡都必須硬停等研究者拍板；這是 boya 與「全自動論文機」的根本分界，也是「刻意不採用多 agent 長跑 orchestrator／無人值守 pipeline」的總綱。
 - 內容流（單一真實來源）：`skills/` 倉庫是唯一真實來源；持續打磨倉庫 → 書隨時跟進倉庫（所有標準以倉庫為準）→ 自媒體依書與倉庫撰寫發佈。方向單向下游，發現問題先修倉庫再讓下游跟進，不得用書／自媒體覆蓋倉庫標準。
@@ -36,6 +36,7 @@ skill 附帶的查詢腳本屬使用時工具；離線測試不得連網，實�
 5. 接入 `ROUTER.md`（把觸發語登錄路由表）。
 6. 升版號前，必須在 `examples/` 有 ≥1 篇實跑真錄並在 `VERIFICATION.md` 補一行。
 7. 未實測前只能標 Draft；跑過真實材料、把坑寫回規則後才升 Beta／Stable。**不可未測即標 Stable。**
+8. 從實跑經驗想改既有 skill 時，先寫經驗回寫提案（`CONVENTIONS.md` §11），維護者批准後才動規則。
 
 ### SKILL.md 寫作契約
 
@@ -81,4 +82,4 @@ skill 附帶的查詢腳本屬使用時工具；離線測試不得連網，實�
 
 本庫的最高設計原則是**人類在環（human-in-the-loop）**：流程可以自動接力，但每一個「只有你能決定」的關卡都必須**硬停下來等研究者拍板**——這是 boya 與「全自動論文機」的根本分界，也是底下所有「刻意不採用」的總綱。
 
-本庫維持「人文社科研究者可讀、可手動介入」的定位，**刻意不採用**（`VERIFICATION.md` 末節）：`_shared/` 大型共用 fragments、`manifest.yaml` 分片載入、多 agent 長跑 orchestrator、無人值守 pipeline、理工論文專用圖表／投稿包流程。`boya`是「引導式精靈」會接力喚起下一個 skill，但每到「只有你能決定」的關卡硬停等使用者拍板——這與被禁止的無人值守 pipeline 的唯一差別就是「會不會停」（即人類在環）。新增功能前先確認沒踩這條線。
+本庫維持「文理研究者都可讀、可手動介入」的定位；實驗型研究的正式執行須研究者先批准範圍與費用，skill 不無人值守地排程或連跑實驗。**刻意不採用**（`VERIFICATION.md` 末節）：`_shared/` 大型共用 fragments、`manifest.yaml` 分片載入、多 agent 長跑 orchestrator、無人值守 pipeline、未經批准自動跑實驗或自動挑結果、自動產圖與投稿包流程。`boya`是「引導式精靈」會接力喚起下一個 skill，但每到「只有你能決定」的關卡硬停等使用者拍板——這與被禁止的無人值守 pipeline 的唯一差別就是「會不會停」（即人類在環）。新增功能前先確認沒踩這條線。
