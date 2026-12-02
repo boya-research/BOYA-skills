@@ -87,7 +87,6 @@ def live_files() -> list[Path]:
         "CONVENTIONS.md",
         "RULES.md",
         "AGENTS.md",
-        "CLAUDE.md",
         "VERIFICATION.md",
         "MEMORY.md",
         ".codex-plugin/*.md",
