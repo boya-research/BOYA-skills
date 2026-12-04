@@ -17,7 +17,7 @@
 | AR4 | ☆ | 系統性回顧與統合分析：PRISMA 2020；依研究計畫書定納入規則，兩個盲審 AI 加一個仲裁，排除原因有固定代碼，可續跑，用種子研究做品質檢查 | 共用 | `sr-screener/`、`deep-research/`（systematic-review 模式）、`shared/prisma_trAIce_protocol.md` | 新缺口：系統性回顧 | 新增 skill；先在能力地圖登記缺口 | 已做（Draft） |
 | AR5 | ☆ | 統計報告標準 | 共用 | `academic-paper-reviewer/references/statistical_reporting_standards.md` | 自我審查、結果判讀 | 與 NS3 合併 | 已做（Draft） |
 | AR6 | ☆ | 可重現性與 benchmark 報告寫法 | 理科 | `shared/artifact_reproducibility_pattern.md`、`shared/benchmark_report_pattern.md` | 結果判讀 | 強化 `experiment-analysis` | 已做（Draft） |
-| AR7 | ☆ | 審稿校準：用已知結果的論文量審稿判斷準不準 | 共用 | `academic-paper-reviewer/references/calibration_mode_protocol.md` | 自我審查 | 作為 `manuscript-review` 的 eval 設計參考 | 部分已做（Draft）：寫入規則；校準集待建 |
+| AR7 | ☆ | 審稿校準：用已知結果的論文量審稿判斷準不準 | 共用 | `academic-paper-reviewer/references/calibration_mode_protocol.md` | 自我審查 | 作為 `manuscript-review` 的 eval 設計參考 | 部分已做（Draft）：規則、流程與計分工具；校準集待建（OpenReview 程式取用需人機驗證） |
 | AR8 |  | 跨模型核對、標準答案隔離 | 共用 | `shared/cross_model_verification.md`、`shared/ground_truth_isolation_pattern.md` | 全程 | 強化 `scripts/run-model-evals.py` 與 CCFA B30 | 已做（Draft） |
 | AR9 |  | 書目誠信訊號 | 共用 | `shared/bibliographic_integrity_signals.md` | 找文獻 | 強化 `reference-check` | 已做（Draft） |
 | AR10 |  | 轉檔成 LaTeX／Word（經 Pandoc）／PDF | 共用 | `MODE_REGISTRY.md`（format-convert） | 格式 | 與 NS10 合併 | 已做（Draft，併入 NS10） |
