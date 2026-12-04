@@ -167,8 +167,11 @@
 | 中國計算機學會（CCF）推薦國際學術會議和期刊目錄 | 官方 | CCF-A／B／C 分級 | 入口 `https://www.ccf.org.cn/Academic_Evaluation/By_category/`；2026-12-04 以程式取用時回驗證碼頁，未取得內容，**現行版次待補**，請用瀏覽器開官方頁核對 |
 | ccfddl/ccf-deadlines（GitHub 社群整理） | 次級 | 會議名對應 CCF 等級、截止日線索 | `https://github.com/ccfddl/ccf-deadlines`；2026-12-04 可取得（最近更新 2026-12-03），各會議檔的 `rank.ccf` 欄位標等級。只能標「次級來源・待複查」，承重前回官方目錄 |
 | 各會議當屆官網 | 官方 | 頁數、模板、匿名、補充材料、檢查表、LLM 政策 | 每屆、每個階段各查一次；舊屆只當線索 |
+| [ccf-conferences.json](ccf-conferences.json)（取自 yilaai/paper-quality-filter，MIT） | 次級 | 會議縮寫對應 CCF 等級，971 筆 | 2026-12-04 取得；來源未標 CCF 目錄版次；抽查發現缺 NeurIPS、IJCAI 等條目與截斷鍵名，查不到不代表不在目錄。只能標「次級來源・待複查」 |
+| brycewang-stanford/Awesome-Journal-Skills 各會議投稿包的 `resources/official-source-map.md`（MIT） | 次級 | 當屆官方頁網址清單、截止日、頁數、配額、LLM 聲明等，每條附查閱日期 | `https://github.com/brycewang-stanford/Awesome-Journal-Skills`；2026-12-04 查看提交 `9ee9df2`。用來找到官方頁，再回官方頁核對後才升已確認 |
+| mikubaka88/CCFA-Skills 的 `ccf-paper-writer/references/venue-guides/`（MIT） | 次級 | 111 個會議的官方連結、模板路徑與查證日期 | `https://github.com/mikubaka88/CCFA-Skills`；2026-12-04 查看 v0.13.0。用法同上 |
 
 > 用法：
 > 1. CCF 等級寫成「CCF-A（來源：CCF 目錄第 X 版，YYYY 年，查於 YYYY-MM-DD）」；只查到次級來源時寫「CCF-A（ccfddl，查於 YYYY-MM-DD，待複查）」。
-> 2. 會議規定一律回當屆官網，本卡不收任何會議的頁數或格式。
+> 2. 會議規定一律回當屆官網，本卡不收任何會議的頁數或格式。上表的投稿包與會議指南可用來快速找到官方頁與核對重點，但其內容只當線索。
 > 3. CCF 等級只表示會議分級，不是投稿要求，也不代表論文達標；查不到等級不代表會議差。

@@ -24,7 +24,7 @@
 | B4 | ☆ | 改版審稿兩張分數：進步多少／離投稿多遠；問題固定編號跨輪追蹤 | 共用 | `ccf-paper-reviewer/references/version-comparison.md` | 自我審查 | 強化 `manuscript-review` | 待做 |
 | B21 | ☆ | 獨立審讀：另開一個乾淨的上下文，不帶主審意見先讀稿，再由主審合併 | 共用 | `ccf-paper-reviewer/references/plain-expert-review.md`、`scripts/prepare_expert_review.py` | 自我審查 | 強化 `manuscript-review` | 待做 |
 | B24 | ☆ | 電腦科學會議論文的故事線與段落模組：問題、難點、關鍵想法、方法、證據 | 理科 | `ccf-paper-writer/references/storyline-blueprint.md`、`section-modules.md`、`research-writing-patterns.md` | 大綱 | 強化 `paper-outline`，加會議論文結構 | 已做（Draft） |
-| B27 | ☆ | 111 份會議指南（官方連結、查證日期、CCF 等級、模板路徑） | 理科 | `ccf-paper-writer/references/venue-guides/` | 投稿對標 | 作為次級來源：只取使用者要投的會議，標「次級來源・待複查」，對當屆官方頁核對後才升已確認 | 待做 |
+| B27 | ☆ | 111 份會議指南（官方連結、查證日期、CCF 等級、模板路徑） | 理科 | `ccf-paper-writer/references/venue-guides/` | 投稿對標 | 作為次級來源：只取使用者要投的會議，標「次級來源・待複查」，對當屆官方頁核對後才升已確認 | 已做（Draft）：列為次級來源 |
 | B2 | ☆ | 官方規定加查證日期與過期天數，程式自動提醒過期 | 共用 | `ccf-common/references/source-registry.yaml`、`scripts/check_sources.py` | 投稿對標、找文獻 | 強化 `knowledge/venues.md`，加檢查腳本進 CI | 待做 |
 | B25 | ☆ | 各領域的證據組合：AI／CV／NLP 等常見的基線、消融、穩健性與結果表 | 理科 | `ccf-experiment-designer/references/evidence-design.md`、`result-templates.md` | 研究設計 | 強化 `experiment-design`，做成 `knowledge/` 參考卡 | 待做 |
 | B26 | ☆ | 檢索資料集、benchmark 與公開基線 | 理科 | `ccf-literature-searcher/references/search-and-scoring.md` | 找文獻 | 強化 `literature-search`，加理科檢索路徑 | 待做 |

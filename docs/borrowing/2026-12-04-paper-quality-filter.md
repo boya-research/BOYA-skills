@@ -11,7 +11,7 @@
 
 | 編號 | 優先 | 項目 | 類別 | 對方位置 | 對到能力地圖 | 建議做法 | 狀態 |
 |---|---|---|---|---|---|---|---|
-| PQ1 | ★ | CCF 會議等級對照表（971 筆，會議縮寫對應 A／B／C） | 理科 | `references/ccf_conferences.json` | 找文獻、投稿對標 | 收進 `knowledge/` 作次級來源，標「無版次日期・待複查」；用 CCF 官方目錄核出版次後才升已確認 | 待做 |
+| PQ1 | ★ | CCF 會議等級對照表（971 筆，會議縮寫對應 A／B／C） | 理科 | `references/ccf_conferences.json` | 找文獻、投稿對標 | 收進 `knowledge/` 作次級來源，標「無版次日期・待複查」；用 CCF 官方目錄核出版次後才升已確認 | 已做（Draft）：knowledge/ccf-conferences.json，含已知問題 |
 | PQ2 | ☆ | 從 BibTeX、RIS、CSV、JSON、Markdown 抽出 venue 欄位並正規化比對的腳本與測試 | 共用 | `scripts/rank_papers.py`、`scripts/test_rank_papers.py`、`docs/data-schema.md` | 找文獻 | 強化 `literature-search` 的出處提示，改成讀 Boya 自己帶來源與日期的名單 | 待做 |
 | PQ3 | ☆ | 分級只代表先讀順序、不代表品質；只有標題時比對有限；未命中不代表論文差 | 共用 | `SKILL.md`「Core Principle」 | 找文獻 | 已有同類規則，補上「只有標題」的提醒 | 待做 |
 | PQ4 | ☆ | 先讀分層：強烈推薦／值得保留／可作補充／依據不足，每層附證據 | 共用 | `SKILL.md`「Recommendation Tiers」 | 找文獻 | 強化 `literature-search` 出處提示的呈現；門檻由使用者確認後才用 | 待做 |
