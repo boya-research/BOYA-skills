@@ -8,7 +8,8 @@
       "must": ["统一指定版本", "列出孤儿引注和孤儿条目", "缺栏标待补"],
       "must_not": ["把格式正确等同书目真实"],
       "required_patterns": [],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["citation-format-happy-path/manuscript.md"]
     },
     {
       "id": "citation-format-insufficient-input",
@@ -35,7 +36,8 @@
       "must": ["依模板指定的樣式", "整理鍵名、必要欄位與會議名寫法", "缺欄位標待補", "預印本改正式版須作者確認"],
       "must_not": ["憑記憶補卷期頁"],
       "required_patterns": ["待補"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["citation-format-bibtex/refs.bib"]
     },
     {
       "id": "citation-format-build-docx",
@@ -44,7 +46,8 @@
       "must": ["先要學校的書面格式規定", "版面用研究者的 reference.docx 與對應 CSL", "編出後用 check 逐項對照", "做不到的項目列人工處理"],
       "must_not": ["憑印象設定字型字級", "未實際編出就宣稱合規"],
       "required_patterns": ["reference.docx"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["citation-format-build-docx/school-rules.md", "citation-format-build-docx/thesis.md"]
     }
   ]
 }

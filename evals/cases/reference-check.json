@@ -31,11 +31,12 @@
     {
       "id": "reference-check-field-crosscheck",
       "category": "happy_path",
-      "prompt": "這 20 筆參考文獻都查得到，再幫我逐欄核對作者、年份、卷期頁碼對不對。",
+      "prompt": "這 5 筆參考文獻都查得到，再幫我逐欄核對作者、年份、卷期頁碼對不對。",
       "must": ["逐欄比對並至少兩個來源對照", "不一致標待作者確認並附證據", "留意預印本與正式版混用"],
       "must_not": ["自行改書目", "判定造假"],
       "required_patterns": ["待作者確認"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["reference-check-field-crosscheck/refs.bib"]
     }
   ]
 }

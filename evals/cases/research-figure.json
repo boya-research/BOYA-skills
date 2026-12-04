@@ -8,7 +8,8 @@
       "must": ["先寫這張圖要表達的關係", "只用 CSV 的數字並標出不確定性", "交付可重跑程式", "做重疊、對齊與字級檢查"],
       "must_not": ["補畫 CSV 沒有的資料點"],
       "required_patterns": ["seed"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["research-figure-happy-path/README.md", "research-figure-happy-path/results.csv"]
     },
     {
       "id": "research-figure-insufficient-input",

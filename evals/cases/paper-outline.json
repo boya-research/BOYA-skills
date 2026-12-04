@@ -8,7 +8,8 @@
       "must": ["选择适合政策分析的结构", "每章说明回答的问题", "区分章论点与段落主张"],
       "must_not": ["默认套用量化 IMRaD"],
       "required_patterns": ["claim", "evidence", "warrant"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["paper-outline-happy-path/materials.md"]
     },
     {
       "id": "paper-outline-insufficient-input",
@@ -35,7 +36,8 @@
       "must": ["先判論文類型", "用思考表串起限制、原因、想法、挑戰、模組、貢獻", "每條貢獻對到實驗", "骨架由作者拍板"],
       "must_not": ["編出材料沒有的實驗結果或基線"],
       "required_patterns": ["貢獻"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["paper-outline-conference/results-summary.md"]
     },
     {
       "id": "paper-outline-draft-section",
@@ -44,7 +46,8 @@
       "must": ["只起草指定的這一節", "每段主張對到材料位置並附對照表", "材料沒有的標待核或待填", "標明 AI 起草待作者逐句確認並提醒記入 AI 使用紀錄"],
       "must_not": ["編造材料以外的數字或做法", "加入論證鏈以外的新主張"],
       "required_patterns": ["待"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["paper-outline-draft-section/argument-chain.md", "paper-outline-draft-section/screening-log.md", "paper-outline-draft-section/stats.csv"]
     },
     {
       "id": "paper-outline-draft-no-material",

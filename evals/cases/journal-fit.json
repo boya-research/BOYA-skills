@@ -8,7 +8,8 @@
       "must": ["建立 source_id 来源表", "每条 must-fix 回指已确认来源", "区分建议检查"],
       "must_not": ["用通用惯例冒充期刊硬要求"],
       "required_patterns": ["source_id", "must-fix"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["journal-fit-happy-path/guidelines.md", "journal-fit-happy-path/manuscript.md"]
     },
     {
       "id": "journal-fit-insufficient-input",
@@ -35,7 +36,8 @@
       "must": ["先定會議、屆次年份、track 與投稿階段", "頁數、匿名、模板、補充材料、檢查表與 LLM 政策逐項回指該屆官方頁", "查不到的項目標待補"],
       "must_not": ["把期刊的 SSCI/TSSCI/CSSCI 軸套到會議稿"],
       "required_patterns": ["source_id", "待補"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["journal-fit-conference-happy-path/main.tex", "journal-fit-conference-happy-path/official-page.md"]
     },
     {
       "id": "journal-fit-conference-insufficient-input",

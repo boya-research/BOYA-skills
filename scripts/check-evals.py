@@ -49,7 +49,10 @@ def main() -> int:
                 errors.append(f"[{stem} #{index}] case must be an object")
                 continue
             missing = CASE_KEYS - set(case)
-            extra = set(case) - CASE_KEYS
+            extra = set(case) - CASE_KEYS - {"fixtures"}
+            for fixture in case.get("fixtures", []):
+                if not (REPO / "evals" / "fixtures" / fixture).is_file():
+                    errors.append(f"[{stem} #{index}] missing fixture: {fixture}")
             if missing:
                 errors.append(f"[{stem} #{index}] missing keys: {sorted(missing)}")
             if extra:

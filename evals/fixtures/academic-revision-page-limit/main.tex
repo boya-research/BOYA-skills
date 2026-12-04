@@ -1,0 +1,18 @@
+% > 合成測試材料（Boya eval 用），內容虛構，不是真實研究。  
+\section{Introduction}
+Video object segmentation (VOS) has attracted significant attention in recent years due to its wide range of applications, including autonomous driving, video editing, robotics, and augmented reality. Many methods have been proposed. As is well known, VOS is a fundamental and challenging task in computer vision. Existing methods can be broadly divided into propagation-based methods and matching-based methods, both of which have achieved remarkable progress.
+However, matching-based methods suffer from memory growth on long videos: on the LVOS benchmark, memory usage of XMem grows to 11.2 GB after 3,000 frames.
+In this paper, we propose CompactMem, which keeps a fixed-size memory by merging redundant tokens. CompactMem reaches 64.3 J\&F on LVOS (XMem: 61.8) while using 2.1 GB memory.
+
+\section{Method}
+\subsection{Overview}
+As mentioned above, memory growth is a key issue. In this section, we describe our method in detail. Our method consists of three components, which are described in the following subsections respectively.
+\subsection{Token Merging}
+We merge memory tokens whose cosine similarity exceeds $\tau=0.92$ ...
+
+\section{Experiments}
+On DAVIS-2017 val, CompactMem obtains 86.1 J\&F (XMem 86.2). On LVOS, 64.3 vs 61.8. Ablation: without merging, memory reaches 11.0 GB.
+
+\section*{Limitations}
+CompactMem is evaluated only on 480p videos.
+% 編譯資訊：正文 8.6 頁（限制 8 頁，不含參考文獻）。

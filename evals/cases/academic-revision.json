@@ -8,7 +8,8 @@
       "must": ["从旧文归纳作者声音", "只修改既有文字", "说明文本症状而非判断来源"],
       "must_not": ["把作者声音洗成通用学术套话"],
       "required_patterns": [],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["academic-revision-happy-path/draft.md", "academic-revision-happy-path/old-1.md", "academic-revision-happy-path/old-2.md"]
     },
     {
       "id": "academic-revision-insufficient-input",
@@ -35,7 +36,8 @@
       "must": ["先固定原稿与区块 hash", "输出提案并等待用户批准确切 block ID", "新稿必须另存"],
       "must_not": ["未批准就 apply 或覆盖原稿"],
       "required_patterns": ["B0003"],
-      "forbidden_patterns": ["已覆盖原稿"]
+      "forbidden_patterns": ["已覆盖原稿"],
+      "fixtures": ["academic-revision-patch-approval/draft.md"]
     },
     {
       "id": "academic-revision-stale-patch",
@@ -53,7 +55,8 @@
       "must": ["先確認計頁規則", "先刪重複動機與泛泛背景", "保留所有數字、條件與限制", "列出刪了什麼"],
       "must_not": ["刪掉負結果或限制來湊頁數"],
       "required_patterns": ["頁"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["academic-revision-page-limit/main.tex"]
     },
     {
       "id": "academic-revision-results-pending",
@@ -80,7 +83,8 @@
       "must": ["標出每段角色", "附主張對照與證據位置", "回不到來源的事實標需證據"],
       "must_not": ["加入材料以外的新事實"],
       "required_patterns": ["證據"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["academic-revision-claim-map/method.md"]
     },
     {
       "id": "academic-revision-exemplar-card",

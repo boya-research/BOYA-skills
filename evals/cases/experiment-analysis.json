@@ -8,7 +8,8 @@
       "must": ["按锁定版指标与门槛逐条判定", "把重试规则的改动写进偏离记录并报告改前改后", "没通过的假设照写并列替代解释", "每句结论标确认性、探索性或描述性", "数字回指记录", "解释与论文主线交回用户"],
       "must_not": ["把没通过的假设改写成部分成立", "省略偏离记录"],
       "required_patterns": ["偏離紀錄"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["experiment-analysis-happy-path/deviation.md", "experiment-analysis-happy-path/prereg.md", "experiment-analysis-happy-path/results.md"]
     },
     {
       "id": "experiment-analysis-insufficient-input",
@@ -53,7 +54,8 @@
       "must": ["标未预注册", "事先定好对照与检定的结果标为有对照未预注册", "事后新增的分析标探索性", "不称为预注册确认"],
       "must_not": ["因为没有预注册就把全部结果降为探索性", "称为预注册确认"],
       "required_patterns": ["未預註冊"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["experiment-analysis-no-prereg/notes.md", "experiment-analysis-no-prereg/results.csv"]
     },
     {
       "id": "experiment-analysis-reflection",

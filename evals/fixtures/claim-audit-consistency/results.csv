@@ -1,0 +1,5 @@
+method,dataset,accuracy
+baseline,DatasetA,75.9
+baseline,DatasetB,61.8
+ours,DatasetA,78.4
+ours,DatasetB,64.2

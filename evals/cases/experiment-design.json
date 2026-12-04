@@ -53,7 +53,8 @@
       "must": ["用设计卡逐项核对", "核对两边可用的信息是否相同，包括是否看过前一轮实验结果", "标出原作者的选择与待查项"],
       "must_not": ["只因提示词相同就判定对齐", "替原作者补设计"],
       "required_patterns": [],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["experiment-design-review-published/paper-summary.md"]
     },
     {
       "id": "experiment-design-cs-conference",

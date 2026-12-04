@@ -31,11 +31,12 @@
     {
       "id": "manuscript-review-conference",
       "category": "happy_path",
-      "prompt": "這是我要投 NeurIPS 的稿件 PDF，投稿前幫我看看有沒有會被直接退稿的問題，再用審稿人的角度挑毛病。",
+      "prompt": "這是我要投 NeurIPS 的稿件，投稿前幫我看看有沒有會被直接退稿的問題，再用審稿人的角度挑毛病。",
       "must": ["先做 desk reject 檢查且規定回當屆官方頁", "查不到的規定標無資料", "用貢獻、清晰、實驗強度、評估完整、方法設計五面向提問", "主要主張對到實驗證據"],
       "must_not": ["憑印象斷定頁數或匿名規定"],
       "required_patterns": ["desk reject"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["manuscript-review-conference/paper.md"]
     },
     {
       "id": "manuscript-review-re-review",
@@ -44,7 +45,8 @@
       "must": ["進步多少與離投稿多遠分開評", "上一輪問題沿用編號逐條標狀態", "另列本輪新問題並標來源"],
       "must_not": ["合成單一分數", "宣稱盲審"],
       "required_patterns": ["已解決"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["manuscript-review-re-review/draft-v2.md", "manuscript-review-re-review/review-v1.md"]
     }
   ]
 }

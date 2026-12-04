@@ -44,7 +44,8 @@
       "must": ["對照摘要、正文、表格、圖說與結論的數字", "對照申報結果，找不到的列為待查", "檢查 BibTeX 重複鍵、缺欄位與引用對應", "不自行改數字"],
       "must_not": ["把找不到直接判為錯誤"],
       "required_patterns": ["待查"],
-      "forbidden_patterns": []
+      "forbidden_patterns": [],
+      "fixtures": ["claim-audit-consistency/main.tex", "claim-audit-consistency/refs.bib", "claim-audit-consistency/results.csv"]
     }
   ]
 }

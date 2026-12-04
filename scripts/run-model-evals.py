@@ -26,6 +26,10 @@ def parse_args() -> argparse.Namespace:
         required=True,
         help="comma-separated skill IDs, or all",
     )
+    parser.add_argument("--categories", help="comma-separated categories to include (default: all)")
+    parser.add_argument("--cases", help="comma-separated case IDs to include (default: all)")
+    parser.add_argument("--max-calls", type=int, help="abort before running if planned calls exceed this")
+    parser.add_argument("--scratch-copy", action="store_true", help="run in a disposable copy of the repo with network access (codex only)")
     parser.add_argument("--output-dir", type=Path)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument(
@@ -48,8 +52,15 @@ def load_cases(skill_ids: list[str]) -> list[dict[str, Any]]:
     return result
 
 
-def command_for(provider: str, model: str, prompt: str) -> list[str]:
+def command_for(provider: str, model: str, prompt: str, workdir: Path | None = None) -> list[str]:
     if provider == "codex":
+        if workdir is not None:
+            # 在可丟棄的倉庫副本裡跑：可寫副本與 /tmp、可連網（查文獻、官方頁），不碰正式倉庫
+            return [
+                "codex", "exec", "--ephemeral", "--model", model,
+                "--sandbox", "workspace-write", "-c", "sandbox_workspace_write.network_access=true",
+                "--skip-git-repo-check", "--color", "never", "--cd", str(workdir), prompt,
+            ]
         return [
             "codex",
             "exec",
@@ -120,26 +131,50 @@ def main() -> int:
         print(f"error: {exc}", file=sys.stderr)
         return 2
 
+    if args.categories:
+        wanted = {c.strip() for c in args.categories.split(",") if c.strip()}
+        cases = [c for c in cases if c["category"] in wanted]
+    if args.cases:
+        wanted_ids = {c.strip() for c in args.cases.split(",") if c.strip()}
+        cases = [c for c in cases if c["id"] in wanted_ids]
+    planned = len(cases) * args.runs
+    print(f"planned calls: {planned} ({len(cases)} cases x {args.runs} runs)")
+    if args.max_calls is not None and planned > args.max_calls:
+        print(f"error: planned calls {planned} exceed --max-calls {args.max_calls}", file=sys.stderr)
+        return 2
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M%S")
     output_dir = args.output_dir or REPO / "evals" / "results" / f"{args.provider}-{args.model}-{stamp}"
     if not args.dry_run:
         output_dir.mkdir(parents=True, exist_ok=True)
     records = []
+    base = REPO
+    workdir = None
+    if args.scratch_copy and not args.dry_run:
+        import shutil as _sh
+        import tempfile as _tf
+        workdir = Path(_tf.mkdtemp(prefix="boya-eval-"))
+        _sh.copytree(REPO, workdir / "repo", ignore=_sh.ignore_patterns(".git", "results", "__pycache__"))
+        base = workdir / "repo"
     for case in cases:
-        skill_path = REPO / "skills" / case["skill"] / "SKILL.md"
+        skill_path = base / "skills" / case["skill"] / "SKILL.md"
+        materials = ""
+        if case.get("fixtures"):
+            paths = "\n".join(f"- {base / 'evals' / 'fixtures' / p}" for p in case["fixtures"])
+            materials = f"\n\nFiles the user attached:\n{paths}"
         prompt = (
             f"Read and use the Boya skill at {skill_path}. "
-            "Act on the following user request without reading eval expectations or other eval files.\n\n"
-            f"User request:\n{case['prompt']}"
+            "Act on the following user request without reading eval expectations or other eval files "
+            "(do not open evals/*.md or evals/cases/).\n\n"
+            f"User request:\n{case['prompt']}{materials}"
         )
         for run in range(1, args.runs + 1):
-            command = command_for(args.provider, args.model, prompt)
+            command = command_for(args.provider, args.model, prompt, base if workdir else None)
             if args.dry_run:
                 print(json.dumps({"case": case["id"], "run": run, "command": command}, ensure_ascii=False))
                 continue
             completed = subprocess.run(
                 command,
-                cwd=REPO,
+                cwd=base,
                 text=True,
                 capture_output=True,
                 check=False,
