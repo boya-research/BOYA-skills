@@ -18,6 +18,10 @@
 - [ ] 軸標籤有單位；刻度不擁擠。
 - [ ] 同一方法全文同色；配色在色盲模擬下仍可分辨，必要時加形狀或線型。
 
+## 作圖樣式（Draft）
+
+Python 用 `scripts/plot_style.py`（`apply_style()`、`figsize(85)`、`method_colors([...])`），R 用 `scripts/theme_boya.R`（`theme_boya()`、`boya_colors()`）：以最終寬度作圖、嵌入 TrueType 字型、色盲友善配色、同一方法全文同色。寬度與字級以 venue 規定為準。
+
 ## 自動檢查（Draft）
 
 成品 PDF 可先跑 `scripts/audit_figure.py`（需 PyMuPDF：`pip install pymupdf`）：

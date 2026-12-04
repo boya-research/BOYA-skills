@@ -11,7 +11,7 @@
 
 | 編號 | 優先 | 項目 | 類別 | 對方位置 | 對到能力地圖 | 建議做法 | 狀態 |
 |---|---|---|---|---|---|---|---|
-| NS1 | ★ | 科研繪圖：Python／R 雙後端、多面板證據架構、圖例慣例、範本庫；碰撞、對齊、PDF 文字、SVG 示意圖等自動檢查腳本 | 共用（理科最急） | `skills/nature-figure/`（`references/`、`scripts/audit_*.py`、`validate_figure.py`） | 圖表 | 與 CCFA B6、B29 合併成一個畫圖 skill；檢查腳本優先借 | 部分已做（Draft）：規則、檢查清單與 audit_figure.py；面板對齊與雙後端範本待做 |
+| NS1 | ★ | 科研繪圖：Python／R 雙後端、多面板證據架構、圖例慣例、範本庫；碰撞、對齊、PDF 文字、SVG 示意圖等自動檢查腳本 | 共用（理科最急） | `skills/nature-figure/`（`references/`、`scripts/audit_*.py`、`validate_figure.py`） | 圖表 | 與 CCFA B6、B29 合併成一個畫圖 skill；檢查腳本優先借 | 部分已做（Draft）：規則、檢查清單、audit_figure.py、Python 與 R 樣式範本；多面板對齊的自動檢查待做 |
 | NS2 | ★ | 審稿回覆：逐點回覆、返修信、標記修改稿；回覆包一致性檢查腳本；cover letter 與回覆 LaTeX 模板 | 共用 | `skills/nature-response/`（`scripts/check_package_consistency.py`、`templates/`） | 審稿回覆 | 與 CCFA B5 合併成審稿回覆 skill | 已做（Draft） |
 | NS3 | ★ | 統計報告審查：實驗單位、重複、不確定性、檢定、圖中統計 | 共用 | `skills/nature-statistics/` | 自我審查、結果判讀 | 強化 `experiment-analysis` 與 `manuscript-review` | 已做（Draft） |
 | NS4 | ★ | 模擬審稿：顯著性、有效性、主要／次要問題；技術問題分類、鑑識式一致性檢查、領域審查關卡 | 共用 | `skills/nature-reviewer/`（`technical-concern-taxonomy.md`、`forensic-consistency-audit.md`） | 自我審查 | 強化 `manuscript-review`；一致性檢查與 CCFA B18 合併 | 已做（Draft） |
