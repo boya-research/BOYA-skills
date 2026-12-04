@@ -29,6 +29,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--categories", help="comma-separated categories to include (default: all)")
     parser.add_argument("--cases", help="comma-separated case IDs to include (default: all)")
     parser.add_argument("--max-calls", type=int, help="abort before running if planned calls exceed this")
+    parser.add_argument("--stop-on-error", action="store_true", help="abort the batch when a call fails with no output (e.g. provider 503)")
     parser.add_argument("--scratch-copy", action="store_true", help="run in a disposable copy of the repo with network access (codex only)")
     parser.add_argument("--output-dir", type=Path)
     parser.add_argument("--dry-run", action="store_true")
@@ -198,8 +199,12 @@ def main() -> int:
                 handle.write(json.dumps(record, ensure_ascii=False) + "\n")
             print(
                 f"{case['id']} run {run}: "
-                f"exit={completed.returncode} static_pass={record['checks']['static_pass']}"
+                f"exit={completed.returncode} static_pass={record['checks']['static_pass']}",
+                flush=True,
             )
+            if args.stop_on_error and completed.returncode != 0 and not output:
+                print("stopping: provider error with no output", file=sys.stderr, flush=True)
+                return 3
     if not args.dry_run:
         manifest = {
             "provider": args.provider,
