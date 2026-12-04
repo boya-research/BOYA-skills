@@ -62,6 +62,16 @@ description: 審稿意見逐條回覆與修改紀錄。當使用者說「幫我�
 
 使用者只要求稽核既有回覆時，只做這一步，不重寫回覆。
 
+### 機器核對與 LaTeX 骨架（Draft）
+
+回覆稿與修改稿都準備好後，跑一次：
+
+```bash
+python3 scripts/check_response.py --response response.tex --manuscript revised/main.tex --ledger ledger.md [--marked marked/main.tex]
+```
+
+它核對：紀錄裡每個編號都有回應、沒有「作者未同意卻標已完成」、引出的修改後文字真的在修改稿、`\ref` 都有對應 `\label`、標記稿去掉標記後與乾淨稿一致。期刊回覆信與附信骨架見 `templates/response-letter.tex`、`templates/cover-letter.tex`。工具只查機械一致性，回應是否答到點仍由作者看。
+
 ## 輸出格式
 
 1. 修改紀錄表（每條意見一列）。

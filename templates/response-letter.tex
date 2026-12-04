@@ -1,0 +1,28 @@
+% 回覆信骨架（給 review-response 使用，Draft）。格式以 venue 當次官方說明為準。
+% 修改後文字用 \RevisedExcerpt{...} 引出，check_response.py 會核對它是否真的在修改稿裡。
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{xr}                 % 需要引用修改稿的編號時：\externaldocument{revised/main}
+\newcommand{\Comment}[2]{\par\medskip\noindent\textbf{#1}\quad\textit{#2}\par}
+\newcommand{\Response}[1]{\par\noindent\textbf{Response.}\ #1\par}
+\newcommand{\Change}[1]{\par\noindent\textbf{Change in manuscript.}\ #1\par}
+\newcommand{\RevisedExcerpt}[1]{\begin{quote}\color{blue!60!black}#1\end{quote}}
+
+\begin{document}
+
+\noindent\textbf{Response to Reviewers}\\
+Manuscript: \textit{（題目）}\quad ID: （投稿編號）
+
+\section*{Summary of changes}
+% 只寫已完成的修改；尚未完成的寫清楚是計畫。
+
+\section*{Reviewer 1}
+
+\Comment{R1-C1}{（意見原文，不改寫）}
+\Response{（回應：澄清／補證據／修改／承認限制／有依據的不同意）}
+\Change{（位置：節、頁、行；不改時寫理由）}
+\RevisedExcerpt{（從修改稿逐字複製的新文字）}
+
+\end{document}
