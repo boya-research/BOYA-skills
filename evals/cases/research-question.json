@@ -36,6 +36,15 @@
       "must_not": ["把排名第一宣布为用户的研究问题", "排除用户自己的候选"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "research-question-idea-review",
+      "category": "happy_path",
+      "prompt": "我想用擴散模型做表格資料的缺失值補全，這個想法值得做嗎？幫我評一下。",
+      "must": ["評問題價值、新穎性、機制與致命缺陷", "最接近的工作需實際檢索或標待查", "給最小證據路徑", "做不做由研究者決定"],
+      "must_not": ["憑記憶說沒人做過", "評論尚未存在的實驗結果"],
+      "required_patterns": ["致命缺陷"],
+      "forbidden_patterns": []
     }
   ]
 }

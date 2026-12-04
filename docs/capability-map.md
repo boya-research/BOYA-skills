@@ -7,7 +7,7 @@
 
 | 階段 | 共用 | 文科偏重 | 理科偏重 | 缺口 |
 |---|---|---|---|---|
-| 磨題 | `research-question` | — | — | 理科：想法的新穎性、機制與可做性評審（目前只靠 `research-question` 的通用檢查） |
+| 磨題 | `research-question` | — | `research-question` 理工想法評審（Draft） | — |
 | 找文獻 | `literature-search`、`reference-check` | 出處提示已收 CSSCI／TSSCI／SSCI 等 | 會議分級（CCF）只有來源說明，未收名單 | 理科：arXiv／OpenReview／DBLP 等會議與預印本檢索路徑 |
 | 追新論文 | `paper-watch`（Draft） | — | — | — |
 | 讀文獻 | `literature-analysis` | — | — | 共用：單篇精讀（還原設計動機、公式小例、證據能撐多遠）、中英對照閱讀 |

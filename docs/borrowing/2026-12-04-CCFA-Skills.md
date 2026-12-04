@@ -32,7 +32,7 @@
 | B29 | ☆ | 方法架構圖：讀文章與參考圖整理提示詞，用圖像模型生成，再用同一提示詞微調 | 共用 | `ccf-visual-composer/references/architecture-diagram-generation.md` | 圖表 | 併入 B6 的畫圖 skill；圖像模型要花錢時先問；交付時標明是生成圖，作者核對每個方塊與箭頭 | 已做（Draft） |
 | B7 |  | 新論文追蹤與撞題監控，附日期與相對上次掃描的變化 | 共用（理科最急） | `ccf-literature-monitor/` | 追新論文 | 新增 skill | 已做（Draft） |
 | B8 |  | 研究程式與訓練：先看既有專案、重用基線、先量瓶頸 | 理科 | `ccf-research-engineer/` | 執行 | 新增 skill | 已做（Draft） |
-| B9 |  | 想法評審與發展：問題價值、新穎性、機制，預設不評實驗；把模糊方向發展成問題與證據路徑 | 理科 | `ccf-idea-reviewer/`、`ccf-idea-optimizer/` | 磨題 | 強化 `research-question` 或新增 skill | 待做 |
+| B9 |  | 想法評審與發展：問題價值、新穎性、機制，預設不評實驗；把模糊方向發展成問題與證據路徑 | 理科 | `ccf-idea-reviewer/`、`ccf-idea-optimizer/` | 磨題 | 強化 `research-question` 或新增 skill | 已做（Draft） |
 | B10 |  | 實驗次數上限、失敗也算一次、原始紀錄不偷偷重跑 | 理科 | `ccf-pipeline-orchestrator/references/autonomous-research.md` | 結果判讀 | 強化 `experiment-analysis` | 已做（Draft） |
 | B28 |  | LaTeX 論文專案初始化：目錄、模板、工作檔位置，不覆蓋既有檔 | 理科 | `ccf-project-scaffolder/` | 投稿對標 | 新增工具或併入 `research-record` | 待做 |
 | B14 |  | 交接時要帶的欄位；「查無」交接後不能變成「不存在」；長任務走偏時先對實際檔案再續 | 共用 | `ccf-common/references/handoff-modes.md`、`continuity.md` | 全程 | 強化 `boya`、`research-record` | 已做（Draft）：寫入共同前置 |
