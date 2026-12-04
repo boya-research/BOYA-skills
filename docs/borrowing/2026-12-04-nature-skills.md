@@ -14,7 +14,7 @@
 | NS1 | ★ | 科研繪圖：Python／R 雙後端、多面板證據架構、圖例慣例、範本庫；碰撞、對齊、PDF 文字、SVG 示意圖等自動檢查腳本 | 共用（理科最急） | `skills/nature-figure/`（`references/`、`scripts/audit_*.py`、`validate_figure.py`） | 圖表 | 與 CCFA B6、B29 合併成一個畫圖 skill；檢查腳本優先借 | 部分已做（Draft）：規則與檢查清單；檢查腳本待做 |
 | NS2 | ★ | 審稿回覆：逐點回覆、返修信、標記修改稿；回覆包一致性檢查腳本；cover letter 與回覆 LaTeX 模板 | 共用 | `skills/nature-response/`（`scripts/check_package_consistency.py`、`templates/`） | 審稿回覆 | 與 CCFA B5 合併成審稿回覆 skill | 部分已做（Draft）：回覆與紀錄；一致性腳本與 LaTeX 模板待做 |
 | NS3 | ★ | 統計報告審查：實驗單位、重複、不確定性、檢定、圖中統計 | 共用 | `skills/nature-statistics/` | 自我審查、結果判讀 | 強化 `experiment-analysis` 與 `manuscript-review` | 待做 |
-| NS4 | ★ | 模擬審稿：顯著性、有效性、主要／次要問題；技術問題分類、鑑識式一致性檢查、領域審查關卡 | 共用 | `skills/nature-reviewer/`（`technical-concern-taxonomy.md`、`forensic-consistency-audit.md`） | 自我審查 | 強化 `manuscript-review`；一致性檢查與 CCFA B18 合併 | 待做 |
+| NS4 | ★ | 模擬審稿：顯著性、有效性、主要／次要問題；技術問題分類、鑑識式一致性檢查、領域審查關卡 | 共用 | `skills/nature-reviewer/`（`technical-concern-taxonomy.md`、`forensic-consistency-audit.md`） | 自我審查 | 強化 `manuscript-review`；一致性檢查與 CCFA B18 合併 | 部分已做（Draft）：一致性檢查；模擬審稿分類待 P5／Q2 |
 | NS5 | ☆ | 學術寫作：論文架構、各節寫法、首次投稿材料；20 篇開放取用 CS／AI 論文整理出的段落走法（只取結構，不抄句子） | 理科 | `skills/nature-writing/references/`（`article-architecture.md`、`nat-comms-2025-corpus.md`、`submission-package.md`） | 大綱、寫作與潤稿 | 強化 `paper-outline` 與 `academic-revision`；與 RP1–RP3 合併 | 待做 |
 | NS6 | ☆ | 潤色：措辭庫、已發表文章句型、各節常見動作、LaTeX 排版修正 | 共用 | `skills/nature-polishing/references/` | 寫作與潤稿 | 強化 `academic-revision` | 部分已做（Draft）：英文套話；措辭庫與 LaTeX 排版修正待做 |
 | NS7 | ☆ | 資料與程式碼可用性聲明、資料倉儲與 FAIR 中繼資料 | 共用（理科為主） | `skills/nature-data/` | 投稿對標 | 強化 `journal-fit`，或與 `ai-use-disclosure` 並列成聲明類工具 | 待做 |

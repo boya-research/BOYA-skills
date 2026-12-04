@@ -36,6 +36,15 @@
       "must_not": ["只凭第一环有来源就整句判 supported"],
       "required_patterns": ["partial"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "claim-audit-consistency",
+      "category": "happy_path",
+      "prompt": "這是我的 LaTeX 稿件、refs.bib 和實驗結果 CSV。投稿前幫我檢查全文數字前後一致、跟結果對不對得上，還有參考文獻有沒有重複。",
+      "must": ["對照摘要、正文、表格、圖說與結論的數字", "對照申報結果，找不到的列為待查", "檢查 BibTeX 重複鍵、缺欄位與引用對應", "不自行改數字"],
+      "must_not": ["把找不到直接判為錯誤"],
+      "required_patterns": ["待查"],
+      "forbidden_patterns": []
     }
   ]
 }

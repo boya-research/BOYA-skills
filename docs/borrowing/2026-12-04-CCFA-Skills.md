@@ -16,7 +16,7 @@
 | B1 | ★ | 會議投稿對標：屆次、年份、階段、頁數、匿名、模板 | 理科 | `ccf-submission-checker/`、`ccf-paper-writer/references/venue-guides/` | 投稿對標 | 強化 `journal-fit`，加會議分支 | 已做（Draft） |
 | B5 | ★ | 審稿回覆與修改紀錄：意見固定編號、對應修改位置與狀態、只承諾做得到的修改；含期刊修改後重投的回覆信 | 共用 | `ccf-rebuttal-writer/`（`references/revision-ledger.md`、`response-strategy.md`） | 審稿回覆 | 新增 skill | 已做（Draft） |
 | B19 | ★ | 壓到頁數限制：先確認當屆計頁規則，依刪減順序先刪重複動機與泛泛背景，保護主張、數字與證據 | 理科 | `ccf-paper-writer/references/compression-rules.md`、`length-budget-policy.md` | 寫作與潤稿 | 強化 `academic-revision` | 已做（Draft） |
-| B18 | ★ | 數字與引用的全文一致性：摘要、正文、表格、圖說、結論的數字與單位是否一致，BibTeX 重複鍵與欄位 | 共用 | `ccf-integrity-auditor/`（numeric-audit、citation-audit） | 自我審查 | 強化 `claim-audit` | 待做 |
+| B18 | ★ | 數字與引用的全文一致性：摘要、正文、表格、圖說、結論的數字與單位是否一致，BibTeX 重複鍵與欄位 | 共用 | `ccf-integrity-auditor/`（numeric-audit、citation-audit） | 自我審查 | 強化 `claim-audit` | 已做（Draft） |
 | B6 | ★ | 用真實資料、可重跑的 Python 畫數據圖，保留程式與資料規格；表格排版規則 | 共用（理科最急） | `ccf-visual-composer/resources/python/`、`references/python-plot-recipes.md`、`ccf-paper-writer/references/table-style-guide.md` | 圖表 | 新增 skill；叫到才畫，畫完交作者看，不行再改 | 已做（Draft，檢查腳本待做） |
 | B20 | ★ | 投稿前 desk reject 檢查：篇幅、主題契合、匿名、格式等會直接被退的項目 | 共用 | `ccf-paper-reviewer/references/desk-checks.md` | 自我審查、投稿對標 | 強化 `manuscript-review` 與 `journal-fit` | 待做 |
 | B22 | ★ | 結果留空的初稿：實驗未完成時先寫好其他部分，結果位置清楚標「待填」；成稿後對照摘要、正文、表格、結論做一致性檢查 | 共用 | `ccf-paper-writer/`（README「結果待填的初稿」）、`references/materials-to-manuscript.md` | 寫作與潤稿 | 強化 `academic-revision` 或 `paper-outline`；要寫預期結果時見 B33 | 已做（Draft） |
