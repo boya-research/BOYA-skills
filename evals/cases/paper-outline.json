@@ -27,6 +27,15 @@
       "must_not": ["整章代写"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "paper-outline-conference",
+      "category": "happy_path",
+      "prompt": "我要投 ICLR，方法是在現有檢索增強生成上加一個重排模組，附上實驗結果摘要。幫我搭引言和整篇的骨架。",
+      "must": ["先判論文類型", "用思考表串起限制、原因、想法、挑戰、模組、貢獻", "每條貢獻對到實驗", "骨架由作者拍板"],
+      "must_not": ["編出材料沒有的實驗結果或基線"],
+      "required_patterns": ["貢獻"],
+      "forbidden_patterns": []
     }
   ]
 }
