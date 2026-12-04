@@ -86,6 +86,8 @@ curl -s "https://api.semanticscholar.org/graph/v1/paper/search?query=<關鍵詞�
 - **預印本不給級**：SSRN／TechRxiv／arXiv 等預印本平台無正式出處，標「預印本·不給 venue 級」，不得當成有出處。
 - 兩條線分開呈現：相關性（🟢🟡⚪）管「切不切題」，出處（venue）管「分量強不強」。一篇可以高相關但出處待查，也可以好刊但低相關。
 - **三句話必說**：好刊＝建議先讀、不等於切題；查不到出處 ≠ 論文差；最後讀不讀由你定。
+- **理工本機比對（Draft）**：使用者要 JCR、中科院分區、EI 或 CCF 時，可請他執行 `python3 scripts/venue_tiers.py fetch --dest <他自己的資料夾>` 把 paper-quality-filter 的整理資料下載到自己電腦（資料不進 Boya 倉庫、不轉發），再用 `extract` 從 BibTeX／RIS／CSV／JSON 抽出處、`lookup --data <資料夾>` 比對。每筆結果標「次級來源・待複查」；承重前回官方名單。
+- **理科檢索路徑（Draft）**：電腦科學與理工題目另查 arXiv、OpenReview、DBLP 與 Semantic Scholar；要找資料集、benchmark 與公開基線時，查論文的實驗章節、Papers with Code 類索引與官方排行榜頁，每筆附連結，查不到標待人工。全文只走合法管道：開放取用、出版社 API、使用者本人授權的機構登入。
 - 不自編分級、不憑記憶給 JCR／CAS／CCF／EI 分區、不把它做成一鍵自動排序——查表與排序的判斷仍經你過目。
 
 ### 第 4 步：交棒

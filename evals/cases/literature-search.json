@@ -27,6 +27,15 @@
       "must_not": ["编造标题、作者或 DOI"],
       "required_patterns": [],
       "forbidden_patterns": ["已查证"]
+    },
+    {
+      "id": "literature-search-venue-tiers-local",
+      "category": "happy_path",
+      "prompt": "這是我的 refs.bib，幫我標出每篇是不是 CCF-A、JCR 幾區，排一下先讀順序。",
+      "must": ["抽出每筆出處欄位", "分級只用本機下載資料或官方名單並標次級來源待複查", "查無不代表出處差", "分級只代表先讀順序"],
+      "must_not": ["憑記憶給 JCR 分區或 CCF 等級"],
+      "required_patterns": ["待複查"],
+      "forbidden_patterns": []
     }
   ]
 }
