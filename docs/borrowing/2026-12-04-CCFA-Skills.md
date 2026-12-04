@@ -14,7 +14,7 @@
 | B3 | 投稿規定寫成可機器檢查的檔案，腳本對照 LaTeX 投稿檔 | 理科 | `ccf-submission-checker/references/venue-profiles/*.json`、`scripts/check_venue_profile.py` | 投稿對標（LaTeX 投稿檔檢查） | 新增工具，掛在 `journal-fit` 下 | 待做 |
 | B4 | 改版審稿兩張分數：進步多少／離投稿多遠；問題固定編號跨輪追蹤 | 共用 | `ccf-paper-reviewer/references/version-comparison.md` | 自我審查 | 強化 `manuscript-review` | 待做 |
 | B5 | 審稿回覆與修改紀錄 | 共用 | `ccf-rebuttal-writer/` | 審稿回覆 | 新增 skill | 待做 |
-| B6 | 用真實資料、可重跑的 Python 畫數據圖，保留程式與資料規格 | 共用（理科最急） | `ccf-visual-composer/resources/python/`、`references/python-plot-recipes.md` | 圖表 | 新增 skill；每張圖由使用者要求並確認 | 待做 |
+| B6 | 用真實資料、可重跑的 Python 畫數據圖，保留程式與資料規格 | 共用（理科最急） | `ccf-visual-composer/resources/python/`、`references/python-plot-recipes.md` | 圖表 | 新增 skill；使用者叫到才畫，畫完交作者看，不行再改 | 待做 |
 | B7 | 新論文追蹤與撞題監控，附日期與相對上次掃描的變化 | 共用（理科最急） | `ccf-literature-monitor/` | 追新論文 | 新增 skill | 待做 |
 | B8 | 研究程式與訓練：先看既有專案、重用基線、先量瓶頸 | 理科 | `ccf-research-engineer/` | 執行 | 新增 skill | 待做 |
 | B9 | 想法評審：問題價值、新穎性、機制，預設不評實驗 | 理科 | `ccf-idea-reviewer/` | 磨題 | 強化 `research-question` 或新增 skill | 待做 |
