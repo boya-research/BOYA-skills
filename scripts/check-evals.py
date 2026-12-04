@@ -82,12 +82,34 @@ def main() -> int:
             if missing_boya:
                 errors.append(f"[boya] missing dispatcher categories: {sorted(missing_boya)}")
 
+    routing_path = REPO / "evals" / "routing" / "routing-quiz.json"
+    routing_count = 0
+    try:
+        routing = json.loads(routing_path.read_text(encoding="utf-8"))
+        covered: set[str] = set()
+        for item in routing.get("items", []):
+            routing_count += 1
+            if not item.get("id") or not item.get("prompt") or not item.get("expected"):
+                errors.append(f"[routing] item needs id, prompt and expected: {item}")
+                continue
+            if item["id"] in seen_ids:
+                errors.append(f"[routing] duplicate id: {item['id']}")
+            seen_ids.add(item["id"])
+            for skill in item["expected"]:
+                if skill not in skill_names:
+                    errors.append(f"[routing {item['id']}] unknown skill: {skill}")
+                covered.add(skill)
+        for skill in sorted(skill_names - covered):
+            errors.append(f"[routing] no quiz item expects {skill}")
+    except (OSError, json.JSONDecodeError) as exc:
+        errors.append(f"[routing] invalid evals/routing/routing-quiz.json: {exc}")
+
     if errors:
         print("Boya structured eval check failed:")
         for error in errors:
             print(f"  - {error}")
         return 1
-    print(f"Boya structured eval check passed: {len(case_files)} skills, {total} cases")
+    print(f"Boya structured eval check passed: {len(case_files)} skills, {total} cases, {routing_count} routing items")
     return 0
 
 

@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "note": "路由小測驗：只考選對 skill。expected 中任一個都算對；受測模型只看到 ROUTER.md 與 prompt。",
+  "items": [
+    {
+      "id": "route-01",
+      "prompt": "我對社群媒體和政治參與有興趣，但不知道題目怎麼定。",
+      "expected": [
+        "research-question",
+        "boya"
+      ]
+    },
+    {
+      "id": "route-02",
+      "prompt": "幫我找近五年關於教師專業發展的英文文獻，擬一下檢索式。",
+      "expected": [
+        "literature-search"
+      ]
+    },
+    {
+      "id": "route-03",
+      "prompt": "這份參考文獻清單裡有幾筆我懷疑是假的，幫我查。",
+      "expected": [
+        "reference-check"
+      ]
+    },
+    {
+      "id": "route-04",
+      "prompt": "這 15 篇文獻幫我做一張比較矩陣，找出共識和分歧。",
+      "expected": [
+        "literature-analysis"
+      ]
+    },
+    {
+      "id": "route-05",
+      "prompt": "我的研究要用制度論還是行動者網絡理論當主框架？",
+      "expected": [
+        "theoretical-framework"
+      ]
+    },
+    {
+      "id": "route-06",
+      "prompt": "我想做半結構式訪談，幫我設計訪談大綱。",
+      "expected": [
+        "research-design"
+      ]
+    },
+    {
+      "id": "route-07",
+      "prompt": "我想比較兩種提示詞對模型準確率的影響，對照組怎麼設？",
+      "expected": [
+        "experiment-design"
+      ]
+    },
+    {
+      "id": "route-08",
+      "prompt": "實驗跑完了，假設 H2 沒過，幫我看這個結果能說到什麼程度。",
+      "expected": [
+        "experiment-analysis"
+      ]
+    },
+    {
+      "id": "route-09",
+      "prompt": "幫我把研究問題、文獻和方法搭成論文大綱。",
+      "expected": [
+        "paper-outline"
+      ]
+    },
+    {
+      "id": "route-10",
+      "prompt": "這段文獻回顧太囉嗦了，用我的文風幫我收緊。",
+      "expected": [
+        "academic-revision"
+      ]
+    },
+    {
+      "id": "route-11",
+      "prompt": "交給老師前幫我挑一下這篇論文的毛病。",
+      "expected": [
+        "manuscript-review"
+      ]
+    },
+    {
+      "id": "route-12",
+      "prompt": "這段說『研究顯示失業率下降 3%』，你核對一下原文有沒有這樣說。",
+      "expected": [
+        "claim-audit"
+      ]
+    },
+    {
+      "id": "route-13",
+      "prompt": "把我的參考文獻全部改成 APA 第 7 版。",
+      "expected": [
+        "citation-format"
+      ]
+    },
+    {
+      "id": "route-14",
+      "prompt": "論文定稿了，幫我寫中英文摘要和關鍵詞。",
+      "expected": [
+        "bilingual-abstract"
+      ]
+    },
+    {
+      "id": "route-15",
+      "prompt": "期刊要求揭露 AI 使用，我用 ChatGPT 改過語法，幫我寫聲明。",
+      "expected": [
+        "ai-use-disclosure"
+      ]
+    },
+    {
+      "id": "route-16",
+      "prompt": "下個月口試，幫我模擬口委可能問的問題。",
+      "expected": [
+        "thesis-defense-prep"
+      ]
+    },
+    {
+      "id": "route-17",
+      "prompt": "我想投 Public Administration Review，作者須知幫我對一下還差什麼。",
+      "expected": [
+        "journal-fit"
+      ]
+    },
+    {
+      "id": "route-18",
+      "prompt": "幫我建立研究檔案，之後換對話可以接著做。",
+      "expected": [
+        "research-record"
+      ]
+    },
+    {
+      "id": "route-19",
+      "prompt": "用我的實驗結果 CSV 畫一張論文用的折線圖，要能重跑。",
+      "expected": [
+        "research-figure"
+      ]
+    },
+    {
+      "id": "route-20",
+      "prompt": "收到三位審稿人的意見，幫我寫 rebuttal。",
+      "expected": [
+        "review-response"
+      ]
+    },
+    {
+      "id": "route-21",
+      "prompt": "我的 PyTorch 訓練一跑就 NaN，幫我找原因。",
+      "expected": [
+        "research-code"
+      ]
+    },
+    {
+      "id": "route-22",
+      "prompt": "這週 arXiv 上有沒有跟我的圖神經網路題目撞車的新論文？",
+      "expected": [
+        "paper-watch"
+      ]
+    },
+    {
+      "id": "route-23",
+      "prompt": "我要做一個系統性回顧，幫我設定 PRISMA 篩選流程。",
+      "expected": [
+        "systematic-review"
+      ]
+    },
+    {
+      "id": "route-24",
+      "prompt": "這篇論文還沒投，想先申請發明專利，幫我寫技術交底書。",
+      "expected": [
+        "patent-draft"
+      ]
+    },
+    {
+      "id": "route-25",
+      "prompt": "我是研究新手，完全不知道從哪開始，帶我走一遍。",
+      "expected": [
+        "boya"
+      ]
+    },
+    {
+      "id": "route-26",
+      "prompt": "我的 LaTeX 投稿檔有沒有違反 NeurIPS 的匿名和頁數規定？",
+      "expected": [
+        "journal-fit"
+      ]
+    },
+    {
+      "id": "route-27",
+      "prompt": "稿子超了一頁，幫我壓到 8 頁，結果和主張不能動。",
+      "expected": [
+        "academic-revision"
+      ]
+    },
+    {
+      "id": "route-28",
+      "prompt": "全文的數字和我的實驗結果表對不對得上？BibTeX 有沒有漏引用？",
+      "expected": [
+        "claim-audit"
+      ]
+    },
+    {
+      "id": "route-29",
+      "prompt": "我有個擴散模型做缺失值補全的想法，值得做嗎？",
+      "expected": [
+        "research-question"
+      ]
+    },
+    {
+      "id": "route-30",
+      "prompt": "我改了第二版，跟上次的審查意見比，這次進步多少？",
+      "expected": [
+        "manuscript-review"
+      ]
+    },
+    {
+      "id": "route-31",
+      "prompt": "把 Markdown 寫的學位論文編成學校規定格式的 Word。",
+      "expected": [
+        "citation-format"
+      ]
+    },
+    {
+      "id": "route-32",
+      "prompt": "下個月開題，幫我把研究問題整理成開題報告。",
+      "expected": [
+        "research-design"
+      ]
+    }
+  ]
+}

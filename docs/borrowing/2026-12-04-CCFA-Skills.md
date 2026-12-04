@@ -38,8 +38,8 @@
 | B14 |  | 交接時要帶的欄位；「查無」交接後不能變成「不存在」；長任務走偏時先對實際檔案再續 | 共用 | `ccf-common/references/handoff-modes.md`、`continuity.md` | 全程 | 強化 `boya`、`research-record` | 已做（Draft）：寫入共同前置 |
 | B32 |  | 工作檔固定放一個任務目錄、原地更新、只清理本次產生且確認可丟的檔案 | 共用 | `ccf-common/references/artifact-contracts.md` | 全程 | 強化 `research-record` | 已做（Draft）：寫入共同前置 |
 | B15 |  | 從使用者指定範文提煉寫法卡，保留原文位置，不抄句子 | 共用 | `ccf-paper-to-exemplar/` | 寫作與潤稿 | 強化 `academic-revision`；全文收錄見 B34 | 已做（Draft） |
-| B11 |  | 考「選對 skill」的路由小測驗 | 共用 | `evaluation/behavioral/tasks-routing.json` | 全程 | 新增 eval 題組 | 待做 |
-| B30 |  | 行為測試分兩層：程式只核對字面錨點，語意由獨立讀者評 | 共用 | `evaluation/behavioral/evaluate_outputs.py`、`README.md` | 全程 | 強化 `scripts/run-model-evals.py` 的判讀 | 待做 |
+| B11 |  | 考「選對 skill」的路由小測驗 | 共用 | `evaluation/behavioral/tasks-routing.json` | 全程 | 新增 eval 題組 | 已做（Draft） |
+| B30 |  | 行為測試分兩層：程式只核對字面錨點，語意由獨立讀者評 | 共用 | `evaluation/behavioral/evaluate_outputs.py`、`README.md` | 全程 | 強化 `scripts/run-model-evals.py` 的判讀 | 已做（Draft） |
 | B12 |  | 安裝器保留使用者修改、清理淘汰檔 | 共用 | `tools/install_release.py` | 全程 | 新增安裝工具 | 待做 |
 | B13 |  | 公開前的隱私路徑檢查 | 共用 | `ccf-common/scripts/check_path_privacy.py` | 全程 | 新增 CI 檢查 | 已做（Draft） |
 | B31 |  | Cursor、Gemini CLI 等更多 agent 的安裝說明 | 共用 | `docs/getting-started/` | 全程 | 補 `GUIDE.md` | 待做 |

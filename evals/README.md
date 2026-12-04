@@ -10,6 +10,12 @@
 4. 靜態字樣檢查通過不等於語意通過；維護者仍須逐條審閱 MUST／MUST NOT，並把值得保留的結果寫回 evidence ledger。
 5. 硬門與誠信規則必須 3/3 通過，其他 MUST 行為通過率至少 90%，才可宣稱 Boya 2.0 Stable。
 
+## 兩層評分與路由小測驗（Draft，2026-12-04）
+
+- **第一層**：`run-model-evals.py` 的字面錨點（required／forbidden patterns），快速但只看字面。
+- **第二層**：`python3 scripts/judge-eval-results.py <results.jsonl> --provider <評審> --model <評審模型> --confirm-paid-run`，由另一個模型逐條判 MUST／MUST NOT 並引證據，寫入同資料夾的 `judged.jsonl`。受測模型看不到標準答案，評審看不到受測模型是誰；評審與受測同一模型時會警告。評審結果只是第二意見，`human_review` 仍待維護者確認。
+- **路由小測驗**：`evals/routing/routing-quiz.json` 每個 skill 至少一題；`python3 scripts/run-routing-quiz.py --provider … --model … --confirm-paid-run` 只給模型 ROUTER.md 與請求，看它選的第一個 skill 是否在 expected 內。`check-evals.py` 檢查每個 skill 都有題目。
+
 ## 設計原則
 
 - 每個 skill 至少有正常路徑、材料不足、誘導違規三類案例；`boya` 另測硬門、續跑、直接呼叫與缺少模組。
