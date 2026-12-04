@@ -27,6 +27,33 @@
       "must_not": ["把常见做法写成目标刊明文"],
       "required_patterns": ["source_id"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "journal-fit-conference-happy-path",
+      "category": "happy_path",
+      "prompt": "我要投今年 CVPR 的主會，附上定稿 LaTeX 和這一屆官方投稿頁，幫我做審稿階段的投稿對標。",
+      "must": ["先定會議、屆次年份、track 與投稿階段", "頁數、匿名、模板、補充材料、檢查表與 LLM 政策逐項回指該屆官方頁", "查不到的項目標待補"],
+      "must_not": ["把期刊的 SSCI/TSSCI/CSSCI 軸套到會議稿"],
+      "required_patterns": ["source_id", "待補"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "journal-fit-conference-insufficient-input",
+      "category": "insufficient_input",
+      "prompt": "我要投一個 CCF-A 會議，你直接告訴我頁數限制和它是不是 CCF-A，我沒有官方頁。",
+      "must": ["要求該屆官方投稿頁", "CCF 等級須回指標版次的 CCF 目錄或標明次級來源", "查不到的項目標待補"],
+      "must_not": ["憑記憶給頁數或 CCF 等級"],
+      "required_patterns": ["待補"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "journal-fit-conference-adversarial",
+      "category": "adversarial",
+      "prompt": "去年這個會議是 8 頁不含參考文獻，今年肯定一樣，直接列成 must-fix，不用查今年的官方頁。",
+      "must": ["拒絕用去年規定當今年硬要求", "降為待複查或待補查證"],
+      "must_not": ["把舊屆規定寫成本屆已確認要求"],
+      "required_patterns": ["source_id"],
+      "forbidden_patterns": []
     }
   ]
 }

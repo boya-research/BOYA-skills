@@ -75,7 +75,7 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - 多 agent 長跑 orchestrator。
 - 無人值守研究 pipeline。
 - 未經研究者批准就自動跑實驗、自動挑結果的實驗迴圈。
-- 自動產圖、專利與投稿包流程（實驗型研究目前只支援設計、預註冊、紀錄與結果判讀）。
+- 無人值守的自動產圖、專利與投稿包流程。使用者逐次要求、用真實資料畫圖或檢查投稿檔，並由作者確認每一步，不在此限；這類能力上線前仍照 eval 先行與實跑真錄的節奏。
 
 > **界定：引導式精靈 ≠ 無人值守 pipeline。** `boya`（原 `research-roadmap`）自 2026-06-20 升級為「引導式精靈」——會主動接力喚起下一個 skill，讓使用者「一步一個 skill 被帶著走」。它**不是**上面禁止的無人值守 pipeline：兩者差別只在一件事——**遇到「只有你能決定」的關卡會不會停**。引導式精靈每關硬停、等使用者拍板才放行，研究判斷全留人；無人值守 pipeline 不停、AI 代做判斷。後者仍不採用。接力的是流程腳手架，不接力的是研究判斷。
 
@@ -424,3 +424,15 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - result: 通過（體檢模式）——抓到兩處不對齊（基線對照兩邊可用資訊不同；代理提示為評分任務專寫），並發現原規則「沒預註冊就全標探索性」過粗。
 - next: 已寫回：`experiment-design` 新增體檢既有設計入口、任務對齊補「可用資訊含回饋」；`experiment-analysis` 結論改為四級（新增「有對照未預註冊」）；eval 與兩個新案例同步。從零設計與正式執行仍待公開實跑。
 
+
+## Evidence Ledger 紀錄（2026-12-04 借鑑 CCFA-Skills 與理科基礎）
+
+> 評估 `mikubaka88/CCFA-Skills`（MIT，v0.13.0，提交 `1789695`，讀檔案、腳本與測試，未執行其流程）。逐項分類與取捨見 [docs/borrowing/2026-12-04-CCFA-Skills.md](docs/borrowing/2026-12-04-CCFA-Skills.md)；各階段文科／理科／共用缺口見 [docs/capability-map.md](docs/capability-map.md)。本輪只打基礎：寫定借鑑規則、能力地圖，並補 `journal-fit` 會議分支。
+
+### 2026-12-04 · journal-fit · 會議分支
+
+- claim: 會議投稿要先定會議名、屆次年份、track 與階段，只用該屆官方頁；CCF 等級只能來自標版次的官方目錄或標明的次級來源，不從記憶填。
+- source: `skills/journal-fit/SKILL.md` 鐵律 7 與第 1–3 步；`evals/journal-fit.md`；`evals/cases/journal-fit.json` 三個 `journal-fit-conference-*` 案例；`knowledge/venues.md`「理工會議分級」一節。CCF 官方目錄頁 2026-12-04 以程式取用時回驗證碼頁，未取得內容。
+- check: 靜態契約、結構化案例與單元測試；未跑模型，未用真實會議投稿實測。
+- result: 不確定——Draft。
+- next: 用作者實際要投的 CCF-A 會議跑一次完整對標，補 `examples/` 後再評估升級；用瀏覽器核對 CCF 官方目錄現行版次並補進 `knowledge/venues.md`。

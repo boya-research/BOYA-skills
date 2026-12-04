@@ -100,7 +100,7 @@ Boya 不適合用來做這些事：
 | 從定稿濃縮中英摘要與關鍵詞 | `bilingual-abstract` |
 | 不確定下一步 | `boya` |
 | 保存專案材料、人工決策與檢查點，以便跨對話繼續 | `research-record` |
-| 投稿前對標目標刊作者須知 | `journal-fit` |
+| 投稿前對標目標期刊作者須知或會議投稿頁 | `journal-fit` |
 
 若你要讓 agent 自己判斷，請它先讀 [ROUTER.md](ROUTER.md)。
 
