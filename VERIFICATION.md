@@ -68,6 +68,8 @@ Boya 1.0 的 15 個工作流均有真實材料與 evidence ledger，該歷史證
 
 ## 刻意不採用的重型設計
 
+> 所有拒絕項（含學術誠信、資料與版權）的理由與決定紀錄集中在 [docs/POSITIONING.md](docs/POSITIONING.md)。
+
 Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個 skill 改成大型自動化框架。因此目前不採用：
 
 - `_shared/` 多份共用片段拼裝。2026-12-04 起改採一份一頁內的共同前置，每個 skill 開工前先套用（見 [借鑑登記 B36](docs/borrowing/2026-12-04-CCFA-Skills.md)）。
