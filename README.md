@@ -102,7 +102,7 @@ flowchart TD
 | [`research-design`](skills/research-design) | 研究設計：方法地圖、起草訪談大綱／問卷＋人工校準、角色扮演預訪談、編碼建議（詮釋留你）、統計謬誤核驗 | 設計 |
 | [`experiment-design`](skills/experiment-design) | 實驗設計與預註冊（Draft）：把要證明的一句話攤成「結果偏哪邊各說什麼」、核對比的是不是同一件事、固定其他條件、配基線與上限、調與驗分開、自動評分配人工對照、先試跑量費用再鎖定 | 實驗設計 |
 | [`experiment-analysis`](skills/experiment-analysis) | 實驗紀錄與結果判讀（Draft）：每次正式執行一張紀錄卡、鎖定後的改動寫偏離紀錄、照預註冊判定假設、每句結論標確認性／有對照未預註冊／探索性／描述性；不利結果照報 | 實驗判讀 |
-| [`paper-outline`](skills/paper-outline) | 論文骨架：選結構模式（IMRaD／綜述／思辨／政策）、長出大綱、段落論證鏈 claim–evidence–warrant（專補推理橋） | 大綱 |
+| [`paper-outline`](skills/paper-outline) | 論文骨架：選結構模式（IMRaD／綜述／思辨／政策）、長出大綱、段落論證鏈 claim–evidence–warrant（專補推理橋）；依作者材料一次起草一節，每句對到材料、缺的標待核（Draft） | 大綱 |
 | [`academic-revision`](skills/academic-revision) | 學術潤稿：依舊文校準作者聲音、修改既有段落、診斷套話與空洞結構；選用 sidecar hash 與批准清單保證「只改這幾段」 | 初稿 |
 | [`manuscript-review`](skills/manuscript-review) | 自我審查（**模擬審查**）：一桌審稿人（方法論／領域／魔鬼代言人／主編）輪審＋誠信自查＋意見分級（必改／可辯／誤讀） | 自審 |
 | [`claim-audit`](skills/claim-audit) | 主張來源查核：優先回源核對數字、因果、比較、趨勢與核心論據；定位原文、留 verdict 與 pass/review/block，不把 DOI 存在當成內容支持 | 主張查核 |

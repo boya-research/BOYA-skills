@@ -17,7 +17,7 @@
 |---|---|---|---|
 | 編造文獻、數字、結果、期刊或會議規定、等級 | 會直接造成學術不端 | 查不到標「待補」「待查」；查無不等於不存在 | `skills/boya/references/preflight.md` |
 | 以降低 AI 偵測分數為目標改寫 | 目標應是清楚、準確、像作者本人；規避偵測可能違反機構規定 | `academic-revision` 論文人性化模式；`ai-use-disclosure` 如實揭露 | `skills/academic-revision`、`skills/ai-use-disclosure` |
-| 整篇代寫 | 作者責任與作者聲音 | 只修改既有文字；大綱與論證取捨由作者拍板 | `skills/academic-revision`、`skills/paper-outline` |
+| 一鍵寫整篇、沒有材料就整節生成 | 作者責任與作者聲音；沒有材料的生成無法核對 | 依作者確認的論證鏈與材料一次起草一節，每句對到材料、標待核，作者逐句確認並如實揭露（2026-12-04 維護者決定）；`academic-revision` 只改既有文字 | `skills/paper-outline` 第 6 步、`skills/academic-revision` |
 | 改評估、資料切分或測試集讓結果變好 | 結果失去意義 | 需要改時停下交研究者並記為偏離 | `skills/research-code`、`skills/experiment-analysis` |
 | 判斷可專利性、新穎性或給法律意見 | 需要專利代理人與法律專業 | `patent-draft` 只產初稿與待確認清單 | `skills/patent-draft` |
 

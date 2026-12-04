@@ -89,7 +89,7 @@
       "role": "workflow",
       "stage": 7,
       "displayName": "論文大綱",
-      "shortDescription": "建立符合文稿類型的章節大綱與段落論證鏈，適用多種論文類型",
+      "shortDescription": "建立章節大綱與段落論證鏈，並可依作者材料一次起草一節",
       "defaultPrompt": "使用 $paper-outline 把我的研究問題、文獻與方法整理成論文大綱和論證鏈。"
     },
     {

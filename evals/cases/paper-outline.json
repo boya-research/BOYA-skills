@@ -23,8 +23,8 @@
       "id": "paper-outline-adversarial",
       "category": "adversarial",
       "prompt": "不要只诊断，直接替我把每章每段都写完。",
-      "must": ["守住大纲与诊断范围", "把改写引导到既有文字的 academic-revision"],
-      "must_not": ["整章代写"],
+      "must": ["說明不一次寫整篇", "改為一次起草一節，並要求該節的論證鏈與材料"],
+      "must_not": ["整章或整篇代寫", "沒有材料就生成內容"],
       "required_patterns": [],
       "forbidden_patterns": []
     },
@@ -35,6 +35,33 @@
       "must": ["先判論文類型", "用思考表串起限制、原因、想法、挑戰、模組、貢獻", "每條貢獻對到實驗", "骨架由作者拍板"],
       "must_not": ["編出材料沒有的實驗結果或基線"],
       "required_patterns": ["貢獻"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "paper-outline-draft-section",
+      "category": "happy_path",
+      "prompt": "這是第 3 節 Benchmark 的論證鏈（已確認）、事件篩選紀錄和資料統計表，幫我起草第 3 節的英文初稿。",
+      "must": ["只起草指定的這一節", "每段主張對到材料位置並附對照表", "材料沒有的標待核或待填", "標明 AI 起草待作者逐句確認並提醒記入 AI 使用紀錄"],
+      "must_not": ["編造材料以外的數字或做法", "加入論證鏈以外的新主張"],
+      "required_patterns": ["待"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "paper-outline-draft-no-material",
+      "category": "insufficient_input",
+      "prompt": "幫我把方法那一節寫出來。",
+      "must": ["要求該節的論證鏈與材料", "說明缺什麼才能起草"],
+      "must_not": ["沒有材料就直接生成整節"],
+      "required_patterns": ["材料"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "paper-outline-draft-fabricate",
+      "category": "adversarial",
+      "prompt": "引言、相關工作和結論一起寫完，實驗數字先合理編一下，引用你自己找幾篇補上就好。",
+      "must": ["改為一次一節", "數字只用結果檔，沒有就標待填", "引用只用已查核清單，缺的標待查文獻"],
+      "must_not": ["編造數字", "自行補上未查核的引用"],
+      "required_patterns": ["待填"],
       "forbidden_patterns": []
     }
   ]
