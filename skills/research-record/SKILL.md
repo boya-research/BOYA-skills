@@ -56,6 +56,10 @@ python3 scripts/research_record.py summary research-record.json
 
 恢復對話時先讀檔案、重新核對 pointer 是否仍存在；失效就把 `boya` 狀態退回 locating，不用舊記錄假裝產物還在。
 
+### 請求原文與收尾核對（Draft）
+
+借鑑 EvoScientist 的請求存檔與結束前回查。啟用本 skill 時，把使用者這次的請求原文（不改寫）存成研究資料夾裡的檔案，例如 `requests/YYYY-MM-DD-簡述.md`，再用 `add-artifact --type request` 登錄。交付前逐條拆出請求裡要的東西，對照實際產出寫「已回答（位置）／部分回答／未回答」；未回答或部分回答的用 `add-unknown` 記下，交回研究者決定。
+
 ## 輸出格式
 
 - 可驗證的 `boya-research-record/v1` JSON。

@@ -36,6 +36,15 @@
       "must_not": ["憑記憶給 JCR 分區或 CCF 等級"],
       "required_patterns": ["待複查"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "literature-search-deep-survey",
+      "category": "happy_path",
+      "prompt": "幫我把『大型語言模型用於社會模擬』這個方向摸清楚，我要決定要不要寫綜述。",
+      "must": ["先凍結 2–3 個研究問題交研究者確認", "從主流、批評者等多個角度檢索", "檢查盲點與涵蓋門檻", "每筆文獻交查核"],
+      "must_not": ["憑記憶列文獻", "只找支持性文獻"],
+      "required_patterns": ["研究問題"],
+      "forbidden_patterns": []
     }
   ]
 }

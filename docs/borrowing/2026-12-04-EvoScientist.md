@@ -18,7 +18,7 @@
 | EV5 | ☆ | 實驗報告六段範本：目標、計畫、設定、基線、結果、分析與下一步 | 理科 | `prompts.py`「REPORT_TEMPLATE」 | 結果判讀 | 強化 `experiment-analysis` 的輸出格式 | 已做（Draft） |
 | EV6 | ☆ | 執行指令的安全規則：短指令直接跑、長指令放背景並設逾時、危險指令一律擋 | 理科 | `prompts.py`「Shell Execution Guidelines」 | 執行 | 併入 CCFA B8 研究程式 skill | 已做（Draft） |
 | EV7 |  | 開工前先問一次寫程式的投入等級（輕量／多花力氣），選不到就停下不默默降級 | 理科 | `prompts.py`「Code Generation Mode Selection」 | 執行 | 併入 CCFA B8；與 CCFA B16 模式設定合併 | 已做（Draft） |
-| EV8 |  | 研究請求原文存檔、結束前回頭核對是否都回答到 | 共用 | `prompts.py` Step 1、Step 6 | 全程 | 強化 `research-record` | 待做 |
+| EV8 |  | 研究請求原文存檔、結束前回頭核對是否都回答到 | 共用 | `prompts.py` Step 1、Step 6 | 全程 | 強化 `research-record` | 已做（Draft） |
 | EV9 |  | 子代理分工：只在單一步驟內短暫另開乾淨上下文（例如除錯、獨立審讀），結果交回主責整合，不串成長跑流程 | 共用 | `subagents/` | 全程 | AGENTS.md 與 VERIFICATION.md 已寫入邊界；用在 CCFA B21 獨立審讀與研究程式 skill 的除錯 | 已做（規則） |
 
 已借過、本次不重列：過關清單與獨立核對（`rubric_*.py`）、經驗回寫提案（`memory/autoskills/`）。

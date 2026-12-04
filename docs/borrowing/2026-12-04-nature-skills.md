@@ -27,7 +27,7 @@
 | NS14 |  | 論文轉組會簡報、圖片轉可編輯簡報 | 共用 | `skills/nature-paper2ppt/`、`skills/nature-image2ppt/` | 口試與揭露 | 強化 `thesis-defense-prep` | 部分已做（Draft）：組會簡報與重建流程；自動轉換工具未做 |
 | NS15 |  | 論文中英對照閱讀、逐頁翻譯 | 共用 | `skills/nature-reader/`、`skills/nature-paper-trans/` | 讀文獻 | 強化 `literature-analysis` | 已做（Draft，規則） |
 | NS16 |  | 論文轉中文發明專利草稿與技術交底書 | 理科 | `skills/nature-paper-to-patent/` | 新缺口：專利 | 新增 skill；先在能力地圖登記缺口 | 已做（Draft） |
-| NS17 |  | 單一領域疊加層的做法（以岩石力學期刊為例） | 理科 | `skills/nature-rockmech/` | 投稿對標 | 作為「學科疊加層」的設計參考 | 待做 |
+| NS17 |  | 單一領域疊加層的做法（以岩石力學期刊為例） | 理科 | `skills/nature-rockmech/` | 投稿對標 | 作為「學科疊加層」的設計參考 | 已做（Draft，設計與骨架；尚無實際學科疊加層） |
 | NS18 |  | 倉庫自檢腳本：README 鏡像、技能索引、中繼資料、工作流檢查 | 共用 | `scripts/validate-*.py` | 全程 | 強化 `scripts/check-skills.py` | 已做（Draft） |
 | NS19 |  | 文獻追蹤管線：多來源搜尋、六面向評分、精讀、歸檔 | 共用 | `skills/nature-literature-pipeline/` | 追新論文 | 與 CCFA B7、FT1–FT4 合併；只借使用者叫到時的單次掃描，排程部分見不借 | 已做（Draft，單次掃描；排程不借） |
 

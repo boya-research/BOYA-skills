@@ -44,7 +44,7 @@ description: 把研究問題、文獻與方法組織成論文大綱和段落論�
 | 政策分析型 | 問題—方案—評估 | 現況—問題診斷—方案—可行性評估—建議 |
 | 實驗／計算型 | 對照實驗、模型評測、演算法或模擬研究 | 緒論—相關研究—方法—實驗設定—結果—討論與限制—結論；章節名稱與篇幅以目標期刊或會議的作者須知為準 |
 
-**理工會議論文**（如 CCF-A 會議）：先分新技術、新問題、benchmark、分析四類，再用思考表（背景、限制、根本原因、關鍵想法、挑戰、模組、貢獻）串起一致性，引言、相關工作、方法、實驗、結論各有寫法。見 [references/conference-paper.md](references/conference-paper.md)（Draft）。
+**理工會議論文**（如 CCF-A 會議）：先分新技術、新問題、benchmark、分析四類，再用思考表（背景、限制、根本原因、關鍵想法、挑戰、模組、貢獻）串起一致性，引言、相關工作、方法、實驗、結論各有寫法。見 [references/conference-paper.md](references/conference-paper.md)（Draft）。大綱定好後若要開 LaTeX 專案，可用 `scripts/scaffold_latex.py --dest <資料夾> --template-dir <作者從官方頁下載的模板> --sections <各節>` 建骨架：模板原樣複製、不覆蓋既有檔，各節檔只放標題與待寫標記，並附投稿規定檔骨架（Draft）。
 
 提醒：人文社科很多論文不是 IMRaD。硬把一篇思辨論文塞進「方法—結果」，會非常彆扭。實驗型論文的結果與限制章節，直接取材 `experiment-analysis` 的結果判讀表與限制清單，結論等級照它標的寫。
 
