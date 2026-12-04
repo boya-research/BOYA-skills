@@ -62,6 +62,8 @@
 
 ## 需維護者決定
 
+> 2026-12-04：維護者決定照建議借實驗迭代工具，已做（Draft）：`skills/research-code/scripts/budget_loop.py`，原創重寫。模板打包仍不借，改記官方連結。
+
 | 項目 | 碰到哪一條 | 借的話怎麼改才守得住 |
 |---|---|---|
 | 有預算的實驗迭代工具：先凍結可改的檔案與次數、時間上限，agent 提出假設、改程式、跑實驗、依結果保留或還原，全部留原始紀錄（`ccf-pipeline-orchestrator/scripts/research_loop.py`、`campaign_budget.py`） | AGENTS.md「未經批准自動跑實驗或自動挑結果」 | 建議借，屬「步驟內自己做完」：使用者先定預算、可改檔案與評估腳本；失敗也算次數、全部紀錄保留；結果一律標探索性，交出最佳候選與全部紀錄；正式結論仍走 `experiment-analysis` 與預註冊 |

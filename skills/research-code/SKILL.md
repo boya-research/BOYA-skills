@@ -54,6 +54,20 @@ description: 在既有研究程式專案中實作方法、重現基線、除錯�
 
 交付改動的檔案清單、執行指令、參數、種子、版本、輸出路徑與目前狀態；正式實驗的紀錄與判讀交 `experiment-analysis`。實驗節奏（先跑基線、一次只改一個變數、失敗也算次數）照 [knowledge/cs-experiments.md](../../knowledge/cs-experiments.md)。
 
+### 第 7 步（選用）：有預算的探索迭代
+
+研究者想讓你在一個範圍內自己試幾輪（例如調一個模組的設計、找訓練配方）時，先和他簽好合約：目標、可以改的檔案、不能改的評估與資料檔、執行指令、主要指標與「至少進步多少才算」、總次數、總時間與單次上限。合約確認後，用 `scripts/budget_loop.py` 執行：
+
+```bash
+python3 scripts/budget_loop.py init --project . --contract contract.json --workdir loop/
+python3 scripts/budget_loop.py run --workdir loop/ --id r0 --hypothesis "基線"
+# 改可改檔 → run → 進步才 keep，否則 restore
+python3 scripts/budget_loop.py decide --workdir loop/ --id r1 --action restore --reason "沒進步"
+python3 scripts/budget_loop.py status --workdir loop/
+```
+
+規則：每個編號只跑一次；失敗、逾時、拒跑都算次數；受保護檔被改過就拒跑；進步沒超過門檻不能保留；預算用完就停，要追加由研究者改合約。交付全部紀錄與最佳候選，標為探索性結果；正式結論照預註冊另跑，交 `experiment-analysis`。
+
 ## 輸出格式
 
 - 改了什麼：檔案與理由。
