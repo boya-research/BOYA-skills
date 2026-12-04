@@ -19,6 +19,7 @@
 | EV6 | ☆ | 執行指令的安全規則：短指令直接跑、長指令放背景並設逾時、危險指令一律擋 | 理科 | `prompts.py`「Shell Execution Guidelines」 | 執行 | 併入 CCFA B8 研究程式 skill | 待做 |
 | EV7 |  | 開工前先問一次寫程式的投入等級（輕量／多花力氣），選不到就停下不默默降級 | 理科 | `prompts.py`「Code Generation Mode Selection」 | 執行 | 併入 CCFA B8；與 CCFA B16 模式設定合併 | 待做 |
 | EV8 |  | 研究請求原文存檔、結束前回頭核對是否都回答到 | 共用 | `prompts.py` Step 1、Step 6 | 全程 | 強化 `research-record` | 待做 |
+| EV9 |  | 子代理分工：只在單一步驟內短暫另開乾淨上下文（例如除錯、獨立審讀），結果交回主責整合，不串成長跑流程 | 共用 | `subagents/` | 全程 | AGENTS.md 與 VERIFICATION.md 已寫入邊界；用在 CCFA B21 獨立審讀與研究程式 skill 的除錯 | 已做（規則） |
 
 已借過、本次不重列：過關清單與獨立核對（`rubric_*.py`）、經驗回寫提案（`memory/autoskills/`）。
 
@@ -35,6 +36,4 @@
 
 ## 需維護者決定
 
-| 項目 | 碰到哪一條 | 借的話怎麼改才守得住 |
-|---|---|---|
-| 子代理分工：規劃、查資料、寫程式、除錯、分析、寫作各一個子代理（`subagents/`） | VERIFICATION.md 刻意不採用：多 agent 長跑 orchestrator | 只在單一步驟內短暫分工，例如除錯時另開一個乾淨上下文；結果交回主責整合，不讓子代理串成長跑流程 |
+無。原列的「子代理分工」2026-12-04 經維護者決定照建議借，列為 EV9。
