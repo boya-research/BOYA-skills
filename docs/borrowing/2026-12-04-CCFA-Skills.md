@@ -41,7 +41,7 @@
 | B11 |  | 考「選對 skill」的路由小測驗 | 共用 | `evaluation/behavioral/tasks-routing.json` | 全程 | 新增 eval 題組 | 待做 |
 | B30 |  | 行為測試分兩層：程式只核對字面錨點，語意由獨立讀者評 | 共用 | `evaluation/behavioral/evaluate_outputs.py`、`README.md` | 全程 | 強化 `scripts/run-model-evals.py` 的判讀 | 待做 |
 | B12 |  | 安裝器保留使用者修改、清理淘汰檔 | 共用 | `tools/install_release.py` | 全程 | 新增安裝工具 | 待做 |
-| B13 |  | 公開前的隱私路徑檢查 | 共用 | `ccf-common/scripts/check_path_privacy.py` | 全程 | 新增 CI 檢查 | 待做 |
+| B13 |  | 公開前的隱私路徑檢查 | 共用 | `ccf-common/scripts/check_path_privacy.py` | 全程 | 新增 CI 檢查 | 已做（Draft） |
 | B31 |  | Cursor、Gemini CLI 等更多 agent 的安裝說明 | 共用 | `docs/getting-started/` | 全程 | 補 `GUIDE.md` | 待做 |
 | B16 |  | 輕量／深入等模式，讓使用者決定多做幾輪複核 | 共用 | `ccf-common/scripts/preferences.py` | 全程 | 先放 Desktop 設定評估 | 待做 |
 | B17 |  | 一篇公開論文從頭跑到尾的展示 | 共用 | `demo/attention-is-all-you-need/` | 全程 | 新增範例 | 待做 |

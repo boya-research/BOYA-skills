@@ -254,6 +254,24 @@ def main() -> int:
     if set(targets) != EXPECTED_SKILLS or len(targets) != len(EXPECTED_SKILLS):
         errors.append("ROUTER must contain each Boya 2.0 skill exactly once")
 
+    # 倉庫自檢（借鑑 nature-skills NS18）：目錄、README、GUIDE 與 catalog 要和實際 skill 一致
+    try:
+        catalog = json.loads((REPO / "skills-catalog.json").read_text(encoding="utf-8"))
+        catalog_ids = {item.get("id") for item in catalog.get("skills", [])}
+        if catalog_ids != actual or catalog.get("skillCount") != len(actual):
+            errors.append("[skills-catalog.json] skills and skillCount must match skill directories")
+    except (OSError, json.JSONDecodeError) as exc:
+        errors.append(f"[skills-catalog.json] invalid JSON: {exc}")
+    readme = (REPO / "README.md").read_text(encoding="utf-8")
+    guide = (REPO / "GUIDE.md").read_text(encoding="utf-8")
+    if f"skills-{len(actual)}-" not in readme:
+        errors.append(f"[README.md] badge must state {len(actual)} skills")
+    for skill in sorted(actual):
+        if f"(skills/{skill})" not in readme:
+            errors.append(f"[README.md] missing skill table row for {skill}")
+        if f"`{skill}`" not in guide:
+            errors.append(f"[GUIDE.md] missing {skill}")
+
     for manifest_path in (REPO / ".codex-plugin/plugin.json", REPO / ".claude-plugin/plugin.json"):
         try:
             manifest = json.loads(manifest_path.read_text(encoding="utf-8"))

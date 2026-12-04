@@ -19,6 +19,8 @@ jobs:
           python-version: "3.11"
       - name: Check skill contracts and links
         run: python3 scripts/check-skills.py --check
+      - name: Check privacy (paths and secrets)
+        run: python3 scripts/check-privacy.py
       - name: Check structured eval cases
         run: python3 scripts/check-evals.py
       - name: Report stale curated sources (informational)
