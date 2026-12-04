@@ -11,11 +11,11 @@
 
 | 編號 | 優先 | 項目 | 類別 | 對方位置 | 對到能力地圖 | 建議做法 | 狀態 |
 |---|---|---|---|---|---|---|---|
-| FT1 | ☆ | 研究輪廓：核心主題、次要主題、方法、排除主題、每週能讀多少；沒有輪廓時從最近 5–10 篇核心論文起草 | 共用 | `references/research-profile-template.md`、`references/example-profile.md` | 追新論文 | 新增追新論文 skill 的輸入；與 CCFA B7 合併 | 已做（Draft，規則；掃描腳本待做） |
-| FT2 | ☆ | 使用者叫到時掃描最近 N 天新論文，以 DOI／OpenAlex 去重，記住上次掃到哪裡 | 共用（理科最急） | `scripts/scan_recent_papers.py` | 追新論文 | 單次掃描由使用者觸發；狀態檔放使用者的研究資料夾 | 已做（Draft，規則；掃描腳本待做） |
-| FT3 | ☆ | 摘要缺漏三路補齊、依輪廓分類，弱相關保留並標低相關 | 共用 | `scripts/enrich_abstracts.py`、`scripts/screen_by_profile.py` | 追新論文 | 同上 | 已做（Draft，規則；掃描腳本待做） |
-| FT4 | ☆ | 頂刊家族種子清單與期刊池規則；分級取不到時照實說，不猜 | 理科 | `references/top-journal-families.md`、`references/source-and-selection-rules.md` | 追新論文 | 理科期刊池起點；電腦科學會議另補 arXiv／OpenReview（CCFA B7） | 已做（Draft，規則；掃描腳本待做） |
-| FT5 |  | 日報、週報、待讀清單與提醒的輸出範本；可輸出成 Excel 或筆記；從已篩選資料一次產出週報 | 共用 | `references/output-templates.md`、`references/display-output-options.md`、`scripts/render_display_outputs.py`、`scripts/auto_weekly_report.py` | 追新論文 | 新 skill 的輸出格式 | 已做（Draft，規則；掃描腳本待做） |
+| FT1 | ☆ | 研究輪廓：核心主題、次要主題、方法、排除主題、每週能讀多少；沒有輪廓時從最近 5–10 篇核心論文起草 | 共用 | `references/research-profile-template.md`、`references/example-profile.md` | 追新論文 | 新增追新論文 skill 的輸入；與 CCFA B7 合併 | 已做（Draft） |
+| FT2 | ☆ | 使用者叫到時掃描最近 N 天新論文，以 DOI／OpenAlex 去重，記住上次掃到哪裡 | 共用（理科最急） | `scripts/scan_recent_papers.py` | 追新論文 | 單次掃描由使用者觸發；狀態檔放使用者的研究資料夾 | 已做（Draft） |
+| FT3 | ☆ | 摘要缺漏三路補齊、依輪廓分類，弱相關保留並標低相關 | 共用 | `scripts/enrich_abstracts.py`、`scripts/screen_by_profile.py` | 追新論文 | 同上 | 已做（Draft） |
+| FT4 | ☆ | 頂刊家族種子清單與期刊池規則；分級取不到時照實說，不猜 | 理科 | `references/top-journal-families.md`、`references/source-and-selection-rules.md` | 追新論文 | 理科期刊池起點；電腦科學會議另補 arXiv／OpenReview（CCFA B7） | 已做（Draft） |
+| FT5 |  | 日報、週報、待讀清單與提醒的輸出範本；可輸出成 Excel 或筆記；從已篩選資料一次產出週報 | 共用 | `references/output-templates.md`、`references/display-output-options.md`、`scripts/render_display_outputs.py`、`scripts/auto_weekly_report.py` | 追新論文 | 新 skill 的輸出格式 | 已做（Draft） |
 
 ### 文科
 

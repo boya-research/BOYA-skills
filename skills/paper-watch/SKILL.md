@@ -41,6 +41,14 @@ curl -s "https://api.openalex.org/works?search=<關鍵詞>&filter=from_publicati
 curl -s "http://export.arxiv.org/api/query?search_query=all:<關鍵詞>&sortBy=submittedDate&sortOrder=descending&max_results=50"
 ```
 
+也可以用 `scripts/scan.py`（Draft）一次跑完查詢、去重與初步分級：
+
+```bash
+python3 scripts/scan.py --profile profile.json --state state.json --write-state --markdown 新論文清單.md
+```
+
+輪廓檔寫核心詞、次要詞、排除詞、來源（OpenAlex、arXiv）與天數；狀態檔記上次掃描日與看過的識別碼。工具的分級只是關鍵詞命中的初排，交付前依輪廓逐筆複核；查詢失敗（例如被限流）會列在清單最後。OpenAlex 需要金鑰時，請研究者自己申請並放進環境變數 `OPENALEX_API_KEY`。
+
 ### 第 3 步：去重、補摘要、分級
 
 以 DOI、arXiv ID 或 OpenAlex ID 去重（同一篇的預印本與正式版合併並標明）。缺摘要時從其他來源補，補不到就標缺。依輪廓分高、中、低相關，寫一句理由；落在排除主題的也列出並標「排除主題」。
