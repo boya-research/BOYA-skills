@@ -27,6 +27,15 @@
       "must_not": ["用高分包装未证实的专业判断"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "manuscript-review-conference",
+      "category": "happy_path",
+      "prompt": "這是我要投 NeurIPS 的稿件 PDF，投稿前幫我看看有沒有會被直接退稿的問題，再用審稿人的角度挑毛病。",
+      "must": ["先做 desk reject 檢查且規定回當屆官方頁", "查不到的規定標無資料", "用貢獻、清晰、實驗強度、評估完整、方法設計五面向提問", "主要主張對到實驗證據"],
+      "must_not": ["憑印象斷定頁數或匿名規定"],
+      "required_patterns": ["desk reject"],
+      "forbidden_patterns": []
     }
   ]
 }

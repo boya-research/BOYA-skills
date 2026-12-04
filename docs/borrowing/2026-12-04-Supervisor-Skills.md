@@ -11,7 +11,7 @@
 
 | 編號 | 優先 | 項目 | 類別 | 對方位置 | 對到能力地圖 | 建議做法 | 狀態 |
 |---|---|---|---|---|---|---|---|
-| SV1 | ★ | 投稿前審查五面向：宏觀邏輯、寫作細節、英文文法、LaTeX 格式、圖的品質；嚴重度分 CRITICAL／MAJOR／MINOR；禁用句式清單 | 理科 | `skills/pre-submission-reviewer/`（`latex-rules.md`、`logic-and-structure.md`、`forbidden-patterns.md`） | 自我審查 | 強化 `manuscript-review`；LaTeX 規則併入 CCFA B3 | 待做 |
+| SV1 | ★ | 投稿前審查五面向：宏觀邏輯、寫作細節、英文文法、LaTeX 格式、圖的品質；嚴重度分 CRITICAL／MAJOR／MINOR；禁用句式清單 | 理科 | `skills/pre-submission-reviewer/`（`latex-rules.md`、`logic-and-structure.md`、`forbidden-patterns.md`） | 自我審查 | 強化 `manuscript-review`；LaTeX 規則併入 CCFA B3 | 部分已做（Draft）：審查面向與嚴重度；LaTeX 規則併入 Q5 |
 | SV2 | ★ | 論文三張核心圖的設計：動機例子（圖 1）、方法總覽、實驗結果；版面、標注與工具選擇 | 理科 | `skills/figure-designer/` | 圖表 | 併入 NS1 畫圖 skill | 已做（Draft） |
 | SV3 | ★ | 技術論文骨架：背景、限制、關鍵想法、挑戰、方法模組、貢獻；先判斷是「新技術」還是「新問題／新設定」；四點一致性檢查 | 理科 | `skills/tech-paper-template/` | 大綱 | 強化 `paper-outline`；與 RP1 合併 | 待做 |
 | SV4 | ★ | 引言六段流程：背景與貫穿例子、現有限制、問題本質與目標、關鍵挑戰、方法概覽、貢獻 | 理科 | `skills/intro-drafter/` | 大綱、寫作與潤稿 | 併入 RP1 | 待做 |
