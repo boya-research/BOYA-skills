@@ -1,0 +1,27 @@
+{
+  "_說明": "照當屆官方投稿頁填寫；每條規則的 source_id 對到 journal-fit 來源表。不知道的欄位整段刪掉，不要猜。以下數值僅為格式示意，不是任何會議的真實規定。",
+  "venue": "（會議或期刊名）",
+  "year": "（年份）",
+  "stage": "審稿稿",
+  "documentclass": {"name": "article", "source_id": "S1"},
+  "required_packages": [
+    {"name": "（模板套件名）", "options": ["review"], "source_id": "S1"}
+  ],
+  "forbidden_patterns": [
+    {"label": "改頁面邊界", "pattern": "\\\\usepackage(\\[[^\\]]*\\])?\\{geometry\\}", "source_id": "S2"},
+    {"label": "負值垂直間距", "pattern": "\\\\vspace\\*?\\{\\s*-", "source_id": "S2"}
+  ],
+  "anonymity": {
+    "required": true,
+    "source_id": "S2",
+    "patterns": {
+      "致謝段落": "\\\\(section|subsection)\\*?\\{(Acknowledg|致謝)",
+      "可能洩漏身分的程式碼連結": "github\\.com/(?!anonymous)",
+      "作者電子郵件": "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[a-z]{2,}"
+    }
+  },
+  "required_text": [
+    {"label": "LLM 使用聲明", "pattern": "(LLM|Large Language Model)", "source_id": "S3"}
+  ],
+  "max_pages": {"value": 0, "counting": "（照官方頁寫：參考文獻、附錄是否計入）", "source_id": "S1"}
+}

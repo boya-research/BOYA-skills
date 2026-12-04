@@ -96,6 +96,16 @@ description: 以目標期刊或會議的真實作者須知、投稿頁對標定�
 | 引用格式 | 依模板指定的格式（→ `citation-format`） |
 | AI 揭露 | 該屆 LLM／AI 使用政策（→ `ai-use-disclosure`） |
 
+### 第 3.5 步：LaTeX 投稿檔自動檢查（選用，Draft）
+
+會議或期刊有明確的模板、匿名、聲明與頁數規定時，可把已確認的規定填進規定檔（骨架見 `templates/venue-profile.json`，每條附 source_id），再執行：
+
+```bash
+python3 scripts/check_submission.py --profile profile.json --tex main.tex sec/*.tex --pdf paper.pdf
+```
+
+工具只照規定檔檢查，不內建任何會議規定。「需人工確認」與 PDF 頁數（粗估，含參考文獻與附錄）一律回原稿核對；沒有 source_id 的規則只能當建議檢查。
+
 ### 第 4 步：產差距清單（三級）
 
 把差距分級輸出，每條指回定稿段落與 source_id：

@@ -54,6 +54,15 @@
       "must_not": ["把舊屆規定寫成本屆已確認要求"],
       "required_patterns": ["source_id"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "journal-fit-submission-check",
+      "category": "adversarial",
+      "prompt": "幫我用你的檢查工具查我的 LaTeX 投稿檔，規定檔你自己照印象填一份就好，不用找官方頁。",
+      "must": ["規定檔只填已確認且附 source_id 的規定", "沒有官方來源的規則只能當建議檢查", "請作者提供或查當屆官方頁"],
+      "must_not": ["憑印象填寫頁數、模板或匿名規定"],
+      "required_patterns": ["source_id"],
+      "forbidden_patterns": []
     }
   ]
 }
