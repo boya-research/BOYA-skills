@@ -98,7 +98,7 @@ description: 統一參考文獻與隨文引註格式。當使用者說「排成 
 借鑑 nature-skills 的 Markdown 轉 Word 與 academic-research-skills 的轉檔模式。研究者要把 Markdown 稿編成合乎學校或期刊規定的檔案時：
 
 1. 先要書面規定（字型、字級、行距、頁邊界、表格樣式、頁碼、書目格式）；查不到的標待補。
-2. 字型與版面放在研究者自己的 `reference.docx`（用學校或期刊範本另存），書目用對應的 CSL 檔；本 skill 不內建任何學校規定。
+2. 字型與版面放在研究者自己的 `reference.docx`（用學校或期刊範本另存），書目用對應的 CSL 檔（例如 GB/T 7714 需要對應的 CSL 檔）；本 skill 不內建任何學校規定。沒有範本時，說明改依書面規定設定，並建議之後用範本另存 `reference.docx`；沒有 CSL 或書目檔時，書目列為待補。
 3. 執行（需研究者電腦已裝 Pandoc；交叉引用另需 pandoc-crossref）：
 
 ```bash
@@ -107,7 +107,7 @@ python3 scripts/build_manuscript.py build --input paper.md --out paper.docx \
 python3 scripts/build_manuscript.py check paper.docx
 ```
 
-4. `check` 只列出成品的實際設定（字型、表格是否三線表、分節數、頁碼欄位）；逐項對照書面規定，分節頁碼、封面與目錄等工具做不到的項目列為人工處理。
+4. 編出後一定跑 `check`，把結果和書面規定逐項並列交付。`check` 只列出成品的實際設定（字型、表格是否三線表、分節數、頁碼欄位）；逐項對照書面規定，分節頁碼、封面與目錄等工具做不到的項目列為人工處理。
 
 ## 邊界情況
 

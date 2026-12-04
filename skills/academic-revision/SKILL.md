@@ -115,7 +115,7 @@ python3 scripts/revision_patch.py apply --manifest draft.manifest.json --patch r
 
 ## 邊界情況
 
-- 沒有乾淨的舊文可校準 → 提醒：先別讓 AI 定調，從你自己寫的草稿裡找你的聲音，AI 只做局部微調。
+- 沒有乾淨的舊文可校準 → 明說：沒有作者本人的文字樣本，就無法可靠校準聲音；先別讓 AI 定調，從你自己寫的草稿裡找你的聲音，AI 只做局部微調。連草稿都沒有時，先請作者給草稿，不憑空生成文風。
 - 投英文期刊 → 文風校準與 AI 腔在英文裡有另一套指紋（如 "delve""tapestry""it's worth noting"），原理相同。
 - 與前後串用：骨架（paper-outline）→ 本 skill 填血肉 → manuscript-review 會再抓一次 AI 腔與論證漏洞。
 - **讀起來鬆散／邏輯斷，不只是詞句問題** → 先回 `paper-outline` 跑「逆向體檢」（反推骨架、逐段對主線），把結構性鬆散找出來再來潤詞句。潤稿治不了論證鬆散（守鐵律 1）。
