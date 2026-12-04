@@ -1,0 +1,4 @@
+interface:
+  display_name: "系統性回顧"
+  short_description: "依 PRISMA 2020 管理計畫書、篩選紀錄與流程圖數字，納排由研究者裁決，數字只從紀錄算"
+  default_prompt: "使用 $systematic-review 幫我起草系統性回顧計畫書，並設定篩選紀錄。"

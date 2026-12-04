@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "boya",
   "version": "2.2.0",
-  "skillCount": 23,
+  "skillCount": 24,
   "skills": [
     {
       "id": "boya",
@@ -187,6 +187,14 @@
       "displayName": "研究程式與訓練",
       "shortDescription": "在既有研究專案實作方法、除錯與量測瓶頸，不改評估與資料切分，不編造執行結果",
       "defaultPrompt": "使用 $research-code 在我的研究程式專案裡實作這個方法，保留原本的訓練與評估介面。"
+    },
+    {
+      "id": "systematic-review",
+      "role": "workflow",
+      "stage": 4,
+      "displayName": "系統性回顧",
+      "shortDescription": "依 PRISMA 2020 管理計畫書、篩選紀錄與流程圖數字，納排由研究者裁決，數字只從紀錄算",
+      "defaultPrompt": "使用 $systematic-review 幫我起草系統性回顧計畫書，並設定篩選紀錄。"
     }
   ]
 }

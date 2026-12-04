@@ -22,7 +22,7 @@
 | 格式 | `citation-format`、`bilingual-abstract` | APA／Chicago／MLA 有內建細則 | IEEE／ACM 只依使用者給的官方規範 | 理科：BibTeX 與 IEEE／ACM 引用規範；共用：Markdown 轉合規 Word／LaTeX |
 | 投稿對標 | `journal-fit` | 期刊 | 會議分支（Draft，2026-12-04 加入） | 理科：LaTeX 投稿檔自動檢查（頁數、匿名、模板版本） |
 | 審稿回覆 | `review-response`（Draft） | — | — | 共用：回覆包一致性腳本、LaTeX 回覆模板 |
-| 系統性回顧 | — | — | — | 共用：PRISMA 篩選與統合分析 |
+| 系統性回顧 | `systematic-review`（Draft） | — | — | — |
 | 聲明與專利 | `ai-use-disclosure` | — | — | 共用：資料與程式碼可用性聲明；理科：論文轉專利草稿 |
 | 口試與揭露 | `thesis-defense-prep`、`ai-use-disclosure` | — | — | — |
 | 全程 | `boya`、`research-record` | — | — | 共用：選「文科包／理科包／全套」的安裝組合 |
