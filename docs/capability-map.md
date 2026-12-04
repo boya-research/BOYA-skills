@@ -19,7 +19,7 @@
 | 大綱 | `paper-outline` | 思辨、政策結構 | IMRaD | — |
 | 寫作與潤稿 | `academic-revision` | — | — | 共用：從使用者指定範文提煉寫法（不抄句子）、結果留空的初稿；理科：壓到會議頁數限制 |
 | 自我審查 | `manuscript-review`、`claim-audit` | — | — | 共用：數字與引用的全文一致性、desk reject 檢查、獨立審讀、改版前後兩張分數（進步多少／離投稿多遠）、問題固定編號跨輪追蹤 |
-| 格式 | `citation-format`、`bilingual-abstract` | APA／Chicago／MLA 有內建細則 | IEEE／ACM 只依使用者給的官方規範 | 理科：BibTeX 與 IEEE／ACM 引用規範；共用：Markdown 轉合規 Word／LaTeX |
+| 格式 | `citation-format`、`bilingual-abstract` | APA／Chicago／MLA 有內建細則 | BibTeX 整理（Draft）；IEEE／ACM 只依使用者給的官方規範 | 共用：Markdown 轉合規 Word／LaTeX 已有工具（Draft），待真實學校規定實跑 |
 | 投稿對標 | `journal-fit` | 期刊 | 會議分支（Draft，2026-12-04 加入） | 理科：LaTeX 投稿檔自動檢查（頁數、匿名、模板版本） |
 | 審稿回覆 | `review-response`（Draft） | — | — | 共用：回覆包一致性腳本、LaTeX 回覆模板 |
 | 系統性回顧 | `systematic-review`（Draft） | — | — | — |

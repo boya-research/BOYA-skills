@@ -93,6 +93,22 @@ description: 統一參考文獻與隨文引註格式。當使用者說「排成 
 - 重複鍵、引用了但書目沒有、書目有但沒引用，可用 `claim-audit` 的 `consistency_scan.py bibtex` 找出。
 - IEEE、ACM 等規範細節只依使用者提供的官方說明或模板，查不到標待補。
 
+## 編成 Word、LaTeX 或 PDF（Draft）
+
+借鑑 nature-skills 的 Markdown 轉 Word 與 academic-research-skills 的轉檔模式。研究者要把 Markdown 稿編成合乎學校或期刊規定的檔案時：
+
+1. 先要書面規定（字型、字級、行距、頁邊界、表格樣式、頁碼、書目格式）；查不到的標待補。
+2. 字型與版面放在研究者自己的 `reference.docx`（用學校或期刊範本另存），書目用對應的 CSL 檔；本 skill 不內建任何學校規定。
+3. 執行（需研究者電腦已裝 Pandoc；交叉引用另需 pandoc-crossref）：
+
+```bash
+python3 scripts/build_manuscript.py build --input paper.md --out paper.docx \
+  --reference-doc reference.docx --bib refs.bib --csl style.csl --crossref --three-line-tables
+python3 scripts/build_manuscript.py check paper.docx
+```
+
+4. `check` 只列出成品的實際設定（字型、表格是否三線表、分節數、頁碼欄位）；逐項對照書面規定，分節頁碼、封面與目錄等工具做不到的項目列為人工處理。
+
 ## 邊界情況
 
 - **條目資訊嚴重不全** → 只能轉到「待補」狀態，明說無法完成，不能硬排。

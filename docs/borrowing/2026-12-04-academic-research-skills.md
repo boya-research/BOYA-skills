@@ -20,7 +20,7 @@
 | AR7 | ☆ | 審稿校準：用已知結果的論文量審稿判斷準不準 | 共用 | `academic-paper-reviewer/references/calibration_mode_protocol.md` | 自我審查 | 作為 `manuscript-review` 的 eval 設計參考 | 部分已做（Draft）：寫入規則；校準集待建 |
 | AR8 |  | 跨模型核對、標準答案隔離 | 共用 | `shared/cross_model_verification.md`、`shared/ground_truth_isolation_pattern.md` | 全程 | 強化 `scripts/run-model-evals.py` 與 CCFA B30 | 待做 |
 | AR9 |  | 書目誠信訊號 | 共用 | `shared/bibliographic_integrity_signals.md` | 找文獻 | 強化 `reference-check` | 已做（Draft） |
-| AR10 |  | 轉檔成 LaTeX／Word（經 Pandoc）／PDF | 共用 | `MODE_REGISTRY.md`（format-convert） | 格式 | 與 NS10 合併 | 待做 |
+| AR10 |  | 轉檔成 LaTeX／Word（經 Pandoc）／PDF | 共用 | `MODE_REGISTRY.md`（format-convert） | 格式 | 與 NS10 合併 | 已做（Draft，併入 NS10） |
 | AR11 |  | 拒絕清單寫成獨立定位文件：每條附理由與設計紀錄 | 共用 | `POSITIONING.md` | 全程 | 對照 `VERIFICATION.md`「刻意不採用」補理由 | 待做 |
 
 ### 文科

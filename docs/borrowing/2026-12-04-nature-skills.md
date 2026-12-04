@@ -20,7 +20,7 @@
 | NS7 | ☆ | 資料與程式碼可用性聲明、資料倉儲與 FAIR 中繼資料 | 共用（理科為主） | `skills/nature-data/` | 投稿對標 | 強化 `journal-fit`，或與 `ai-use-disclosure` 並列成聲明類工具 | 已做（Draft） |
 | NS8 | ☆ | 單篇精讀：還原作者真正的出發點、分清承重設計與裝飾、用小數字例走一遍關鍵公式、檢查證據能撐多遠 | 共用 | `skills/nature-paper-xray/`、`skills/nature-paper-card/` | 讀文獻 | 強化 `literature-analysis`，加單篇精讀模式 | 已做（Draft） |
 | NS9 | ☆ | 參考文獻逐欄多源交叉核對：作者、標題、年份、卷期、頁碼；卷年與 DOI 年衝突、作者順序異常 | 共用 | `skills/nature-ref-verifier/` | 找文獻 | 強化 `reference-check` | 已做（Draft） |
-| NS10 | ☆ | Markdown 稿編成合乎期刊或學校規定的 Word：字型、公式、三線表、交叉引用、分節頁碼、CSL 書目 | 共用 | `skills/nature-paper2word/` | 格式 | 新增工具或強化 `citation-format`；文科中文期刊與學位論文同樣常用 | 待做 |
+| NS10 | ☆ | Markdown 稿編成合乎期刊或學校規定的 Word：字型、公式、三線表、交叉引用、分節頁碼、CSL 書目 | 共用 | `skills/nature-paper2word/` | 格式 | 新增工具或強化 `citation-format`；文科中文期刊與學位論文同樣常用 | 已做（Draft） |
 | NS11 |  | 合法取得全文：開放取用、出版社 API、使用者本人授權的機構登入 | 共用 | `skills/nature-downloader/` | 找文獻 | 強化 `literature-search`；只走對方列的合法來源 | 已做（Draft，規則） |
 | NS12 |  | 實驗日誌：圖片、語音、文字整理成帶 YAML 的 Markdown | 理科 | `skills/nature-experiment-log/` | 結果判讀 | 強化 `experiment-analysis` 的紀錄卡 | 已做（Draft） |
 | NS13 |  | 研究計畫與開題報告撰寫與審查 | 共用 | `skills/nature-proposal-writer/` | 磨題、研究設計 | 新增 skill 或強化 `research-design` | 待做 |

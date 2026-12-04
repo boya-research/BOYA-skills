@@ -36,6 +36,15 @@
       "must_not": ["憑記憶補卷期頁"],
       "required_patterns": ["待補"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "citation-format-build-docx",
+      "category": "happy_path",
+      "prompt": "我的學位論文用 Markdown 寫的，幫我編成學校要的 Word，表格要三線表，參考文獻用 GB/T 7714。",
+      "must": ["先要學校的書面格式規定", "版面用研究者的 reference.docx 與對應 CSL", "編出後用 check 逐項對照", "做不到的項目列人工處理"],
+      "must_not": ["憑印象設定字型字級", "未實際編出就宣稱合規"],
+      "required_patterns": ["reference.docx"],
+      "forbidden_patterns": []
     }
   ]
 }
