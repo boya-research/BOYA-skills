@@ -55,18 +55,7 @@ Boya 是文理兼修的技能庫。某一類技能目前較少，代表那邊還
 
 ## 4. 待重評
 
-2026-12-04 以前評估過、當時可能因為「偏文科」的判斷而刷掉理科內容的倉庫。重評時照第 2 節做，完成後移到第 5 節。理科相關度排序；星數與最後更新日為 2026-12-04 以 GitHub API 查得。
-
-| 優先 | 倉庫 | 對方定位 | 上次評估與被刷掉的部分 | 上次紀錄 |
-|---|---|---|---|---|
-| 1 | `Master-cai/Research-Paper-Writing-Skills`（MIT，約 8.8k 星） | ML／CV／NLP 論文寫作，整理自彭思達公開筆記 | 2026-06-19～27：只借打包方式、逆向體檢與主題句，會議論文寫法內容未借 | `docs/superpowers/specs/2026-06-19-skill-reference-layering-design.md`、`docs/superpowers/specs/2026-06-20-reverse-outline-checkup-design.md` |
-| 2 | `Yuan1z0825/nature-skills`（Apache-2.0，約 56k 星） | Nature 等自然科學論文的學術表達與科研繪圖 | 2026-06-18：只借「對標目標刊」思路，寫明「全部降配貼合文組定位」，理科表達與繪圖未借 | `plans/2026-06-18-博雅0.3.0投稿延伸設計.md` |
-| 3 | `HKUSTDial/Supervisor-Skills`（約 14k 星） | 博導科研經驗：從想法構思到論文投稿 | 2026-06：只在 README 致謝「立意」，未見逐項評估紀錄 | README 致謝段 |
-| 4 | `yilaai/paper-quality-filter`（MIT） | 用 JCR／中科院分區／CCF／EI 等分級幫論文排先讀順序 | 2026-06-30：「理工本位分區撞本庫邊界」不採用，只借 venue 證據概念 | `examples/2026-06-30-litdiscovery-venue-evidence.md` |
-| 5 | `EvoScientist/EvoScientist`（Apache-2.0，約 5.2k 星） | 自進化 AI 科學家：規劃、寫程式、跑實驗、寫論文 | 2026-12-02：整體架構不採用，只借過關清單與經驗回寫提案；「步驟內自己做完」原則下有更多可借 | `VERIFICATION.md`「2026-12-02 借鑑 EvoScientist」 |
-| 6 | `brycewang-stanford/Awesome-Journal-Skills`（MIT，約 1.5k 星） | 逐刊投稿包，含 Nature、Cell 等理科期刊 | 2026-06-23：只改規則措辭，逐刊內容未借 | `docs/archive/MEMORY-before-20261116.md` 第 81 行起 |
-| 7 | `LiAngsong98/frontier-tracker`（MIT） | 環境與生態文獻追蹤 | 2026-06-21：排程、狀態檔、腳本、分區匯入整套不採用，只借「從問題撈候選」 | `VERIFICATION.md`「2026-06-21 lit-discovery」 |
-| 8 | `Imbad0202/academic-research-skills`（約 60k 星） | 研究、寫作、審稿、修訂、定稿全流程 | 2026-06：只在 README 致謝誠信閘門理念，未見逐項評估紀錄 | README 致謝段 |
+2026-12-04 以前評估過、當時可能因「偏文科」判斷刷掉理科內容的 8 個倉庫，已於 2026-12-04 全部重評完，登記見第 5 節。
 
 不列入重評：`brycewang-stanford/Auto-Empirical-Research-Skills`（對方自述為 8 個社會科學學科的實證研究，不是理科缺口的來源；舊紀錄稱其「STEM 取向」有誤）、`stanford-oval/storm`（通用報告生成，無學科側重）、`ozrwayne/rw-research-skill`（原 `rolandwonglonam`，2.0 已依通用內容借鑑）。這三個仍可照第 2 節另行評估。
 
@@ -75,3 +64,11 @@ Boya 是文理兼修的技能庫。某一類技能目前較少，代表那邊還
 | 日期 | 倉庫 | 登記 |
 |---|---|---|
 | 2026-12-04 | mikubaka88/CCFA-Skills | [2026-12-04-CCFA-Skills.md](2026-12-04-CCFA-Skills.md) |
+| 2026-12-04（重評） | Master-cai/Research-Paper-Writing-Skills | [2026-12-04-Research-Paper-Writing-Skills.md](2026-12-04-Research-Paper-Writing-Skills.md) |
+| 2026-12-04（重評） | Yuan1z0825/nature-skills | [2026-12-04-nature-skills.md](2026-12-04-nature-skills.md) |
+| 2026-12-04（首次完整評估） | HKUSTDial/Supervisor-Skills | [2026-12-04-Supervisor-Skills.md](2026-12-04-Supervisor-Skills.md) |
+| 2026-12-04（重評） | yilaai/paper-quality-filter | [2026-12-04-paper-quality-filter.md](2026-12-04-paper-quality-filter.md) |
+| 2026-12-04（重評） | EvoScientist/EvoScientist | [2026-12-04-EvoScientist.md](2026-12-04-EvoScientist.md) |
+| 2026-12-04（重評） | brycewang-stanford/Awesome-Journal-Skills | [2026-12-04-Awesome-Journal-Skills.md](2026-12-04-Awesome-Journal-Skills.md) |
+| 2026-12-04（重評） | LiAngsong98/frontier-tracker | [2026-12-04-frontier-tracker.md](2026-12-04-frontier-tracker.md) |
+| 2026-12-04（首次完整評估） | Imbad0202/academic-research-skills | [2026-12-04-academic-research-skills.md](2026-12-04-academic-research-skills.md) |
