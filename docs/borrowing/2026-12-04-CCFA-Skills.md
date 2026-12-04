@@ -44,7 +44,7 @@
 | B13 |  | 公開前的隱私路徑檢查 | 共用 | `ccf-common/scripts/check_path_privacy.py` | 全程 | 新增 CI 檢查 | 已做（Draft） |
 | B31 |  | Cursor、Gemini CLI 等更多 agent 的安裝說明 | 共用 | `docs/getting-started/` | 全程 | 補 `GUIDE.md` | 已做（Draft） |
 | B16 |  | 輕量／深入等模式，讓使用者決定多做幾輪複核 | 共用 | `ccf-common/scripts/preferences.py` | 全程 | 先放 Desktop 設定評估 | 已做（Draft，寫入共同前置；Desktop 設定待評估） |
-| B17 |  | 一篇公開論文從頭跑到尾的展示 | 共用 | `demo/attention-is-all-you-need/` | 全程 | 新增範例 | 待做 |
+| B17 |  | 一篇公開論文從頭跑到尾的展示 | 共用 | `demo/attention-is-all-you-need/` | 全程 | 新增範例 | 部分已做（Draft）：公開論文的投稿前工具鏈實跑；模型逐 skill 全流程展示待做 |
 | B33 | ★ | 寫有預期結果的初稿：實驗未完成時，結果段先寫成「預期／假設」 | 共用 | `ccf-paper-writer/`（README「結果待填的初稿」紅色開關） | 寫作與潤稿 | 與 B22 同一個模式，預設關閉，使用者當次明說才開。守法：每句預期都標【預期・待實驗】，不寫成已觀察到；不寫具體實測數值；成稿後一致性檢查列出全部預期段；投稿前必須換成實測結果或刪除，未清完不得判定可投稿；實測與預期相反時照實改寫 | 已做（Draft） |
 | B34 |  | 範文論文全文收進範文庫 | 共用 | `ccf-paper-writer/references/exemplars/papers/`、`paper_ref/` | 寫作與潤稿 | 併入 B15。守法：公開倉庫只收授權允許再散布的論文（如 CC BY），每篇記授權與來源；其他論文只收書目、連結與寫法卡，全文由使用者下載到自己的個人範文庫，不進公開倉庫 | 已做（Draft，全文只放使用者本機） |
 | B35 |  | 「論文人性化」這個名稱 | 共用 | `ccf-humanization/` | 寫作與潤稿 | 併入 B23，作為 `academic-revision` 的模式名與觸發語。守法：說明寫明目標是清楚、直接、保留證據，不是降低 AI 率或躲偵測；`RULES.md` 第 1 條照舊適用 | 已做（Draft） |

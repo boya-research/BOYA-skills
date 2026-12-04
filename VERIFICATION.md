@@ -458,3 +458,11 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - check: 靜態契約、結構化案例、離線單元測試；`venue_tiers.py fetch` 需連網，未在 CI 執行；未跑模型、未用真實材料實跑。
 - result: 不確定——全部 Draft。
 - next: 同上一則；第三批從 Q11 接續。
+
+### 2026-12-04（續二）· 第三批與工具實跑
+
+- claim: 新增 `systematic-review`、`patent-draft`（共 25 個 skill）；新增工具 `budget_loop.py`、`build_manuscript.py`、`check_response.py`、`latex_lint.py`、`audit_figure.py`、`plot_style.py`／`theme_boya.R`、`scan.py`、`scaffold_latex.py`、`prisma_counts.py`，收錄 Draw.io 重建工具（MIT）；維護工具 `install.py`、`check-privacy.py`（CI）、`run-routing-quiz.py`、`judge-eval-results.py`、`calibration-score.py`；`docs/POSITIONING.md`。
+- source: 上述檔案與 `tests/` 對應測試；[examples/2026-12-04-toolchain-demo-arxiv-lggnn.md](examples/2026-12-04-toolchain-demo-arxiv-lggnn.md)。
+- check: 離線單元測試全過；實跑：`scan.py` 真實查詢 OpenAlex 與 arXiv（41 筆，arXiv 一次限流已回報）、`audit_figure.py` 檢查 matplotlib 產圖與一篇 CC BY arXiv 論文的三張圖、`consistency_scan.py` 與 `latex_lint.py` 跑同一篇論文原始檔、`npx skills` 1.10.1 列出全部 25 個 skill。`build_manuscript.py` 未在本機跑過 Pandoc；OpenReview API 需人機驗證，校準集未建。
+- result: 不確定——全部 Draft；工具實跑只證明工具可用，不證明模型照 skill 執行的品質。實跑抓到 `audit_figure.py` 把數學重音判成重疊的誤報，已修正。
+- next: 用作者實際的 CCF-A 稿件實跑模型 skill；建立審稿校準集；多面板對齊檢查與 PowerPoint 自動轉換仍待做。

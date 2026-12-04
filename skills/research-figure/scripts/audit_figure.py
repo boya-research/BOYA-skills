@@ -37,7 +37,10 @@ def audit_geometry(page: Rect, texts: list[dict], scale: float = 1.0, min_font_p
     """texts: [{"text", "bbox": Rect, "size": 字級 pt}]；scale＝最終寬度／頁寬。"""
     findings = []
     boxes = [t for t in texts if t["text"].strip() and area(t["bbox"]) > 0]
-    for a, b in combinations(boxes, 2):
+    # 數學重音（如 \hat{y} 的 ˆ）本來就疊在字母上，不算重疊
+    accents = set("ˆ˜¯˙´`¨ˇ˘˚′″^~→⃗")
+    overlap_boxes = [t for t in boxes if not (len(t["text"].strip()) == 1 and t["text"].strip() in accents)]
+    for a, b in combinations(overlap_boxes, 2):
         inter = intersection(a["bbox"], b["bbox"])
         if inter and inter / min(area(a["bbox"]), area(b["bbox"])) > overlap_ratio:
             findings.append({"level": "必改", "code": "TEXT_OVERLAP", "detail": f"「{a['text']}」與「{b['text']}」重疊"})
@@ -47,10 +50,12 @@ def audit_geometry(page: Rect, texts: list[dict], scale: float = 1.0, min_font_p
             findings.append({"level": "必改", "code": "TEXT_CLIPPED", "detail": f"「{t['text']}」超出頁面"})
         elif min(x0 - page[0], y0 - page[1], page[2] - x1, page[3] - y1) < margin_pt:
             findings.append({"level": "請看一眼", "code": "TEXT_NEAR_EDGE", "detail": f"「{t['text']}」貼近頁緣"})
-        final = t["size"] * scale
-        if final < min_font_pt:
-            findings.append({"level": "必改", "code": "FONT_TOO_SMALL",
-                             "detail": f"「{t['text']}」縮到最終寬度後約 {final:.1f} pt，低於 {min_font_pt} pt"})
+    small = [(t["size"] * scale, t["text"].strip()) for t in boxes if t["size"] * scale < min_font_pt]
+    if small:
+        smallest = min(size for size, _ in small)
+        examples = "、".join(f"「{text}」" for _, text in small[:3])
+        findings.append({"level": "必改", "code": "FONT_TOO_SMALL", "count": len(small),
+                         "detail": f"{len(small)} 段文字縮到最終寬度後小於 {min_font_pt} pt，最小約 {smallest:.1f} pt，例如 {examples}"})
     return findings
 
 
@@ -85,7 +90,7 @@ def audit_pdf(path: Path, final_width_mm: float | None, min_font_pt: float) -> d
                     texts.append({"text": span["text"], "bbox": tuple(span["bbox"]), "size": span["size"]})
         findings = audit_geometry(rect, texts, scale, min_font_pt) + audit_fonts(page.get_fonts())
         pages.append({"page": number, "scale_to_final": round(scale, 3), "text_spans": len(texts), "findings": findings})
-    must = sum(1 for p in pages for f in p["findings"] if f["level"] == "必改")
+    must = sum(1 for p in pages for f in p["findings"] if f["level"] == "必改")  # 每類問題每頁算一項
     return {"file": str(path), "pages": pages, "must_fix": must,
             "note": "只檢查幾何與字型；數據是否正確、圖是否誠實呈現，仍要人看。"}
 
@@ -93,7 +98,8 @@ def audit_pdf(path: Path, final_width_mm: float | None, min_font_pt: float) -> d
 def self_test() -> None:
     page = (0.0, 0.0, 200.0, 100.0)
     texts = [{"text": "A", "bbox": (10, 10, 30, 20), "size": 8}, {"text": "B", "bbox": (12, 12, 32, 22), "size": 8},
-             {"text": "C", "bbox": (190, 50, 210, 60), "size": 8}, {"text": "D", "bbox": (50, 50, 60, 55), "size": 4}]
+             {"text": "C", "bbox": (190, 50, 210, 60), "size": 8}, {"text": "D", "bbox": (50, 50, 60, 55), "size": 4},
+             {"text": "ˆ", "bbox": (50, 49, 55, 53), "size": 8}]
     codes = sorted(f["code"] for f in audit_geometry(page, texts))
     assert codes == ["FONT_TOO_SMALL", "TEXT_CLIPPED", "TEXT_OVERLAP"], codes
     assert [f["code"] for f in audit_fonts([(1, "n/a", "Type1", "Helvetica", "F1", "")])] == ["FONT_NOT_EMBEDDED"]
