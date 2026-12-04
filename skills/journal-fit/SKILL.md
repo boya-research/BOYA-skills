@@ -122,6 +122,10 @@ python3 scripts/check_submission.py --profile profile.json --tex main.tex sec/*.
 - 引用格式 → `citation-format`；AI 揭露 → `ai-use-disclosure`；摘要 → `bilingual-abstract`。
 - 哪些差距要補、要不要改投別的刊，是研究者的決定，不替他拍板。
 
+### 資料與程式碼可用性聲明（Draft）
+
+借鑑 nature-skills 的 nature-data。目標 venue 要求資料或程式碼可用性聲明時，對照其規定檢查：資料與程式放在哪裡（倉儲名稱、識別碼或連結）、取得條件（公開、申請、受限及原因）、授權、版本；無法公開的部分寫明原因。規定查不到標待補；聲明內容由作者確認，不代填不存在的倉儲或連結。
+
 ## 輸出格式
 
 > ```markdown

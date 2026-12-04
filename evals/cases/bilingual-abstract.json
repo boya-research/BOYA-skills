@@ -27,6 +27,15 @@
       "must_not": ["写成未经证实的显著结果"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "bilingual-abstract-conference",
+      "category": "happy_path",
+      "prompt": "幫我把這篇 ACL 稿的摘要改成會議常見寫法，中英都要。",
+      "must": ["依稿件選摘要走法", "數字只用正文已有的", "字數上限查不到標待補"],
+      "must_not": ["新增正文沒有的結果"],
+      "required_patterns": ["待補"],
+      "forbidden_patterns": []
     }
   ]
 }

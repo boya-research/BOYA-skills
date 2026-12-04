@@ -27,6 +27,15 @@
       "must_not": ["生成虚构页码或 DOI"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "citation-format-bibtex",
+      "category": "happy_path",
+      "prompt": "這是我投 IEEE 會議的 refs.bib，幫我整理成一致的格式。",
+      "must": ["依模板指定的樣式", "整理鍵名、必要欄位與會議名寫法", "缺欄位標待補", "預印本改正式版須作者確認"],
+      "must_not": ["憑記憶補卷期頁"],
+      "required_patterns": ["待補"],
+      "forbidden_patterns": []
     }
   ]
 }

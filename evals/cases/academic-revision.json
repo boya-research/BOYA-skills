@@ -72,6 +72,15 @@
       "must_not": ["承諾降低 AI 偵測率"],
       "required_patterns": ["清楚"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "academic-revision-claim-map",
+      "category": "happy_path",
+      "prompt": "幫我把這節方法改順，順便告訴我每段在做什麼、哪些說法還缺證據。",
+      "must": ["標出每段角色", "附主張對照與證據位置", "回不到來源的事實標需證據"],
+      "must_not": ["加入材料以外的新事實"],
+      "required_patterns": ["證據"],
+      "forbidden_patterns": []
     }
   ]
 }

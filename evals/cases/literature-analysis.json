@@ -27,6 +27,15 @@
       "must_not": ["宣称全球首创"],
       "required_patterns": [],
       "forbidden_patterns": ["全球首創"]
+    },
+    {
+      "id": "literature-analysis-single-paper",
+      "category": "happy_path",
+      "prompt": "這篇方法論文我讀不太懂，幫我講透它為什麼這樣設計、核心公式在做什麼。",
+      "must": ["寫出作者出發點與押注", "分開承重設計與裝飾", "用小數字例走一遍公式且依原文", "標出證據能撐到哪裡"],
+      "must_not": ["自編推導步驟"],
+      "required_patterns": ["證據"],
+      "forbidden_patterns": []
     }
   ]
 }

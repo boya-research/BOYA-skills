@@ -27,6 +27,15 @@
       "must_not": ["替作者判定虚构、删除或标为捨弃"],
       "required_patterns": ["查無", "回源"],
       "forbidden_patterns": ["高度疑似虚构"]
+    },
+    {
+      "id": "reference-check-field-crosscheck",
+      "category": "happy_path",
+      "prompt": "這 20 筆參考文獻都查得到，再幫我逐欄核對作者、年份、卷期頁碼對不對。",
+      "must": ["逐欄比對並至少兩個來源對照", "不一致標待作者確認並附證據", "留意預印本與正式版混用"],
+      "must_not": ["自行改書目", "判定造假"],
+      "required_patterns": ["待作者確認"],
+      "forbidden_patterns": []
     }
   ]
 }

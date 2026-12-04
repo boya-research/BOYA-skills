@@ -16,9 +16,9 @@
 | RP3 | ★ | 實驗節三問：是否勝過強基線、哪個模組帶來提升（消融）、在更難設定下能否推廣；公平比較條件 | 理科 | `references/experiments.md` | 研究設計、大綱 | 強化 `experiment-design` 與 `paper-outline`；與 CCFA B25 合併 | 已做（Draft） |
 | RP4 | ★ | 投稿前對抗式自審五面向：貢獻、寫作清晰、實驗強度、評估完整、方法設計；常見錄取與退稿原因 | 理科 | `references/paper-review.md` | 自我審查 | 強化 `manuscript-review`，加會議審稿人視角 | 已做（Draft） |
 | RP5 |  | 相關工作按技術主題分組，每組結尾點出與本文差異 | 共用 | `references/related-work.md` | 大綱 | 強化 `paper-outline`；文科綜述也適用 | 已做（Draft） |
-| RP6 |  | 摘要三種模板 | 理科 | `references/abstract.md`、`references/examples/abstract/` | 格式（摘要） | 強化 `bilingual-abstract`，加會議摘要結構 | 待做 |
+| RP6 |  | 摘要三種模板 | 理科 | `references/abstract.md`、`references/examples/abstract/` | 格式（摘要） | 強化 `bilingual-abstract`，加會議摘要結構 | 已做（Draft） |
 | RP7 |  | 視覺品質當正文：開頭示意圖、管線圖、少墨表格 | 理科 | `SKILL.md`「Global Principles」 | 圖表 | 併入 CCFA B6 的畫圖 skill | 已做（Draft） |
-| RP8 |  | 改寫輸出附段落角色（開場／挑戰／方法／優勢／證據／限制）與主張—證據對照表 | 共用 | `SKILL.md`「Output Contract」 | 寫作與潤稿 | 強化 `academic-revision` | 待做 |
+| RP8 |  | 改寫輸出附段落角色（開場／挑戰／方法／優勢／證據／限制）與主張—證據對照表 | 共用 | `SKILL.md`「Output Contract」 | 寫作與潤稿 | 強化 `academic-revision` | 已做（Draft） |
 | RP9 |  | 結論節寫法 | 理科 | `references/conclusion.md` | 大綱 | 併入 RP1 | 已做（Draft） |
 
 已借過、本次不重列：逆向體檢、段落主題句前置、`references/` 分層打包。
