@@ -19,7 +19,7 @@
 | SV6 | ☆ | 想法評估：更高、更快、更強、更便宜、更廣五面向；想法生命週期與學生能力匹配；典範轉移試探；致命缺陷檢查；非理工想法改走別的框架 | 理科 | `skills/idea-evaluator/` | 磨題 | 與 CCFA B9 合併 | 待做 |
 | SV7 | ☆ | Benchmark／評測類論文五支柱：研究缺口、建構流程、評估框架、實證發現、附帶方法 | 理科 | `skills/benchmark-paper-template/` | 大綱 | 強化 `paper-outline`，加 benchmark 論文模式 | 待做 |
 | SV8 | ☆ | 參考圖重建成可編輯的 Draw.io 檔（MIT，可照搬） | 共用 | `others/drawio-reconstruction/` | 圖表 | 併入畫圖 skill，作為「改既有圖」路徑 | 部分已做（Draft）：規則；重建工具待做 |
-| SV9 | ☆ | 依證據強度調整語氣、去 AI 腔、中翻英投稿品質 | 共用 | `skills/paper-polish/`（`ai-tone-guardrails.md`） | 寫作與潤稿 | 併入 CCFA B23／B35 的人性化模式 | 待做 |
+| SV9 | ☆ | 依證據強度調整語氣、去 AI 腔、中翻英投稿品質 | 共用 | `skills/paper-polish/`（`ai-tone-guardrails.md`） | 寫作與潤稿 | 併入 CCFA B23／B35 的人性化模式 | 已做（Draft） |
 | SV10 |  | 從自己的材料起草論文：每個事實回指使用者輸入、查證來源或領域常識；引用逐級核對 | 共用 | `skills/paper-writer/`（`verification-ladder.md`、`evidence-discipline.md`） | 寫作與潤稿 | 強化 `academic-revision` 與 `claim-audit` | 待做 |
 | SV11 |  | 綜述級深度調研：先凍結研究問題、多角度對抗搜尋、逐筆核對引用、MECE 分類 | 共用 | `skills/deep-research/` | 找文獻、讀文獻 | 強化 `literature-search` 與 `literature-analysis` | 待做 |
 | SV12 |  | AI 輔助研究的行為規則：寫程式、畫圖、寫作三條子流程，研究判斷留在人手上 | 共用 | `skills/vibe-research-workflow/` | 全程 | 對照 `boya` 的人類在環規則補強 | 待做 |
