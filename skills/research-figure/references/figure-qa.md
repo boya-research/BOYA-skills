@@ -18,6 +18,16 @@
 - [ ] 軸標籤有單位；刻度不擁擠。
 - [ ] 同一方法全文同色；配色在色盲模擬下仍可分辨，必要時加形狀或線型。
 
+## 自動檢查（Draft）
+
+成品 PDF 可先跑 `scripts/audit_figure.py`（需 PyMuPDF：`pip install pymupdf`）：
+
+```bash
+python3 scripts/audit_figure.py fig.pdf --final-width-mm 85 --min-font-pt 6
+```
+
+它從 PDF 讀幾何，Python 或 R 畫的圖都能查：文字互相重疊、超出頁面、縮到最終寬度後字太小、字型未嵌入列為「必改」；貼近頁緣、Type 3 字型列為「請看一眼」。工具不看內容，資料是否正確、比較是否公平仍照上面清單人工核對。
+
 ## 生成的示意圖
 
 - [ ] 已標明是圖像模型生成。

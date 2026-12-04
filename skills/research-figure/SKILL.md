@@ -41,7 +41,7 @@ description: 依真實資料畫論文圖與方法示意圖。當使用者說「�
 
 ### 第 4 步：交付前檢查
 
-照 [references/figure-qa.md](references/figure-qa.md) 逐項檢查：文字重疊、面板對齊、最終寬度下的字級、軸標籤與單位、圖例、配色、圖中數字與資料一致、圖說寫清楚統計定義。檢查沒過的先修，修不了的列出來。
+照 [references/figure-qa.md](references/figure-qa.md) 逐項檢查：文字重疊、面板對齊、最終寬度下的字級、軸標籤與單位、圖例、配色、圖中數字與資料一致、圖說寫清楚統計定義。成品 PDF 先跑 `scripts/audit_figure.py` 自動查重疊、裁切、字級與字型。檢查沒過的先修，修不了的列出來。
 
 ### 第 5 步：交付
 
