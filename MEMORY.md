@@ -10,7 +10,7 @@
 
 ## 接續工作
 
-- 2026-12-04 起依 [借鑑實作計畫](plans/2026-12-04-借鑑實作計畫.md) 分批實作 116 項借鑑；第一批與第二批 Q1–Q4 已推送（新增 `review-response`、`research-figure`，共 21 個 skill，全部新內容為 Draft），下一個從 Q5 接續。版號仍為 2.2.0，未發版。
+- 2026-12-04 起依 [借鑑實作計畫](plans/2026-12-04-借鑑實作計畫.md) 分批實作 116 項借鑑；第一批、第二批（除 Q11）與 R1、R2 已推送（新增 `review-response`、`research-figure`、`research-code`、`paper-watch`，共 23 個 skill，全部新內容為 Draft），待做 31 項、部分已做 7 項，下一個從 Q11 接續。版號仍為 2.2.0，未發版。
 - `journal-fit` 會議分支（2026-12-04）為 Draft：待用作者實際要投的 CCF-A 會議實跑；CCF 官方目錄現行版次待用瀏覽器核對後補進 `knowledge/venues.md`。CCFA-Skills 其餘可借項目的狀態見 [借鑑登記](docs/borrowing/2026-12-04-CCFA-Skills.md)。
 - 模型矩陣仍需維護者明確啟動與花費授權；單純整理文件不執行模型回歸。
 - 2.2.0 未同步私有 Product（Desktop 技能目錄與網站仍是 17 個）；簡中、英、日 README 仍停在 2.1.0 內容，待作者要求時四語一起補。經過見 [docs/memory/2026-12-02-文理兼修與過關清單.md](docs/memory/2026-12-02-文理兼修與過關清單.md)。

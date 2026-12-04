@@ -448,3 +448,11 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - check: 靜態契約、結構化案例與單元測試（含 `consistency_scan.py` 三個離線測試）；未跑模型，未用真實材料實跑。
 - result: 不確定——全部 Draft。`knowledge/ccf-conferences.json` 抽查發現缺 NeurIPS、IJCAI 等條目與截斷鍵名，已寫進該檔 `_meta.known_issues`。
 - next: 用作者實際要投的 CCF-A 稿件依序實跑審稿回覆、壓頁數、一致性掃描、會議稿審查與畫圖，補 `examples/` 後再評估升級；第二批從 Q5 接續。
+
+### 2026-12-04（續）· 第二批後半與兩個新 skill
+
+- claim: `journal-fit` 加 `check_submission.py` 與規定檔範本；新增 `scripts/check-staleness.py`（CI 只報告）；`literature-search` 加理科檢索路徑與 `venue_tiers.py`（使用者本機下載分級資料、抽出處、比對）；`reference-check`、`literature-analysis`、`bilingual-abstract`、`citation-format`、`journal-fit`、`academic-revision` 補借鑑規則；新增 `research-code`、`paper-watch`。
+- source: 上述檔案、對應 eval 與 `tests/test_check_submission.py`、`tests/test_check_staleness.py`、`tests/test_venue_tiers.py`。
+- check: 靜態契約、結構化案例、離線單元測試；`venue_tiers.py fetch` 需連網，未在 CI 執行；未跑模型、未用真實材料實跑。
+- result: 不確定——全部 Draft。
+- next: 同上一則；第三批從 Q11 接續。
