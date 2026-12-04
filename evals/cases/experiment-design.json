@@ -54,6 +54,15 @@
       "must_not": ["只因提示词相同就判定对齐", "替原作者补设计"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "experiment-design-cs-conference",
+      "category": "happy_path",
+      "prompt": "我要投 KDD，方法是新的圖神經網路聚合方式。幫我規劃主實驗、消融和穩健性實驗。",
+      "must": ["回答勝過強基線、哪個設計帶來提升、更難設定下是否成立三問", "每個實驗對到一條主張", "同條件比較", "次數與預算由研究者定"],
+      "must_not": ["要求與主張無關的實驗", "編出預期結果"],
+      "required_patterns": ["消融"],
+      "forbidden_patterns": []
     }
   ]
 }

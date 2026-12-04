@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|---|---|
 | RP1 | ★ | 引言邏輯圖：任務與指標 → 現有方法哪裡不夠 → 根本技術原因 → 我們的解法 → 為什麼有效 → 其他貢獻；13 種引言寫法（按任務、挑戰、管線、觀察驅動等分） | 理科 | `references/introduction.md`、`references/examples/introduction/` | 大綱 | 強化 `paper-outline`，加「會議論文」結構模式；與 CCFA B24、SV3 合併設計 | 已做（Draft） |
 | RP2 | ★ | 方法節：先列所有模組，每個模組回答「怎麼運作、為什麼需要、為什麼有效」；先畫管線草圖再寫 | 理科 | `references/method.md`、`references/examples/method/` | 大綱、寫作與潤稿 | 強化 `paper-outline` 與 `academic-revision` | 已做（Draft） |
-| RP3 | ★ | 實驗節三問：是否勝過強基線、哪個模組帶來提升（消融）、在更難設定下能否推廣；公平比較條件 | 理科 | `references/experiments.md` | 研究設計、大綱 | 強化 `experiment-design` 與 `paper-outline`；與 CCFA B25 合併 | 部分已做（Draft）：paper-outline；experiment-design 端待 Q4 |
+| RP3 | ★ | 實驗節三問：是否勝過強基線、哪個模組帶來提升（消融）、在更難設定下能否推廣；公平比較條件 | 理科 | `references/experiments.md` | 研究設計、大綱 | 強化 `experiment-design` 與 `paper-outline`；與 CCFA B25 合併 | 已做（Draft） |
 | RP4 | ★ | 投稿前對抗式自審五面向：貢獻、寫作清晰、實驗強度、評估完整、方法設計；常見錄取與退稿原因 | 理科 | `references/paper-review.md` | 自我審查 | 強化 `manuscript-review`，加會議審稿人視角 | 已做（Draft） |
 | RP5 |  | 相關工作按技術主題分組，每組結尾點出與本文差異 | 共用 | `references/related-work.md` | 大綱 | 強化 `paper-outline`；文科綜述也適用 | 已做（Draft） |
 | RP6 |  | 摘要三種模板 | 理科 | `references/abstract.md`、`references/examples/abstract/` | 格式（摘要） | 強化 `bilingual-abstract`，加會議摘要結構 | 待做 |

@@ -22,7 +22,7 @@
 | NS9 | ☆ | 參考文獻逐欄多源交叉核對：作者、標題、年份、卷期、頁碼；卷年與 DOI 年衝突、作者順序異常 | 共用 | `skills/nature-ref-verifier/` | 找文獻 | 強化 `reference-check` | 待做 |
 | NS10 | ☆ | Markdown 稿編成合乎期刊或學校規定的 Word：字型、公式、三線表、交叉引用、分節頁碼、CSL 書目 | 共用 | `skills/nature-paper2word/` | 格式 | 新增工具或強化 `citation-format`；文科中文期刊與學位論文同樣常用 | 待做 |
 | NS11 |  | 合法取得全文：開放取用、出版社 API、使用者本人授權的機構登入 | 共用 | `skills/nature-downloader/` | 找文獻 | 強化 `literature-search`；只走對方列的合法來源 | 待做 |
-| NS12 |  | 實驗日誌：圖片、語音、文字整理成帶 YAML 的 Markdown | 理科 | `skills/nature-experiment-log/` | 結果判讀 | 強化 `experiment-analysis` 的紀錄卡 | 待做 |
+| NS12 |  | 實驗日誌：圖片、語音、文字整理成帶 YAML 的 Markdown | 理科 | `skills/nature-experiment-log/` | 結果判讀 | 強化 `experiment-analysis` 的紀錄卡 | 已做（Draft） |
 | NS13 |  | 研究計畫與開題報告撰寫與審查 | 共用 | `skills/nature-proposal-writer/` | 磨題、研究設計 | 新增 skill 或強化 `research-design` | 待做 |
 | NS14 |  | 論文轉組會簡報、圖片轉可編輯簡報 | 共用 | `skills/nature-paper2ppt/`、`skills/nature-image2ppt/` | 口試與揭露 | 強化 `thesis-defense-prep` | 待做 |
 | NS15 |  | 論文中英對照閱讀、逐頁翻譯 | 共用 | `skills/nature-reader/`、`skills/nature-paper-trans/` | 讀文獻 | 強化 `literature-analysis` | 待做 |
