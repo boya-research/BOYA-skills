@@ -48,6 +48,8 @@ description: 對論文或章節做嚴格自審，含會議稿 desk reject 檢查
 
 **理工會議稿**（如 CCF-A 會議投稿）：先跑 desk reject 檢查，再加上會議審稿人的五個面向（貢獻、寫作清晰、實驗強度、評估完整、方法設計），意見可另註 CRITICAL／MAJOR／MINOR。做法見 [references/conference-review.md](references/conference-review.md)（Draft）。
 
+**改版比較、複審、獨立審讀**：有舊版或上一輪意見時，「進步多少」與「離投稿多遠」分開評，上一輪問題沿用編號逐條核對；需要第二意見時另開乾淨上下文獨立讀一遍再合併。見 [references/revision-and-independent-review.md](references/revision-and-independent-review.md)（Draft）。統計報告照 [knowledge/statistical-reporting.md](../../knowledge/statistical-reporting.md) 檢查。
+
 魔鬼代言人與主編幾乎對所有文稿都適用；方法論/領域角色遇到非實證稿，**該說「本角度無致命問題／不適用」，不要硬擠**——硬擠出的小意見正是「假嚴格」的來源。
 
 ### 第 2 步：四角色輪審

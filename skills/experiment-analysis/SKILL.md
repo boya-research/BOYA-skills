@@ -78,6 +78,8 @@ description: 正式實驗開跑後的紀錄與結果判讀：每次執行留紀�
 
 **執行紀律與反思檢查點**（Draft）：次數上限、失敗也算次數、不偷偷重跑、何時停下整理交研究者、六段報告與可重現性資訊、實驗日誌，照 [knowledge/cs-experiments.md](../../knowledge/cs-experiments.md) 第 3–7 節。
 
+統計報告的寫法照 [knowledge/statistical-reporting.md](../../knowledge/statistical-reporting.md) 自查（Draft）。
+
 ## 輸出格式
 
 1. **紀錄卡**（每次正式執行一張）。

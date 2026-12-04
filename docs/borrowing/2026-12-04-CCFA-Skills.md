@@ -21,8 +21,8 @@
 | B20 | ★ | 投稿前 desk reject 檢查：篇幅、主題契合、匿名、格式等會直接被退的項目 | 共用 | `ccf-paper-reviewer/references/desk-checks.md` | 自我審查、投稿對標 | 強化 `manuscript-review` 與 `journal-fit` | 部分已做（Draft）：manuscript-review；journal-fit 端待 P8 |
 | B22 | ★ | 結果留空的初稿：實驗未完成時先寫好其他部分，結果位置清楚標「待填」；成稿後對照摘要、正文、表格、結論做一致性檢查 | 共用 | `ccf-paper-writer/`（README「結果待填的初稿」）、`references/materials-to-manuscript.md` | 寫作與潤稿 | 強化 `academic-revision` 或 `paper-outline`；要寫預期結果時見 B33 | 已做（Draft） |
 | B3 | ☆ | 投稿規定寫成可機器檢查的檔案，腳本對照 LaTeX 投稿檔 | 理科 | `ccf-submission-checker/references/venue-profiles/*.json`、`scripts/check_venue_profile.py` | 投稿對標（LaTeX 投稿檔檢查） | 新增工具，掛在 `journal-fit` 下 | 待做 |
-| B4 | ☆ | 改版審稿兩張分數：進步多少／離投稿多遠；問題固定編號跨輪追蹤 | 共用 | `ccf-paper-reviewer/references/version-comparison.md` | 自我審查 | 強化 `manuscript-review` | 待做 |
-| B21 | ☆ | 獨立審讀：另開一個乾淨的上下文，不帶主審意見先讀稿，再由主審合併 | 共用 | `ccf-paper-reviewer/references/plain-expert-review.md`、`scripts/prepare_expert_review.py` | 自我審查 | 強化 `manuscript-review` | 待做 |
+| B4 | ☆ | 改版審稿兩張分數：進步多少／離投稿多遠；問題固定編號跨輪追蹤 | 共用 | `ccf-paper-reviewer/references/version-comparison.md` | 自我審查 | 強化 `manuscript-review` | 已做（Draft） |
+| B21 | ☆ | 獨立審讀：另開一個乾淨的上下文，不帶主審意見先讀稿，再由主審合併 | 共用 | `ccf-paper-reviewer/references/plain-expert-review.md`、`scripts/prepare_expert_review.py` | 自我審查 | 強化 `manuscript-review` | 已做（Draft） |
 | B24 | ☆ | 電腦科學會議論文的故事線與段落模組：問題、難點、關鍵想法、方法、證據 | 理科 | `ccf-paper-writer/references/storyline-blueprint.md`、`section-modules.md`、`research-writing-patterns.md` | 大綱 | 強化 `paper-outline`，加會議論文結構 | 已做（Draft） |
 | B27 | ☆ | 111 份會議指南（官方連結、查證日期、CCF 等級、模板路徑） | 理科 | `ccf-paper-writer/references/venue-guides/` | 投稿對標 | 作為次級來源：只取使用者要投的會議，標「次級來源・待複查」，對當屆官方頁核對後才升已確認 | 已做（Draft）：列為次級來源 |
 | B2 | ☆ | 官方規定加查證日期與過期天數，程式自動提醒過期 | 共用 | `ccf-common/references/source-registry.yaml`、`scripts/check_sources.py` | 投稿對標、找文獻 | 強化 `knowledge/venues.md`，加檢查腳本進 CI | 待做 |
