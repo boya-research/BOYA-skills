@@ -80,7 +80,7 @@ python3 scripts/revision_patch.py apply --manifest draft.manifest.json --patch r
 
 掃到後說明它為何削弱資訊密度、論證或作者聲音，再依原意修改。不得把任何單一詞彙或句型當成 AI 生成證據。
 
-### 第 4.5 步：四個模式（Draft）
+### 第 4.5 步：五個模式（Draft）
 
 使用者要的是下列其中一種時，照 [references/modes.md](references/modes.md) 做，鐵律照舊：
 
@@ -88,6 +88,7 @@ python3 scripts/revision_patch.py apply --manifest draft.manifest.json --patch r
 - **結果留空／預期初稿**：實驗未完成時，結果段預設留【待填】；作者明說才寫預期，每句標【預期・待實驗】且只來自作者的假設；交付待填與預期清單，投稿前必須清完。
 - **論文人性化**：讓文字清楚、直接、保留證據；刪空洞套話與防禦性鋪陳，保留真實限制與揭露；不以降低偵測分數為目標。
 - **範文寫法卡**：只用研究者指定、合法取得的範文；記結構、每段角色與原文位置，用自己的話描述可學的動作，不抄原句；改稿時只借結構，不換作者的內容與聲音。骨架見 `templates/exemplar-card.md`。
+- **英文措辭與 LaTeX 排版**：依句子功能與證據強度選句型（措辭庫）；LaTeX 稿用 `scripts/latex_lint.py` 列出排版小問題，改不改由作者決定。
 
 **主張上限對照（Draft）**：改寫論證段落時，對照 [knowledge/argument-discipline.md](../../knowledge/argument-discipline.md) 第 4–6 節檢查動詞是否和證據相稱、有沒有五種論證錯誤、有沒有把「未知」「有文件」寫成「已通過」「可取得」；發現時標出並請作者決定收窄或補證據，不自行加強或削弱主張。
 
