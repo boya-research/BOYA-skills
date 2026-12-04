@@ -40,9 +40,9 @@
 | B15 |  | 從使用者指定範文提煉寫法卡，保留原文位置，不抄句子 | 共用 | `ccf-paper-to-exemplar/` | 寫作與潤稿 | 強化 `academic-revision`；全文收錄見 B34 | 已做（Draft） |
 | B11 |  | 考「選對 skill」的路由小測驗 | 共用 | `evaluation/behavioral/tasks-routing.json` | 全程 | 新增 eval 題組 | 已做（Draft） |
 | B30 |  | 行為測試分兩層：程式只核對字面錨點，語意由獨立讀者評 | 共用 | `evaluation/behavioral/evaluate_outputs.py`、`README.md` | 全程 | 強化 `scripts/run-model-evals.py` 的判讀 | 已做（Draft） |
-| B12 |  | 安裝器保留使用者修改、清理淘汰檔 | 共用 | `tools/install_release.py` | 全程 | 新增安裝工具 | 待做 |
+| B12 |  | 安裝器保留使用者修改、清理淘汰檔 | 共用 | `tools/install_release.py` | 全程 | 新增安裝工具 | 已做（Draft） |
 | B13 |  | 公開前的隱私路徑檢查 | 共用 | `ccf-common/scripts/check_path_privacy.py` | 全程 | 新增 CI 檢查 | 已做（Draft） |
-| B31 |  | Cursor、Gemini CLI 等更多 agent 的安裝說明 | 共用 | `docs/getting-started/` | 全程 | 補 `GUIDE.md` | 待做 |
+| B31 |  | Cursor、Gemini CLI 等更多 agent 的安裝說明 | 共用 | `docs/getting-started/` | 全程 | 補 `GUIDE.md` | 已做（Draft） |
 | B16 |  | 輕量／深入等模式，讓使用者決定多做幾輪複核 | 共用 | `ccf-common/scripts/preferences.py` | 全程 | 先放 Desktop 設定評估 | 待做 |
 | B17 |  | 一篇公開論文從頭跑到尾的展示 | 共用 | `demo/attention-is-all-you-need/` | 全程 | 新增範例 | 待做 |
 | B33 | ★ | 寫有預期結果的初稿：實驗未完成時，結果段先寫成「預期／假設」 | 共用 | `ccf-paper-writer/`（README「結果待填的初稿」紅色開關） | 寫作與潤稿 | 與 B22 同一個模式，預設關閉，使用者當次明說才開。守法：每句預期都標【預期・待實驗】，不寫成已觀察到；不寫具體實測數值；成稿後一致性檢查列出全部預期段；投稿前必須換成實測結果或刪除，未清完不得判定可投稿；實測與預期相反時照實改寫 | 已做（Draft） |

@@ -156,9 +156,31 @@ flowchart TD
 
 只想安裝單一技能時，才把「全部 Boya skills」改成具體 skill 名，例如 `reference-check`。
 
-### 方式三：手動複製整套 skills
+### 方式三：用安裝工具（可重複執行、保留你的修改）
 
-每個 skill 目錄只要包含 `SKILL.md` 就能被辨識。
+部分 skill 會連到倉庫的 `knowledge/`（知識卡）與 `templates/`（範本），只複製 `skills/` 會讓這些連結失效。安裝工具會一起裝好，並在更新時保留你改過的檔案：
+
+```bash
+git clone https://github.com/DylanChiang-Dev/BOYA-skills.git
+python3 BOYA-skills/scripts/install.py --target ~/.claude/skills --dry-run   # 先看會寫哪些路徑
+python3 BOYA-skills/scripts/install.py --target ~/.claude/skills
+```
+
+`--target` 換成你的 agent 的 skills 目錄；知識卡與範本會放在它的上一層（例如 `~/.claude/knowledge/`）。你改過的檔案不會被覆蓋，新版另存為 `.boya-new`；新版已刪除、你也沒改過的檔案才會清掉。常見目錄（Cursor 與 Gemini CLI 依社群工具 `skills` CLI 1.10.1 的設定，2026-12-04 查）：
+
+| Agent | 全域 | 專案內 |
+|---|---|---|
+| Claude Code | `~/.claude/skills` | `.claude/skills` |
+| Codex | `~/.agents/skills` 或 `${CODEX_HOME:-~/.codex}/skills` | `.agents/skills` |
+| OpenCode | — | `.opencode/skills` |
+| Cursor | `~/.cursor/skills` | `.agents/skills` |
+| Gemini CLI | `~/.gemini/skills` | `.agents/skills` |
+
+其他支援「以 `SKILL.md` 為入口的資料夾」的 agent，把 `--target` 指到它文件寫的 skills 目錄即可。也可用社群工具 `npx skills add DylanChiang-Dev/BOYA-skills --agent <agent> --skill '*'`（2026-12-04 已確認能列出全部 skill），但它只複製 skill 目錄，知識卡與範本要另外照上面的方式補。
+
+### 方式四：手動複製整套 skills
+
+每個 skill 目錄只要包含 `SKILL.md` 就能被辨識。手動複製時，也把倉庫的 `knowledge/` 與 `templates/` 複製到 skills 目錄的上一層（例如 `~/.claude/knowledge/`），否則 skill 裡連到知識卡與範本的連結會失效。
 
 **OpenCode 工作區安裝**
 
