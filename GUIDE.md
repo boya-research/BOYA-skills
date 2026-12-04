@@ -210,6 +210,21 @@ Boya 的底線很簡單：AI 是副駕駛，不是機長。
 
 凡是查不到、沒有來源、你自己也不確定的內容，都應該標「待補」或「需人工確認」。
 
+### AI 輔助研究：工具怎麼選（Draft，2026-12-04）
+
+借鑑 Supervisor-Skills 的 AI 輔助研究行為規則（只借方法）。Boya 不推薦特定商業產品；依工作類型選工具，並記得所有 AI 產出都要你本人核對：
+
+| 工作 | 適合的工具類型 | Boya 對應 | 你要親自做的事 |
+|---|---|---|---|
+| 寫程式、除錯、跑實驗 | 程式編輯器內的 AI 助手、命令列 agent | `research-code` | 讀過並測過每段程式；實驗範圍與預算由你定 |
+| 數據圖 | 可重跑的繪圖程式（Python、R） | `research-figure` | 確認資料與比較條件正確 |
+| 示意圖、架構圖 | 向量繪圖軟體、Draw.io；圖像模型只當草稿 | `research-figure` | 逐項核對每個方塊與箭頭 |
+| 潤稿 | 對話式模型、文法檢查器 | `academic-revision` | 逐句對照實際研究；主張不被加強或削弱 |
+| 排版 | LaTeX 編輯器、Pandoc | `citation-format`、`academic-revision` | 對照學校或期刊書面規定 |
+| 文獻 | 學術資料庫、OpenAlex、arXiv | `literature-search`、`reference-check` | 讀過才引用 |
+
+收尾時照 `ai-use-disclosure` 的工作階段收尾核對，把「AI 能自己查的」和「只有你能確認的」分開。
+
 ## 8. 常見情境範例
 
 ### 我只有一個模糊題目
