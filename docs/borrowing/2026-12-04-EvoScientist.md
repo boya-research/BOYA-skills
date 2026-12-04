@@ -13,11 +13,11 @@
 |---|---|---|---|---|---|---|---|
 | EV1 | ★ | 實驗執行節奏：先跑基線、每次只改一個主要變數、每個階段先寫成功訊號 | 理科 | `prompts.py`「Experiment Workflow」 | 執行、結果判讀 | 強化 `experiment-design`，並作為 CCFA B8 研究程式 skill 的骨架 | 已做（Draft） |
 | EV2 | ★ | 階段反思檢查點：基線跑完、換資料或模型、連兩次沒進步、結果可疑時停下整理，輸出計畫更新（完成、未達成、要改的階段、新階段） | 理科 | `prompts.py`「Stage Reflection」 | 結果判讀 | 強化 `experiment-analysis`；檢查點輸出交研究者看 | 已做（Draft） |
-| EV3 | ★ | 除錯流程：重現、找根因、最小修補、寫清重現與驗證步驟 | 理科 | `subagents/debug.yaml` | 執行 | 併入 CCFA B8 研究程式 skill | 待做 |
+| EV3 | ★ | 除錯流程：重現、找根因、最小修補、寫清重現與驗證步驟 | 理科 | `subagents/debug.yaml` | 執行 | 併入 CCFA B8 研究程式 skill | 已做（Draft） |
 | EV4 | ☆ | 資料分析：數字只從檔案算、缺什麼直說；報效應量與不確定性；多重比較校正；分探索性與確認性 | 理科 | `subagents/data_analysis.yaml`、`prompts.py`「Scientific Rigor Checklist」 | 結果判讀 | 對照 `experiment-analysis` 補缺 | 已做（Draft） |
 | EV5 | ☆ | 實驗報告六段範本：目標、計畫、設定、基線、結果、分析與下一步 | 理科 | `prompts.py`「REPORT_TEMPLATE」 | 結果判讀 | 強化 `experiment-analysis` 的輸出格式 | 已做（Draft） |
-| EV6 | ☆ | 執行指令的安全規則：短指令直接跑、長指令放背景並設逾時、危險指令一律擋 | 理科 | `prompts.py`「Shell Execution Guidelines」 | 執行 | 併入 CCFA B8 研究程式 skill | 待做 |
-| EV7 |  | 開工前先問一次寫程式的投入等級（輕量／多花力氣），選不到就停下不默默降級 | 理科 | `prompts.py`「Code Generation Mode Selection」 | 執行 | 併入 CCFA B8；與 CCFA B16 模式設定合併 | 待做 |
+| EV6 | ☆ | 執行指令的安全規則：短指令直接跑、長指令放背景並設逾時、危險指令一律擋 | 理科 | `prompts.py`「Shell Execution Guidelines」 | 執行 | 併入 CCFA B8 研究程式 skill | 已做（Draft） |
+| EV7 |  | 開工前先問一次寫程式的投入等級（輕量／多花力氣），選不到就停下不默默降級 | 理科 | `prompts.py`「Code Generation Mode Selection」 | 執行 | 併入 CCFA B8；與 CCFA B16 模式設定合併 | 已做（Draft） |
 | EV8 |  | 研究請求原文存檔、結束前回頭核對是否都回答到 | 共用 | `prompts.py` Step 1、Step 6 | 全程 | 強化 `research-record` | 待做 |
 | EV9 |  | 子代理分工：只在單一步驟內短暫另開乾淨上下文（例如除錯、獨立審讀），結果交回主責整合，不串成長跑流程 | 共用 | `subagents/` | 全程 | AGENTS.md 與 VERIFICATION.md 已寫入邊界；用在 CCFA B21 獨立審讀與研究程式 skill 的除錯 | 已做（規則） |
 

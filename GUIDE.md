@@ -103,6 +103,8 @@ Boya 不適合用來做這些事：
 | 投稿前對標目標期刊作者須知或會議投稿頁 | `journal-fit` |
 | 依真實資料畫論文圖、方法架構圖 | `research-figure` |
 | 回審稿意見、寫 rebuttal 或修改後重投回覆信 | `review-response` |
+| 在研究程式專案實作方法、除錯、加速訓練 | `research-code` |
+| 掃描新論文、檢查有沒有人做了一樣的題目 | `paper-watch` |
 
 若你要讓 agent 自己判斷，請它先讀 [ROUTER.md](ROUTER.md)。
 

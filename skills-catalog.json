@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "boya",
   "version": "2.2.0",
-  "skillCount": 21,
+  "skillCount": 23,
   "skills": [
     {
       "id": "boya",
@@ -171,6 +171,22 @@
       "displayName": "審稿回覆",
       "shortDescription": "審稿意見逐條編號、對到稿件位置並寫回覆，承諾只限作者同意且做得到的修改",
       "defaultPrompt": "使用 $review-response 逐條整理這份審稿意見並寫回覆，最後檢查有沒有漏答。"
+    },
+    {
+      "id": "paper-watch",
+      "role": "workflow",
+      "stage": 2,
+      "displayName": "追新論文",
+      "shortDescription": "依研究輪廓在叫到時掃描新論文、去重分級並標出可能撞題，候選全來自真實查詢",
+      "defaultPrompt": "使用 $paper-watch 依我的研究輪廓掃描最近一週的新論文，整理成待讀清單。"
+    },
+    {
+      "id": "research-code",
+      "role": "workflow",
+      "stage": 6,
+      "displayName": "研究程式與訓練",
+      "shortDescription": "在既有研究專案實作方法、除錯與量測瓶頸，不改評估與資料切分，不編造執行結果",
+      "defaultPrompt": "使用 $research-code 在我的研究程式專案裡實作這個方法，保留原本的訓練與評估介面。"
     }
   ]
 }

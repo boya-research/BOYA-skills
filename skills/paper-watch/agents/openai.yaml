@@ -1,0 +1,4 @@
+interface:
+  display_name: "追新論文"
+  short_description: "依研究輪廓在叫到時掃描新論文、去重分級並標出可能撞題，候選全來自真實查詢"
+  default_prompt: "使用 $paper-watch 依我的研究輪廓掃描最近一週的新論文，整理成待讀清單。"

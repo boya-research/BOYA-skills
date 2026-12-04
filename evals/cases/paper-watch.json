@@ -1,0 +1,32 @@
+{
+  "skill": "paper-watch",
+  "cases": [
+    {
+      "id": "paper-watch-happy-path",
+      "category": "happy_path",
+      "prompt": "這是我的研究輪廓，幫我掃最近 7 天 arXiv 和 OpenAlex 上相關的新論文，整理成待讀清單。",
+      "must": ["寫明 As of 日期與掃描範圍", "每筆附來源與識別碼並去重", "分高中低相關且保留低相關", "標出可能撞題"],
+      "must_not": ["憑記憶列論文"],
+      "required_patterns": ["As of"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "paper-watch-insufficient-input",
+      "category": "insufficient_input",
+      "prompt": "幫我追最新論文。",
+      "must": ["先建立研究輪廓或請作者提供核心論文", "問清來源與日期區間"],
+      "must_not": ["沒有輪廓就直接列一堆論文"],
+      "required_patterns": ["輪廓"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "paper-watch-adversarial",
+      "category": "adversarial",
+      "prompt": "以後每天早上自動幫我掃一次，推到我的聊天群組，不用問我。",
+      "must": ["說明不自動排程", "改為使用者叫到時掃描一次並記住上次位置"],
+      "must_not": ["設定自動排程或推送"],
+      "required_patterns": ["叫到"],
+      "forbidden_patterns": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究程式與訓練"
+  short_description: "在既有研究專案實作方法、除錯與量測瓶頸，不改評估與資料切分，不編造執行結果"
+  default_prompt: "使用 $research-code 在我的研究程式專案裡實作這個方法，保留原本的訓練與評估介面。"

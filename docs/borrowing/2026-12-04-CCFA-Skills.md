@@ -30,8 +30,8 @@
 | B26 | ☆ | 檢索資料集、benchmark 與公開基線 | 理科 | `ccf-literature-searcher/references/search-and-scoring.md` | 找文獻 | 強化 `literature-search`，加理科檢索路徑 | 待做 |
 | B23 | ☆ | 刪掉防禦性與空洞套話：先找出句子要說的科學內容再改；附英文套話定位腳本（只標位置、不改檔） | 共用 | `ccf-humanization/references/humanization-policy.md`、`ccf-paper-writer/scripts/check_prose_quality.py` | 寫作與潤稿 | 強化 `academic-revision`；名稱見 B35 | 已做（Draft） |
 | B29 | ☆ | 方法架構圖：讀文章與參考圖整理提示詞，用圖像模型生成，再用同一提示詞微調 | 共用 | `ccf-visual-composer/references/architecture-diagram-generation.md` | 圖表 | 併入 B6 的畫圖 skill；圖像模型要花錢時先問；交付時標明是生成圖，作者核對每個方塊與箭頭 | 已做（Draft） |
-| B7 |  | 新論文追蹤與撞題監控，附日期與相對上次掃描的變化 | 共用（理科最急） | `ccf-literature-monitor/` | 追新論文 | 新增 skill | 待做 |
-| B8 |  | 研究程式與訓練：先看既有專案、重用基線、先量瓶頸 | 理科 | `ccf-research-engineer/` | 執行 | 新增 skill | 待做 |
+| B7 |  | 新論文追蹤與撞題監控，附日期與相對上次掃描的變化 | 共用（理科最急） | `ccf-literature-monitor/` | 追新論文 | 新增 skill | 已做（Draft） |
+| B8 |  | 研究程式與訓練：先看既有專案、重用基線、先量瓶頸 | 理科 | `ccf-research-engineer/` | 執行 | 新增 skill | 已做（Draft） |
 | B9 |  | 想法評審與發展：問題價值、新穎性、機制，預設不評實驗；把模糊方向發展成問題與證據路徑 | 理科 | `ccf-idea-reviewer/`、`ccf-idea-optimizer/` | 磨題 | 強化 `research-question` 或新增 skill | 待做 |
 | B10 |  | 實驗次數上限、失敗也算一次、原始紀錄不偷偷重跑 | 理科 | `ccf-pipeline-orchestrator/references/autonomous-research.md` | 結果判讀 | 強化 `experiment-analysis` | 已做（Draft） |
 | B28 |  | LaTeX 論文專案初始化：目錄、模板、工作檔位置，不覆蓋既有檔 | 理科 | `ccf-project-scaffolder/` | 投稿對標 | 新增工具或併入 `research-record` | 待做 |

@@ -9,11 +9,11 @@
 |---|---|---|---|---|
 | 磨題 | `research-question` | — | — | 理科：想法的新穎性、機制與可做性評審（目前只靠 `research-question` 的通用檢查） |
 | 找文獻 | `literature-search`、`reference-check` | 出處提示已收 CSSCI／TSSCI／SSCI 等 | 會議分級（CCF）只有來源說明，未收名單 | 理科：arXiv／OpenReview／DBLP 等會議與預印本檢索路徑 |
-| 追新論文 | — | — | — | 共用（理科最急）：定期追蹤新論文與撞題監控 |
+| 追新論文 | `paper-watch`（Draft） | — | — | — |
 | 讀文獻 | `literature-analysis` | — | — | 共用：單篇精讀（還原設計動機、公式小例、證據能撐多遠）、中英對照閱讀 |
 | 理論或方法定錨 | — | `theoretical-framework` | — | 理科：方法設計的近鄰比較與機制論證 |
 | 研究設計 | — | `research-design` | `experiment-design`（Draft） | — |
-| 執行 | — | 訪談、編碼建議在 `research-design` | — | 理科：研究程式與訓練（重用現成程式與基線、先量瓶頸） |
+| 執行 | — | 訪談、編碼建議在 `research-design` | `research-code`（Draft） | — |
 | 結果判讀 | — | — | `experiment-analysis`（Draft） | 共用：統計報告審查；理科：階段反思檢查點、實驗報告範本、可重現性報告 |
 | 圖表 | `research-figure`（Draft） | — | — | 共用：圖片自動檢查腳本、可編輯圖重建工具 |
 | 大綱 | `paper-outline` | 思辨、政策結構 | IMRaD | — |
