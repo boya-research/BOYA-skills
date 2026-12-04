@@ -466,3 +466,11 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - check: 離線單元測試全過；實跑：`scan.py` 真實查詢 OpenAlex 與 arXiv（41 筆，arXiv 一次限流已回報）、`audit_figure.py` 檢查 matplotlib 產圖與一篇 CC BY arXiv 論文的三張圖、`consistency_scan.py` 與 `latex_lint.py` 跑同一篇論文原始檔、`npx skills` 1.10.1 列出全部 25 個 skill。`build_manuscript.py` 未在本機跑過 Pandoc；OpenReview API 需人機驗證，校準集未建。
 - result: 不確定——全部 Draft；工具實跑只證明工具可用，不證明模型照 skill 執行的品質。實跑抓到 `audit_figure.py` 把數學重音判成重疊的誤報，已修正。
 - next: 用作者實際的 CCF-A 稿件實跑模型 skill；建立審稿校準集；多面板對齊檢查與 PowerPoint 自動轉換仍待做。
+
+### 2026-12-04 · manuscript-review 會議稿模式第一次實跑（真實未發表稿件）
+
+- claim: 會議稿模式能在一份真實的 ACL 投稿草稿上產出可用的審查：desk reject 檢查附官方來源、五面向意見回指段落，並對照作者內部紀錄找出稿中與紀錄不一致處。
+- source: 稿件與審查報告屬作者未發表研究，存放在作者專案目錄，不放進本倉庫。
+- check: 模型（本次對話的 agent）照 SKILL.md 與 `references/conference-review.md` 執行；官方規定查 ARR CFP 與日期頁（2026-12-04）。
+- result: 部分支持。暴露的缺口：原 desk reject 表沒有「完成度」「截止日」「必要揭露」三項，也沒寫「對照作者內部紀錄」；已補進 `conference-review.md`。只有一次實跑，模式仍為 Draft。
+- next: 作者看過審查後回報哪些意見有用、哪些誤判，再決定是否升級。
