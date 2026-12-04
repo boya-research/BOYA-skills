@@ -29,6 +29,7 @@ EXPECTED_SKILLS = {
     "manuscript-review",
     "paper-outline",
     "paper-watch",
+    "patent-draft",
     "reference-check",
     "research-code",
     "research-design",

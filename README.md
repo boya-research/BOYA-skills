@@ -21,7 +21,7 @@ Boya 幫你磨題、查引用、讀文獻、設計方法與實驗、判讀結果
 [![Stars](https://img.shields.io/github/stars/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=ffca28)](https://github.com/DylanChiang-Dev/BOYA-skills/stargazers)
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-24-7e57c2?style=for-the-badge)](#二十四個-skill)
+[![Skills](https://img.shields.io/badge/skills-25-7e57c2?style=for-the-badge)](#二十五個-skill)
 [![version](https://img.shields.io/badge/version-2.2.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![繁體中文](https://img.shields.io/badge/繁體中文-First-e4002b?style=for-the-badge)](#)
 
@@ -58,7 +58,7 @@ Boya 的最高設計原則是**人類在環（human-in-the-loop）**：流程可
 
 ## 🗺️ 工作流地圖
 
-從一個念頭到一篇可以投出去的論文，二十四個 skill 各守一段，`boya` 在最上層導航。研究設計那一關不按文科理科分，而是看結論靠什麼撐：讀材料詮釋、訪談問卷走研究設計；做實驗或跑程式比結果走實驗設計與結果判讀；兩種都有就兩條都走，最後在大綱匯合：
+從一個念頭到一篇可以投出去的論文，二十五個 skill 各守一段，`boya` 在最上層導航。研究設計那一關不按文科理科分，而是看結論靠什麼撐：讀材料詮釋、訪談問卷走研究設計；做實驗或跑程式比結果走實驗設計與結果判讀；兩種都有就兩條都走，最後在大綱匯合：
 
 ```mermaid
 flowchart TD
@@ -86,9 +86,9 @@ flowchart TD
     RR{{research-record<br/>選用專案檔案}} -.啟用後同步檢查點.-> RM
 ```
 
-## 📦 二十四個 skill
+## 📦 二十五個 skill
 
-> **一個入口＋二十三個專用 skill＝二十四個**。使用者只需先呼叫 `boya`，它會自動接力；熟練使用者仍可直接呼叫任何專用 skill。1.0 的真實案例證據保留，2.0 新增主張查核、選用研究檔案、批准後局部修訂與逐題新手定位；原有 17 個列為 Beta，待顯式模型矩陣通過後恢復 Stable；2.2.0 新增的實驗設計與結果判讀兩個 skill 已有一篇公開體檢案例，仍列 Draft。2026-12-04 新增的科研圖表、審稿回覆、研究程式、追新論文、系統性回顧五個 skill 為 Draft，尚待真實材料實跑。
+> **一個入口＋二十四個專用 skill＝二十五個**。使用者只需先呼叫 `boya`，它會自動接力；熟練使用者仍可直接呼叫任何專用 skill。1.0 的真實案例證據保留，2.0 新增主張查核、選用研究檔案、批准後局部修訂與逐題新手定位；原有 17 個列為 Beta，待顯式模型矩陣通過後恢復 Stable；2.2.0 新增的實驗設計與結果判讀兩個 skill 已有一篇公開體檢案例，仍列 Draft。2026-12-04 新增的科研圖表、審稿回覆、研究程式、追新論文、系統性回顧、專利初稿六個 skill 為 Draft，尚待真實材料實跑。
 
 ### 核心 · 一階段一個
 
@@ -112,6 +112,7 @@ flowchart TD
 | [`review-response`](skills/review-response) | 審稿回覆（Draft）：每條意見固定編號，對到回應策略與稿件位置，寫會議 rebuttal 或期刊回覆信，最後逐條稽核有沒有漏；不編結果、只承諾作者同意且做得到的修改 | 審稿回覆 |
 | [`research-code`](skills/research-code) | 研究程式與訓練（Draft）：先讀既有專案、重用基線，把方法每個模組對到程式；除錯照重現、根因、最小修補、驗證；先量瓶頸再優化；不改評估與資料切分，沒跑就說沒跑 | 研究程式 |
 | [`paper-watch`](skills/paper-watch) | 追新論文（Draft）：依研究輪廓在叫到時掃描新論文，去重、分高中低相關、標出可能撞題；不自動排程，候選全來自真實查詢 | 追新論文 |
+| [`patent-draft`](skills/patent-draft) | 論文轉專利初稿（Draft）：先提醒公開時點，再把論文整理成技術交底書、權利要求書與說明書初稿；只用作者材料，不給法律意見，交專利代理人審改 | 專利 |
 | [`systematic-review`](skills/systematic-review) | 系統性回顧（Draft）：依 PRISMA 2020 先鎖計畫書，兩個獨立篩選者加研究者裁決，排除用固定代碼，種子研究查漏篩，流程圖數字由紀錄檔算出 | 系統性回顧 |
 | [`ai-use-disclosure`](skills/ai-use-disclosure) | AI 使用揭露：盤點使用 → 抄襲／代寫／輔助三分法 → 按目標機構格式生成誠實具體聲明 → 留痕自證 | 揭露 |
 
@@ -144,7 +145,7 @@ flowchart TD
 打開 Codex、Claude Code 或 OpenCode，把這句話貼進去：
 
 ```text
-幫我從 https://github.com/DylanChiang-Dev/BOYA-skills 安裝全部 24 個 Boya skills，不要只安裝 reference-check。請先判斷目前的 agent 環境與可用的 skills 目錄，說明會寫入哪些路徑，等我確認後再執行。
+幫我從 https://github.com/DylanChiang-Dev/BOYA-skills 安裝全部 25 個 Boya skills，不要只安裝 reference-check。請先判斷目前的 agent 環境與可用的 skills 目錄，說明會寫入哪些路徑，等我確認後再執行。
 ```
 
 常見目標路徑：
@@ -168,7 +169,7 @@ mkdir -p .opencode/skills
 cp -r BOYA-skills/skills/* .opencode/skills/
 ```
 
-安裝後應看到全部 24 個 Boya skills，並從 `boya` 開始。若所在環境另有全自動研究 agent，不要用它取代 Boya 的人工決策硬門。
+安裝後應看到全部 25 個 Boya skills，並從 `boya` 開始。若所在環境另有全自動研究 agent，不要用它取代 Boya 的人工決策硬門。
 
 **Codex 全域安裝（所有專案可用）**
 
@@ -250,7 +251,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 - **中文優先、文理兼修**：為華語研究場景設計（含台灣學術環境的引用與政策語境）；人文社科的訪談、文本與政策研究，和理工、計算研究的實驗與評測，都有對應流程。
 - **事先寫死、如實報告**：實驗先鎖定判定規則再正式跑，鎖定後的改動留偏離紀錄，沒通過的結果照寫。
 - **輕量參考層**：`VERIFICATION.md` 彙總實測證據，`knowledge/` 放 venue、中文學術寫作與大型語言模型實驗的速查卡，`templates/` 放可填空論文與口試骨架。
-- **可驗證版本契約**：`skills-manifest.json` 固定版號、24 個技術 ID、角色與工作流順序，供 Desktop、網站與書稿同步檢查。
+- **可驗證版本契約**：`skills-manifest.json` 固定版號、25 個技術 ID、角色與工作流順序，供 Desktop、網站與書稿同步檢查。
 - **不做重型自動化框架**：不引入 `_shared/` fragments、`manifest.yaml` 分片載入、多 agent 長跑 orchestrator；除非某個 skill 真的長到不可讀，才把少量共用材料外移。
 
 ## 💬 加入討論

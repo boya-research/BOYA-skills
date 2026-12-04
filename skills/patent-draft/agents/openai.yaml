@@ -1,0 +1,4 @@
+interface:
+  display_name: "論文轉專利初稿"
+  short_description: "把論文整理成技術交底書與權利要求、說明書初稿供代理人審改，不給法律意見、不編實施例"
+  default_prompt: "使用 $patent-draft 把這篇論文整理成技術交底書和專利申請文件初稿。"
