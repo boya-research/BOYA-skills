@@ -35,6 +35,8 @@ class ScanTests(unittest.TestCase):
         graded = mod.grade(merged[0], {"core_terms": ["graph neural network"], "exclude_terms": ["molecule"]})
         self.assertEqual(graded["level"], "高")
         self.assertIn("排除主題", graded["tags"])
+        pooled = mod.grade(dict(merged[0], venue="Venue X"), {"core_terms": [], "venue_pool": ["venue"]})
+        self.assertIn("期刊池內", pooled["tags"])
 
     def test_dry_run_and_since(self):
         result = mod.scan({"core_terms": ["x"], "sources": ["openalex"], "days": 7}, dt.date(2026, 12, 4), {"last_scan": "2026-12-01"}, True)

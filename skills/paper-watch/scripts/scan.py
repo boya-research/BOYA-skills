@@ -5,7 +5,8 @@
 
 輪廓（JSON）：
   {"core_terms": ["graph neural network"], "secondary_terms": ["message passing"],
-   "exclude_terms": ["molecule"], "sources": ["openalex", "arxiv"], "days": 7, "max_per_query": 50}
+   "exclude_terms": ["molecule"], "sources": ["openalex", "arxiv"], "days": 7, "max_per_query": 50,
+   "venue_pool": ["NeurIPS", "ICML"]}      # 選用：研究者自訂要特別標出的期刊或會議
 狀態檔（JSON，選用）：記上次掃描日與看過的識別碼，用來接續與標「已看過」。
 
 用法：
@@ -155,6 +156,9 @@ def grade(record: dict, profile: dict) -> dict:
     tags = ["排除主題"] if excluded else []
     if not record.get("abstract"):
         tags.append("缺摘要")
+    pool = [v.lower() for v in profile.get("venue_pool", [])]
+    if pool and any(v in (record.get("venue") or "").lower() for v in pool):
+        tags.append("期刊池內")
     return dict(record, level=level, matched=core + secondary, tags=tags)
 
 
