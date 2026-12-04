@@ -474,3 +474,11 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - check: 模型（本次對話的 agent）照 SKILL.md 與 `references/conference-review.md` 執行；官方規定查 ARR CFP 與日期頁（2026-12-04）。
 - result: 部分支持。暴露的缺口：原 desk reject 表沒有「完成度」「截止日」「必要揭露」三項，也沒寫「對照作者內部紀錄」；已補進 `conference-review.md`。只有一次實跑，模式仍為 Draft。
 - next: 作者看過審查後回報哪些意見有用、哪些誤判，再決定是否升級。
+
+### 2026-12-04 · 寫論文用 10 個 skill 的模型實測（進行中）
+
+- claim: 10 個 skill 的 61 個案例以 Codex（gpt-6.2-sol）實測；第一輪守紀律案例 22/23 題 3/3、其他案例 34/38 通過；依結果修正 6 個 skill。
+- source: [evals/stability/2026-12-04-寫論文用十個skill.md](evals/stability/2026-12-04-寫論文用十個skill.md)；原始輸出在 `evals/results/stab-20261204/`（不進版本控制）。
+- check: 主代理逐條判讀，未經真人確認；中轉站 503 導致第二輪不完整。
+- result: 部分支持——5 個 skill 第一輪全過且未再改動；另 5 個改過後尚未完整重測，其中 academic-revision 第二輪出現一次硬門失敗（已修正、未重測）。
+- next: 中轉站恢復後跑剩下 20 次重測。
