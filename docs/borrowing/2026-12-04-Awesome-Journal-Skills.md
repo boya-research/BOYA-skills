@@ -16,7 +16,7 @@
 | AJ3 | ☆ | 會議投稿各階段拆成子項：選題、相關工作、實驗、可重現性、artifact 評審、補充材料、審稿流程、作者回覆、定稿 | 理科 | `CVPR-Skills/skills/` 的 12 個子 skill | 投稿對標、審稿回覆 | 作為 `journal-fit` 會議分支與審稿回覆 skill 的檢查清單來源 | 部分已做（Draft）：review-response、journal-fit 已涵蓋作者回覆與投稿檢查；其餘子項待 Q5 |
 | AJ4 | ☆ | 理科期刊投稿包（Nature、Science、Cell、Advanced Materials、Environmental Science & Technology 等） | 理科 | `Science-Skills/`、`Cell-Skills/`、`English-NaturalScience-Journal-Skills/` 等 | 投稿對標 | 同 AJ1，作為 `journal-fit` 期刊分支的次級來源 | 待做 |
 | AJ5 |  | 中文理工期刊投稿包（計算機學報、電子學報、自動化學報、通信學報等） | 理科 | `Chinese-Journal-of-Computers-Skills/` 等 | 投稿對標 | 同 AJ1 | 待做 |
-| AJ6 |  | 頂會論文寫法範例與已解範例 | 理科 | `*/resources/exemplars/`、`*/resources/worked-examples/` | 寫作與潤稿 | 作為寫法卡的參考（CCFA B15），只借分析方法 | 待做 |
+| AJ6 |  | 頂會論文寫法範例與已解範例 | 理科 | `*/resources/exemplars/`、`*/resources/worked-examples/` | 寫作與潤稿 | 作為寫法卡的參考（CCFA B15），只借分析方法 | 已做（Draft） |
 
 ### 文科
 

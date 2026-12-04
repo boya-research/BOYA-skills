@@ -1,3 +1,5 @@
 .DS_Store
 .boya-cache/
 evals/results/
+__pycache__/
+*.pyc

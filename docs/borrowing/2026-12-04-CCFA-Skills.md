@@ -37,7 +37,7 @@
 | B28 |  | LaTeX 論文專案初始化：目錄、模板、工作檔位置，不覆蓋既有檔 | 理科 | `ccf-project-scaffolder/` | 投稿對標 | 新增工具或併入 `research-record` | 待做 |
 | B14 |  | 交接時要帶的欄位；「查無」交接後不能變成「不存在」；長任務走偏時先對實際檔案再續 | 共用 | `ccf-common/references/handoff-modes.md`、`continuity.md` | 全程 | 強化 `boya`、`research-record` | 已做（Draft）：寫入共同前置 |
 | B32 |  | 工作檔固定放一個任務目錄、原地更新、只清理本次產生且確認可丟的檔案 | 共用 | `ccf-common/references/artifact-contracts.md` | 全程 | 強化 `research-record` | 已做（Draft）：寫入共同前置 |
-| B15 |  | 從使用者指定範文提煉寫法卡，保留原文位置，不抄句子 | 共用 | `ccf-paper-to-exemplar/` | 寫作與潤稿 | 強化 `academic-revision`；全文收錄見 B34 | 待做 |
+| B15 |  | 從使用者指定範文提煉寫法卡，保留原文位置，不抄句子 | 共用 | `ccf-paper-to-exemplar/` | 寫作與潤稿 | 強化 `academic-revision`；全文收錄見 B34 | 已做（Draft） |
 | B11 |  | 考「選對 skill」的路由小測驗 | 共用 | `evaluation/behavioral/tasks-routing.json` | 全程 | 新增 eval 題組 | 待做 |
 | B30 |  | 行為測試分兩層：程式只核對字面錨點，語意由獨立讀者評 | 共用 | `evaluation/behavioral/evaluate_outputs.py`、`README.md` | 全程 | 強化 `scripts/run-model-evals.py` 的判讀 | 待做 |
 | B12 |  | 安裝器保留使用者修改、清理淘汰檔 | 共用 | `tools/install_release.py` | 全程 | 新增安裝工具 | 待做 |
@@ -46,7 +46,7 @@
 | B16 |  | 輕量／深入等模式，讓使用者決定多做幾輪複核 | 共用 | `ccf-common/scripts/preferences.py` | 全程 | 先放 Desktop 設定評估 | 待做 |
 | B17 |  | 一篇公開論文從頭跑到尾的展示 | 共用 | `demo/attention-is-all-you-need/` | 全程 | 新增範例 | 待做 |
 | B33 | ★ | 寫有預期結果的初稿：實驗未完成時，結果段先寫成「預期／假設」 | 共用 | `ccf-paper-writer/`（README「結果待填的初稿」紅色開關） | 寫作與潤稿 | 與 B22 同一個模式，預設關閉，使用者當次明說才開。守法：每句預期都標【預期・待實驗】，不寫成已觀察到；不寫具體實測數值；成稿後一致性檢查列出全部預期段；投稿前必須換成實測結果或刪除，未清完不得判定可投稿；實測與預期相反時照實改寫 | 已做（Draft） |
-| B34 |  | 範文論文全文收進範文庫 | 共用 | `ccf-paper-writer/references/exemplars/papers/`、`paper_ref/` | 寫作與潤稿 | 併入 B15。守法：公開倉庫只收授權允許再散布的論文（如 CC BY），每篇記授權與來源；其他論文只收書目、連結與寫法卡，全文由使用者下載到自己的個人範文庫，不進公開倉庫 | 待做 |
+| B34 |  | 範文論文全文收進範文庫 | 共用 | `ccf-paper-writer/references/exemplars/papers/`、`paper_ref/` | 寫作與潤稿 | 併入 B15。守法：公開倉庫只收授權允許再散布的論文（如 CC BY），每篇記授權與來源；其他論文只收書目、連結與寫法卡，全文由使用者下載到自己的個人範文庫，不進公開倉庫 | 已做（Draft，全文只放使用者本機） |
 | B35 |  | 「論文人性化」這個名稱 | 共用 | `ccf-humanization/` | 寫作與潤稿 | 併入 B23，作為 `academic-revision` 的模式名與觸發語。守法：說明寫明目標是清楚、直接、保留證據，不是降低 AI 率或躲偵測；`RULES.md` 第 1 條照舊適用 | 已做（Draft） |
 | B36 |  | 每個 skill 開工前先套用共同前置：表達基線（同 B23）與共用規則（誠信、留痕、交接、工作檔） | 共用 | `ccf-humanization/SKILL.md`、`ccf-common/SKILL.md` | 全程 | 新增一份一頁內的共同前置檔，19 個 `SKILL.md` 各加一行引用，`check-skills.py` 檢查每個 skill 都有引用；不拆成多份片段、不做分片載入 | 已做（Draft） |
 

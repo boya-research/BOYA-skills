@@ -23,7 +23,7 @@
 | SV10 |  | 從自己的材料起草論文：每個事實回指使用者輸入、查證來源或領域常識；引用逐級核對 | 共用 | `skills/paper-writer/`（`verification-ladder.md`、`evidence-discipline.md`） | 寫作與潤稿 | 強化 `academic-revision` 與 `claim-audit` | 已做（Draft） |
 | SV11 |  | 綜述級深度調研：先凍結研究問題、多角度對抗搜尋、逐筆核對引用、MECE 分類 | 共用 | `skills/deep-research/` | 找文獻、讀文獻 | 強化 `literature-search` 與 `literature-analysis` | 待做 |
 | SV12 |  | AI 輔助研究的行為規則：寫程式、畫圖、寫作三條子流程，研究判斷留在人手上 | 共用 | `skills/vibe-research-workflow/` | 全程 | 對照 `boya` 的人類在環規則補強 | 待做 |
-| SV13 |  | 頂會論文寫作剖析範例（ICML、ICLR、VLDB） | 理科 | `handbook/06_Case_Studies/` | 寫作與潤稿 | 作為寫法卡的分析方法參考（CCFA B15） | 待做 |
+| SV13 |  | 頂會論文寫作剖析範例（ICML、ICLR、VLDB） | 理科 | `handbook/06_Case_Studies/` | 寫作與潤稿 | 作為寫法卡的分析方法參考（CCFA B15） | 已做（Draft） |
 
 ### 文科
 
