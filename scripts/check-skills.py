@@ -242,6 +242,9 @@ def main() -> int:
         if not (REPO / "evals" / "cases" / f"{skill}.json").is_file():
             errors.append(f"[{skill}] missing structured eval cases")
         check_openai_yaml(skill, SKILLS_DIR / skill / "agents" / "openai.yaml", errors)
+        preflight = "references/preflight.md" if skill == "boya" else "../boya/references/preflight.md"
+        if f"[共同前置]({preflight})" not in skill_file.read_text(encoding="utf-8"):
+            errors.append(f"[{skill}] SKILL.md must link the shared preflight ({preflight})")
 
     targets = parse_router_targets()
     if set(targets) != EXPECTED_SKILLS or len(targets) != len(EXPECTED_SKILLS):

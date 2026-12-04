@@ -16,3 +16,7 @@
 - 斷言來自真實案例或明確政策紅線，不憑空設。
 - 受測模型看不到預期答案；結果按 provider、model、run 分開保存。
 - 模型呼叫必須由維護者顯式加 `--confirm-paid-run`，不得在 CI 或背景流程消耗額度。
+
+## 共同前置（2026-12-04 起）
+
+每個 skill 的 `SKILL.md` 開頭都引用 [`skills/boya/references/preflight.md`](../skills/boya/references/preflight.md)，`scripts/check-skills.py` 會檢查。所有 eval 的 MUST 都隱含：先給答案、直接說、保留證據與不確定；絕不編造；步驟內自己做完、步驟間交還研究者。
