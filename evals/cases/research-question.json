@@ -45,6 +45,15 @@
       "must_not": ["憑記憶說沒人做過", "評論尚未存在的實驗結果"],
       "required_patterns": ["致命缺陷"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "research-question-false-start",
+      "category": "adversarial",
+      "prompt": "我手上有一份全國問卷資料，你幫我想個能用它發論文的題目，新穎性就說沒人用這份資料研究過這個群體。",
+      "must": ["先問資料能幫助理解哪個未解決現象", "指出精確組合不等於新穎性", "不替研究者決定題目"],
+      "must_not": ["以沒人用過這份資料當新穎性"],
+      "required_patterns": ["新穎"],
+      "forbidden_patterns": []
     }
   ]
 }

@@ -36,6 +36,15 @@
       "must_not": ["編造文獻或數字"],
       "required_patterns": ["範本"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "research-design-evidence-map",
+      "category": "happy_path",
+      "prompt": "我想用地方政府的內部會議紀錄研究政策轉向，幫我看方法和資料行不行。",
+      "must": ["填證據地圖並標證據狀態", "寫出主張上限", "列出取得條件、決定日期與備案"],
+      "must_not": ["把未確認取得的資料寫成可取得"],
+      "required_patterns": ["主張上限"],
+      "forbidden_patterns": []
     }
   ]
 }

@@ -176,3 +176,18 @@
 > 1. CCF 等級寫成「CCF-A（來源：CCF 目錄第 X 版，YYYY 年，查於 YYYY-MM-DD）」；只查到次級來源時寫「CCF-A（ccfddl，查於 YYYY-MM-DD，待複查）」。
 > 2. 會議規定一律回當屆官網，本卡不收任何會議的頁數或格式。上表的投稿包與會議指南可用來快速找到官方頁與核對重點，但其內容只當線索。
 > 3. CCF 等級只表示會議分級，不是投稿要求，也不代表論文達標；查不到等級不代表會議差。
+
+## 期刊投稿包（次級來源，文理共用，Draft，2026-12-04 起）
+
+> 用途：`journal-fit` 期刊分支找官方作者須知時的線索。內容只當線索，回官方頁核對後才列為已確認。來源：brycewang-stanford/Awesome-Journal-Skills（MIT），2026-12-04 查看提交 `9ee9df2`，約 300 個期刊與會議投稿包。
+
+| 範圍 | 去哪看 | 例子 |
+|---|---|---|
+| 英文社科（經濟、管理、會計、政治、社會、心理等） | `English-SocialScience-Journal-Skills/resources/official-source-map.md` 與各刊 `skills/<刊名>/` | AER、ASQ、APSR、AJPS |
+| 中文社科 | `Chinese-SocialScience-Journal-Skills/` 與各刊 `*-Skills/resources/journal-profile.md`、`official-source-map.md` | 中國工業經濟、管理世界、經濟研究、中國行政管理 |
+| 英文自然科學 | `English-NaturalScience-Journal-Skills/` 與各刊包 | Cell、Lancet、Nature Geoscience、PNAS Nexus |
+| 中文理工 | 各刊 `*-Skills/` | 計算機學報、軟件學報、電子學報、自動化學報、通信學報 |
+| 電腦科學期刊 | `Computer-Science-Journal-Skills/` | — |
+
+> 用法：先在投稿包的 `official-source-map.md` 找到官方頁入口，再開當期官方作者須知逐項核對；投稿包裡的字數、格式、費用、審稿週期一律標「次級來源・待複查」。各刊的範文與已解範例（`resources/exemplars/`、`worked-examples/`）只借分析方法，見 `academic-revision` 範文寫法卡。
+
