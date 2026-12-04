@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "boya",
   "version": "2.2.0",
-  "skillCount": 19,
+  "skillCount": 21,
   "skills": [
     {
       "id": "boya",
@@ -152,9 +152,25 @@
       "id": "journal-fit",
       "role": "workflow",
       "stage": 14,
-      "displayName": "期刊投稿對標",
-      "shortDescription": "依有來源的作者須知核對定稿並列出投稿前差距，每條硬規都回指來源",
-      "defaultPrompt": "使用 $journal-fit 依目標刊真實作者須知對標我的定稿，每條硬要求都附來源。"
+      "displayName": "期刊與會議投稿對標",
+      "shortDescription": "依有來源的期刊作者須知或會議投稿頁核對定稿並列出投稿前差距，每條硬規都回指來源",
+      "defaultPrompt": "使用 $journal-fit 依目標期刊或會議的真實投稿要求對標我的定稿，每條硬要求都附來源。"
+    },
+    {
+      "id": "research-figure",
+      "role": "workflow",
+      "stage": 8,
+      "displayName": "科研圖表",
+      "shortDescription": "用真實資料與可重跑程式畫論文圖，交付前檢查重疊、對齊與字級，生成圖須作者核對",
+      "defaultPrompt": "使用 $research-figure 依我的真實資料畫論文圖，交付圖檔與可重跑的程式。"
+    },
+    {
+      "id": "review-response",
+      "role": "workflow",
+      "stage": 15,
+      "displayName": "審稿回覆",
+      "shortDescription": "審稿意見逐條編號、對到稿件位置並寫回覆，承諾只限作者同意且做得到的修改",
+      "defaultPrompt": "使用 $review-response 逐條整理這份審稿意見並寫回覆，最後檢查有沒有漏答。"
     }
   ]
 }

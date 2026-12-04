@@ -1,0 +1,4 @@
+interface:
+  display_name: "審稿回覆"
+  short_description: "審稿意見逐條編號、對到稿件位置並寫回覆，承諾只限作者同意且做得到的修改"
+  default_prompt: "使用 $review-response 逐條整理這份審稿意見並寫回覆，最後檢查有沒有漏答。"

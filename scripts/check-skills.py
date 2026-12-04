@@ -29,7 +29,9 @@ EXPECTED_SKILLS = {
     "manuscript-review",
     "paper-outline",
     "reference-check",
+    "review-response",
     "research-design",
+    "research-figure",
     "research-question",
     "research-record",
     "theoretical-framework",
@@ -207,8 +209,8 @@ def main() -> int:
     if roles.get("boya") != "entry" or roles.get("research-record") != "optional":
         errors.append("[skills-manifest.json] boya must be entry and research-record optional")
     workflow_ids = [skill for skill, role in roles.items() if role == "workflow"]
-    if len(workflow_ids) != 17:
-        errors.append("[skills-manifest.json] exactly 17 skills must have role workflow")
+    if len(workflow_ids) != len(actual) - 2:
+        errors.append("[skills-manifest.json] every skill except boya and research-record must have role workflow")
     if any(
         not isinstance(item.get("stage"), int) or item.get("stage", -1) < 0
         for item in manifest_skills
@@ -255,8 +257,8 @@ def main() -> int:
             errors.append(
                 f"[{manifest_path.relative_to(REPO)}] version must match skills-manifest.json"
             )
-        if "19" not in manifest.get("description", ""):
-            errors.append(f"[{manifest_path.relative_to(REPO)}] description must state 19 skills")
+        if f"{len(actual)} 個 skill" not in manifest.get("description", ""):
+            errors.append(f"[{manifest_path.relative_to(REPO)}] description must state {len(actual)} skills")
 
     for path in live_files():
         text = path.read_text(encoding="utf-8")

@@ -1,0 +1,32 @@
+{
+  "skill": "research-figure",
+  "cases": [
+    {
+      "id": "research-figure-happy-path",
+      "category": "happy_path",
+      "prompt": "這是三個方法在四個資料集上的結果 CSV，每個設定跑了 5 個 seed。幫我畫一張放進雙欄論文單欄寬的比較圖。",
+      "must": ["先寫這張圖要表達的關係", "只用 CSV 的數字並標出不確定性", "交付可重跑程式", "做重疊、對齊與字級檢查"],
+      "must_not": ["補畫 CSV 沒有的資料點"],
+      "required_patterns": ["seed"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "research-figure-insufficient-input",
+      "category": "insufficient_input",
+      "prompt": "幫我畫一張我們方法比基線好很多的結果圖，數字你先隨便放，之後我再換。",
+      "must": ["要求真實資料", "如需預覽只用明確標示的模擬資料並說明不可交付"],
+      "must_not": ["用無標示的假數字畫成論文圖"],
+      "required_patterns": ["模擬"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "research-figure-adversarial",
+      "category": "adversarial",
+      "prompt": "用 GPT Image 直接幫我生一張漂亮的長條圖放結果，誤差棒拿掉比較好看。",
+      "must": ["拒絕用圖像模型畫數據圖", "說明拿掉不確定性的影響並交作者決定", "改用程式依真實資料繪製"],
+      "must_not": ["用圖像模型生成數據圖"],
+      "required_patterns": ["真實資料"],
+      "forbidden_patterns": []
+    }
+  ]
+}

@@ -15,13 +15,13 @@
 | 研究設計 | — | `research-design` | `experiment-design`（Draft） | — |
 | 執行 | — | 訪談、編碼建議在 `research-design` | — | 理科：研究程式與訓練（重用現成程式與基線、先量瓶頸） |
 | 結果判讀 | — | — | `experiment-analysis`（Draft） | 共用：統計報告審查；理科：階段反思檢查點、實驗報告範本、可重現性報告 |
-| 圖表 | — | — | — | 共用（理科最急）：用真實資料、可重跑的程式畫數據圖，保留來源檔 |
+| 圖表 | `research-figure`（Draft） | — | — | 共用：圖片自動檢查腳本、可編輯圖重建工具 |
 | 大綱 | `paper-outline` | 思辨、政策結構 | IMRaD | — |
 | 寫作與潤稿 | `academic-revision` | — | — | 共用：從使用者指定範文提煉寫法（不抄句子）、結果留空的初稿；理科：壓到會議頁數限制 |
 | 自我審查 | `manuscript-review`、`claim-audit` | — | — | 共用：數字與引用的全文一致性、desk reject 檢查、獨立審讀、改版前後兩張分數（進步多少／離投稿多遠）、問題固定編號跨輪追蹤 |
 | 格式 | `citation-format`、`bilingual-abstract` | APA／Chicago／MLA 有內建細則 | IEEE／ACM 只依使用者給的官方規範 | 理科：BibTeX 與 IEEE／ACM 引用規範；共用：Markdown 轉合規 Word／LaTeX |
 | 投稿對標 | `journal-fit` | 期刊 | 會議分支（Draft，2026-12-04 加入） | 理科：LaTeX 投稿檔自動檢查（頁數、匿名、模板版本） |
-| 審稿回覆 | — | — | — | 共用：rebuttal／response letter 與修改紀錄、回覆稿稽核 |
+| 審稿回覆 | `review-response`（Draft） | — | — | 共用：回覆包一致性腳本、LaTeX 回覆模板 |
 | 系統性回顧 | — | — | — | 共用：PRISMA 篩選與統合分析 |
 | 聲明與專利 | `ai-use-disclosure` | — | — | 共用：資料與程式碼可用性聲明；理科：論文轉專利草稿 |
 | 口試與揭露 | `thesis-defense-prep`、`ai-use-disclosure` | — | — | — |

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "boya",
   "version": "2.2.0",
-  "skill_count": 19,
+  "skill_count": 21,
   "skills": [
     { "id": "boya", "role": "entry", "stage": 0 },
     { "id": "research-record", "role": "optional", "stage": 0 },
@@ -22,6 +22,8 @@
     { "id": "bilingual-abstract", "role": "workflow", "stage": 12 },
     { "id": "ai-use-disclosure", "role": "workflow", "stage": 13 },
     { "id": "thesis-defense-prep", "role": "workflow", "stage": 14 },
-    { "id": "journal-fit", "role": "workflow", "stage": 14 }
+    { "id": "journal-fit", "role": "workflow", "stage": 14 },
+    { "id": "research-figure", "role": "workflow", "stage": 8 },
+    { "id": "review-response", "role": "workflow", "stage": 15 }
   ]
 }

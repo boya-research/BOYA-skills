@@ -17,7 +17,7 @@
 | RP4 | ★ | 投稿前對抗式自審五面向：貢獻、寫作清晰、實驗強度、評估完整、方法設計；常見錄取與退稿原因 | 理科 | `references/paper-review.md` | 自我審查 | 強化 `manuscript-review`，加會議審稿人視角 | 待做 |
 | RP5 |  | 相關工作按技術主題分組，每組結尾點出與本文差異 | 共用 | `references/related-work.md` | 大綱 | 強化 `paper-outline`；文科綜述也適用 | 待做 |
 | RP6 |  | 摘要三種模板 | 理科 | `references/abstract.md`、`references/examples/abstract/` | 格式（摘要） | 強化 `bilingual-abstract`，加會議摘要結構 | 待做 |
-| RP7 |  | 視覺品質當正文：開頭示意圖、管線圖、少墨表格 | 理科 | `SKILL.md`「Global Principles」 | 圖表 | 併入 CCFA B6 的畫圖 skill | 待做 |
+| RP7 |  | 視覺品質當正文：開頭示意圖、管線圖、少墨表格 | 理科 | `SKILL.md`「Global Principles」 | 圖表 | 併入 CCFA B6 的畫圖 skill | 已做（Draft） |
 | RP8 |  | 改寫輸出附段落角色（開場／挑戰／方法／優勢／證據／限制）與主張—證據對照表 | 共用 | `SKILL.md`「Output Contract」 | 寫作與潤稿 | 強化 `academic-revision` | 待做 |
 | RP9 |  | 結論節寫法 | 理科 | `references/conclusion.md` | 大綱 | 併入 RP1 | 待做 |
 

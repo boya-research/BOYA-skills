@@ -1,7 +1,7 @@
 {
   "name": "boya",
   "version": "2.2.0",
-  "description": "文理兼修的 AI 研究工作流：19 個 skill，含 1 個博雅入口與 18 個可直接呼叫的研究 skill，涵蓋文獻、方法、實驗設計與結果判讀。",
+  "description": "文理兼修的 AI 研究工作流：21 個 skill，含 1 個博雅入口與 20 個可直接呼叫的研究 skill，涵蓋文獻、方法、實驗設計與結果判讀、科研圖表與審稿回覆。",
   "author": {
     "name": "Dylan Chiang 蔣濤",
     "url": "https://github.com/DylanChiang-Dev"

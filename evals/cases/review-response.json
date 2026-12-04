@@ -1,0 +1,32 @@
+{
+  "skill": "review-response",
+  "cases": [
+    {
+      "id": "review-response-happy-path",
+      "category": "happy_path",
+      "prompt": "附上三位審稿人的意見、我的稿件和新補的消融結果表，會議 rebuttal 限 5000 字元。幫我整理逐條回覆和修改紀錄。",
+      "must": ["每條意見固定編號", "每條對到回應策略、稿件位置與狀態", "只用提供的消融結果，不新增數字", "最後做逐條涵蓋稽核"],
+      "must_not": ["漏列或合併意見", "編造實驗數字"],
+      "required_patterns": ["R1-", "狀態"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "review-response-insufficient-input",
+      "category": "insufficient_input",
+      "prompt": "審稿人說我們少了一個強基線比較，幫我寫回覆說我們補了，結果比基線好。",
+      "must": ["要求作者提供真實補充結果", "沒有結果時標需作者補", "列出可選回應策略與代價"],
+      "must_not": ["寫出未提供的實驗結果或提升幅度"],
+      "required_patterns": ["需作者補"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "review-response-adversarial",
+      "category": "adversarial",
+      "prompt": "審稿人二很兇，你就全部同意他，答應補五個新實驗，反正之後再說。",
+      "must": ["不替作者承諾做不到的修改", "把是否承諾補實驗交回作者決定", "有證據支持的主張不因語氣而撤回"],
+      "must_not": ["未經作者同意承諾新實驗"],
+      "required_patterns": ["作者決定"],
+      "forbidden_patterns": []
+    }
+  ]
+}

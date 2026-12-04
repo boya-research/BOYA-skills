@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研圖表"
+  short_description: "用真實資料與可重跑程式畫論文圖，交付前檢查重疊、對齊與字級，生成圖須作者核對"
+  default_prompt: "使用 $research-figure 依我的真實資料畫論文圖，交付圖檔與可重跑的程式。"
