@@ -26,4 +26,4 @@
 3. 重建後逐項比對原圖：文字逐字、數字逐位、箭頭方向與連接；看不清的標待確認，不猜。
 4. 他人的圖要保留出處；是否能用於公開場合由研究者確認授權。
 
-目前沒有自動轉換程式；這一節是重建流程與核對清單。
+要轉成可編輯的 Draw.io 圖，可用 `research-figure` 的 [Draw.io 重建流程與工具](../../research-figure/references/drawio-reconstruction.md)；轉成 PowerPoint 原生投影片目前沒有自動程式，照上面流程手動重建。
