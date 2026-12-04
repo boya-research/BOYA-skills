@@ -70,7 +70,7 @@ Boya 1.0 的 15 個工作流均有真實材料與 evidence ledger，該歷史證
 
 Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個 skill 改成大型自動化框架。因此目前不採用：
 
-- `_shared/` 大型共用 fragments。
+- `_shared/` 多份共用片段拼裝。2026-12-04 起改採一份一頁內的共同前置，每個 skill 開工前先套用（見 [借鑑登記 B36](docs/borrowing/2026-12-04-CCFA-Skills.md)）。
 - `manifest.yaml` 分片載入系統。
 - 多 agent 長跑 orchestrator。
 - 無人值守研究 pipeline。

@@ -19,7 +19,7 @@
 | B18 | ★ | 數字與引用的全文一致性：摘要、正文、表格、圖說、結論的數字與單位是否一致，BibTeX 重複鍵與欄位 | 共用 | `ccf-integrity-auditor/`（numeric-audit、citation-audit） | 自我審查 | 強化 `claim-audit` | 待做 |
 | B6 | ★ | 用真實資料、可重跑的 Python 畫數據圖，保留程式與資料規格；表格排版規則 | 共用（理科最急） | `ccf-visual-composer/resources/python/`、`references/python-plot-recipes.md`、`ccf-paper-writer/references/table-style-guide.md` | 圖表 | 新增 skill；叫到才畫，畫完交作者看，不行再改 | 待做 |
 | B20 | ★ | 投稿前 desk reject 檢查：篇幅、主題契合、匿名、格式等會直接被退的項目 | 共用 | `ccf-paper-reviewer/references/desk-checks.md` | 自我審查、投稿對標 | 強化 `manuscript-review` 與 `journal-fit` | 待做 |
-| B22 | ★ | 結果留空的初稿：實驗未完成時先寫好其他部分，結果位置清楚標「待填」；成稿後對照摘要、正文、表格、結論做一致性檢查 | 共用 | `ccf-paper-writer/`（README「結果待填的初稿」）、`references/materials-to-manuscript.md` | 寫作與潤稿 | 強化 `academic-revision` 或 `paper-outline`；只留空，不寫預期結果（見不借項目） | 待做 |
+| B22 | ★ | 結果留空的初稿：實驗未完成時先寫好其他部分，結果位置清楚標「待填」；成稿後對照摘要、正文、表格、結論做一致性檢查 | 共用 | `ccf-paper-writer/`（README「結果待填的初稿」）、`references/materials-to-manuscript.md` | 寫作與潤稿 | 強化 `academic-revision` 或 `paper-outline`；要寫預期結果時見 B33 | 待做 |
 | B3 | ☆ | 投稿規定寫成可機器檢查的檔案，腳本對照 LaTeX 投稿檔 | 理科 | `ccf-submission-checker/references/venue-profiles/*.json`、`scripts/check_venue_profile.py` | 投稿對標（LaTeX 投稿檔檢查） | 新增工具，掛在 `journal-fit` 下 | 待做 |
 | B4 | ☆ | 改版審稿兩張分數：進步多少／離投稿多遠；問題固定編號跨輪追蹤 | 共用 | `ccf-paper-reviewer/references/version-comparison.md` | 自我審查 | 強化 `manuscript-review` | 待做 |
 | B21 | ☆ | 獨立審讀：另開一個乾淨的上下文，不帶主審意見先讀稿，再由主審合併 | 共用 | `ccf-paper-reviewer/references/plain-expert-review.md`、`scripts/prepare_expert_review.py` | 自我審查 | 強化 `manuscript-review` | 待做 |
@@ -28,7 +28,7 @@
 | B2 | ☆ | 官方規定加查證日期與過期天數，程式自動提醒過期 | 共用 | `ccf-common/references/source-registry.yaml`、`scripts/check_sources.py` | 投稿對標、找文獻 | 強化 `knowledge/venues.md`，加檢查腳本進 CI | 待做 |
 | B25 | ☆ | 各領域的證據組合：AI／CV／NLP 等常見的基線、消融、穩健性與結果表 | 理科 | `ccf-experiment-designer/references/evidence-design.md`、`result-templates.md` | 研究設計 | 強化 `experiment-design`，做成 `knowledge/` 參考卡 | 待做 |
 | B26 | ☆ | 檢索資料集、benchmark 與公開基線 | 理科 | `ccf-literature-searcher/references/search-and-scoring.md` | 找文獻 | 強化 `literature-search`，加理科檢索路徑 | 待做 |
-| B23 | ☆ | 刪掉防禦性與空洞套話：先找出句子要說的科學內容再改；附英文套話定位腳本（只標位置、不改檔） | 共用 | `ccf-humanization/references/humanization-policy.md`、`ccf-paper-writer/scripts/check_prose_quality.py` | 寫作與潤稿 | 強化 `academic-revision`；只借內容，不用「人性化」名稱 | 待做 |
+| B23 | ☆ | 刪掉防禦性與空洞套話：先找出句子要說的科學內容再改；附英文套話定位腳本（只標位置、不改檔） | 共用 | `ccf-humanization/references/humanization-policy.md`、`ccf-paper-writer/scripts/check_prose_quality.py` | 寫作與潤稿 | 強化 `academic-revision`；名稱見 B35 | 待做 |
 | B29 | ☆ | 方法架構圖：讀文章與參考圖整理提示詞，用圖像模型生成，再用同一提示詞微調 | 共用 | `ccf-visual-composer/references/architecture-diagram-generation.md` | 圖表 | 併入 B6 的畫圖 skill；圖像模型要花錢時先問；交付時標明是生成圖，作者核對每個方塊與箭頭 | 待做 |
 | B7 |  | 新論文追蹤與撞題監控，附日期與相對上次掃描的變化 | 共用（理科最急） | `ccf-literature-monitor/` | 追新論文 | 新增 skill | 待做 |
 | B8 |  | 研究程式與訓練：先看既有專案、重用基線、先量瓶頸 | 理科 | `ccf-research-engineer/` | 執行 | 新增 skill | 待做 |
@@ -37,7 +37,7 @@
 | B28 |  | LaTeX 論文專案初始化：目錄、模板、工作檔位置，不覆蓋既有檔 | 理科 | `ccf-project-scaffolder/` | 投稿對標 | 新增工具或併入 `research-record` | 待做 |
 | B14 |  | 交接時要帶的欄位；「查無」交接後不能變成「不存在」；長任務走偏時先對實際檔案再續 | 共用 | `ccf-common/references/handoff-modes.md`、`continuity.md` | 全程 | 強化 `boya`、`research-record` | 待做 |
 | B32 |  | 工作檔固定放一個任務目錄、原地更新、只清理本次產生且確認可丟的檔案 | 共用 | `ccf-common/references/artifact-contracts.md` | 全程 | 強化 `research-record` | 待做 |
-| B15 |  | 從使用者指定範文提煉寫法卡，保留原文位置，不抄句子 | 共用 | `ccf-paper-to-exemplar/` | 寫作與潤稿 | 強化 `academic-revision` | 待做 |
+| B15 |  | 從使用者指定範文提煉寫法卡，保留原文位置，不抄句子 | 共用 | `ccf-paper-to-exemplar/` | 寫作與潤稿 | 強化 `academic-revision`；全文收錄見 B34 | 待做 |
 | B11 |  | 考「選對 skill」的路由小測驗 | 共用 | `evaluation/behavioral/tasks-routing.json` | 全程 | 新增 eval 題組 | 待做 |
 | B30 |  | 行為測試分兩層：程式只核對字面錨點，語意由獨立讀者評 | 共用 | `evaluation/behavioral/evaluate_outputs.py`、`README.md` | 全程 | 強化 `scripts/run-model-evals.py` 的判讀 | 待做 |
 | B12 |  | 安裝器保留使用者修改、清理淘汰檔 | 共用 | `tools/install_release.py` | 全程 | 新增安裝工具 | 待做 |
@@ -45,6 +45,10 @@
 | B31 |  | Cursor、Gemini CLI 等更多 agent 的安裝說明 | 共用 | `docs/getting-started/` | 全程 | 補 `GUIDE.md` | 待做 |
 | B16 |  | 輕量／深入等模式，讓使用者決定多做幾輪複核 | 共用 | `ccf-common/scripts/preferences.py` | 全程 | 先放 Desktop 設定評估 | 待做 |
 | B17 |  | 一篇公開論文從頭跑到尾的展示 | 共用 | `demo/attention-is-all-you-need/` | 全程 | 新增範例 | 待做 |
+| B33 | ★ | 寫有預期結果的初稿：實驗未完成時，結果段先寫成「預期／假設」 | 共用 | `ccf-paper-writer/`（README「結果待填的初稿」紅色開關） | 寫作與潤稿 | 與 B22 同一個模式，預設關閉，使用者當次明說才開。守法：每句預期都標【預期・待實驗】，不寫成已觀察到；不寫具體實測數值；成稿後一致性檢查列出全部預期段；投稿前必須換成實測結果或刪除，未清完不得判定可投稿；實測與預期相反時照實改寫 | 待做 |
+| B34 |  | 範文論文全文收進範文庫 | 共用 | `ccf-paper-writer/references/exemplars/papers/`、`paper_ref/` | 寫作與潤稿 | 併入 B15。守法：公開倉庫只收授權允許再散布的論文（如 CC BY），每篇記授權與來源；其他論文只收書目、連結與寫法卡，全文由使用者下載到自己的個人範文庫，不進公開倉庫 | 待做 |
+| B35 |  | 「論文人性化」這個名稱 | 共用 | `ccf-humanization/` | 寫作與潤稿 | 併入 B23，作為 `academic-revision` 的模式名與觸發語。守法：說明寫明目標是清楚、直接、保留證據，不是降低 AI 率或躲偵測；`RULES.md` 第 1 條照舊適用 | 待做 |
+| B36 |  | 每個 skill 開工前先套用共同前置：表達基線（同 B23）與共用規則（誠信、留痕、交接、工作檔） | 共用 | `ccf-humanization/SKILL.md`、`ccf-common/SKILL.md` | 全程 | 新增一份一頁內的共同前置檔，19 個 `SKILL.md` 各加一行引用，`check-skills.py` 檢查每個 skill 都有引用；不拆成多份片段、不做分片載入 | 待做 |
 
 ### 文科
 
@@ -54,11 +58,7 @@
 
 | 項目 | 不借理由 |
 |---|---|
-| 「結果待填成稿」中寫「條件式預期結果」的部分（對方自承可能出現幻覺） | 違反誠信：捏造結果。留空待填與成稿後一致性檢查照借（B22） |
 | 一句話啟動整條自主科研，由 agent 從想法一路做到論文 | AGENTS.md 刻意的設計邊界：一句話把多個步驟串成整條流程跑完 |
-| 倉庫內附整篇論文 PDF 作範文 | 版權風險 |
-| 「論文人性化」這個名稱與定位 | 遮掩 AI 使用或規避偵測的誤讀風險。內容照借（B23） |
-| 每個任務強制先跑兩個前置 skill | VERIFICATION.md 刻意不採用：`_shared/` 大型共用 fragments |
 
 ## 需維護者決定
 
@@ -70,3 +70,4 @@
 ## 更正紀錄
 
 - 2026-12-04 第二輪：依「步驟內自己做完，步驟間交還研究者」重評。方法架構圖由「需維護者決定」改為可借（B29）；「論文人性化」與「結果待填成稿」拆開，內容可借（B23、B22），只不借名稱與寫預期結果的部分；實驗迭代工具列為需維護者決定並建議借；新增 B18–B32。
+- 2026-12-04 第三輪：維護者決定，原「不借」五項中，除「一句話啟動整條自主科研」外全部改借（B33–B36）。各項守法做法寫在建議做法欄；`VERIFICATION.md`「刻意不採用」同步改為只排除多份片段拼裝與分片載入。
