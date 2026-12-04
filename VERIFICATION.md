@@ -436,3 +436,15 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - check: 靜態契約、結構化案例與單元測試；未跑模型，未用真實會議投稿實測。
 - result: 不確定——Draft。
 - next: 用作者實際要投的 CCF-A 會議跑一次完整對標，補 `examples/` 後再評估升級；用瀏覽器核對 CCF 官方目錄現行版次並補進 `knowledge/venues.md`。
+
+## Evidence Ledger 紀錄（2026-12-04 借鑑實作第一批與第二批前半）
+
+> 依 [plans/2026-12-04-借鑑實作計畫.md](plans/2026-12-04-借鑑實作計畫.md) 實作。來源與逐項狀態見 `docs/borrowing/` 各登記。
+
+### 2026-12-04 · review-response、research-figure 與既有 skill 新模式
+
+- claim: 新增 `review-response`、`research-figure` 兩個 skill；`academic-revision` 加壓頁數、結果留空與預期初稿、論文人性化；`claim-audit` 加全文一致性模式與 `consistency_scan.py`；`manuscript-review` 加會議稿 desk reject、五面向、改版比較、複審與獨立審讀；`paper-outline` 加會議論文模式；`journal-fit` 會議分支接上次級來源；新增共同前置與 `knowledge/cs-experiments.md`、`knowledge/statistical-reporting.md`、`knowledge/ccf-conferences.json`。
+- source: 上述檔案與對應 `evals/*.md`、`evals/cases/*.json`；`tests/test_consistency_scan.py`。
+- check: 靜態契約、結構化案例與單元測試（含 `consistency_scan.py` 三個離線測試）；未跑模型，未用真實材料實跑。
+- result: 不確定——全部 Draft。`knowledge/ccf-conferences.json` 抽查發現缺 NeurIPS、IJCAI 等條目與截斷鍵名，已寫進該檔 `_meta.known_issues`。
+- next: 用作者實際要投的 CCF-A 稿件依序實跑審稿回覆、壓頁數、一致性掃描、會議稿審查與畫圖，補 `examples/` 後再評估升級；第二批從 Q5 接續。
