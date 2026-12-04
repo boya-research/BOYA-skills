@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|---|---|
 | AJ1 | ★ | 會議投稿包：當屆截止日（摘要註冊、全文、補充材料）、作者數與審稿義務配額、頁數、LLM 使用聲明、匿名、補充材料、定稿、作者回覆 | 理科 | `CVPR-Skills/`、`NeurIPS-Skills/`、`ICML-Skills/`、`ICLR-Skills/`、`ACL-Skills/` 等，以及 `Computer-Science-Conference-Skills/skills/` | 投稿對標 | 不整包安裝；`journal-fit` 會議分支對使用者要投的會議，讀對方該會議投稿包當次級來源，標「次級來源・待複查」，再對當屆官方頁升已確認 | 已做（Draft）：列為次級來源 |
 | AJ2 | ★ | 官方來源對照表：每條會議事實對到官方網址與查閱日期，分當屆與歷史，記錄取用方式 | 共用 | `*/resources/official-source-map.md` | 投稿對標、找文獻 | 作為 CCFA B2 來源登記的格式參考，併入 `knowledge/venues.md` 的保鮮機制 | 已做（Draft） |
-| AJ3 | ☆ | 會議投稿各階段拆成子項：選題、相關工作、實驗、可重現性、artifact 評審、補充材料、審稿流程、作者回覆、定稿 | 理科 | `CVPR-Skills/skills/` 的 12 個子 skill | 投稿對標、審稿回覆 | 作為 `journal-fit` 會議分支與審稿回覆 skill 的檢查清單來源 | 部分已做（Draft）：review-response、journal-fit 已涵蓋作者回覆與投稿檢查；其餘子項待 Q5 |
+| AJ3 | ☆ | 會議投稿各階段拆成子項：選題、相關工作、實驗、可重現性、artifact 評審、補充材料、審稿流程、作者回覆、定稿 | 理科 | `CVPR-Skills/skills/` 的 12 個子 skill | 投稿對標、審稿回覆 | 作為 `journal-fit` 會議分支與審稿回覆 skill 的檢查清單來源 | 已做（Draft）：作者回覆、投稿檔檢查、可重現性、補充材料與定稿已分散在 review-response、journal-fit 與 experiment-analysis |
 | AJ4 | ☆ | 理科期刊投稿包（Nature、Science、Cell、Advanced Materials、Environmental Science & Technology 等） | 理科 | `Science-Skills/`、`Cell-Skills/`、`English-NaturalScience-Journal-Skills/` 等 | 投稿對標 | 同 AJ1，作為 `journal-fit` 期刊分支的次級來源 | 已做（Draft，次級來源） |
 | AJ5 |  | 中文理工期刊投稿包（計算機學報、電子學報、自動化學報、通信學報等） | 理科 | `Chinese-Journal-of-Computers-Skills/` 等 | 投稿對標 | 同 AJ1 | 已做（Draft，次級來源） |
 | AJ6 |  | 頂會論文寫法範例與已解範例 | 理科 | `*/resources/exemplars/`、`*/resources/worked-examples/` | 寫作與潤稿 | 作為寫法卡的參考（CCFA B15），只借分析方法 | 已做（Draft） |

@@ -15,7 +15,7 @@
 | NS2 | ★ | 審稿回覆：逐點回覆、返修信、標記修改稿；回覆包一致性檢查腳本；cover letter 與回覆 LaTeX 模板 | 共用 | `skills/nature-response/`（`scripts/check_package_consistency.py`、`templates/`） | 審稿回覆 | 與 CCFA B5 合併成審稿回覆 skill | 已做（Draft） |
 | NS3 | ★ | 統計報告審查：實驗單位、重複、不確定性、檢定、圖中統計 | 共用 | `skills/nature-statistics/` | 自我審查、結果判讀 | 強化 `experiment-analysis` 與 `manuscript-review` | 已做（Draft） |
 | NS4 | ★ | 模擬審稿：顯著性、有效性、主要／次要問題；技術問題分類、鑑識式一致性檢查、領域審查關卡 | 共用 | `skills/nature-reviewer/`（`technical-concern-taxonomy.md`、`forensic-consistency-audit.md`） | 自我審查 | 強化 `manuscript-review`；一致性檢查與 CCFA B18 合併 | 已做（Draft） |
-| NS5 | ☆ | 學術寫作：論文架構、各節寫法、首次投稿材料；20 篇開放取用 CS／AI 論文整理出的段落走法（只取結構，不抄句子） | 理科 | `skills/nature-writing/references/`（`article-architecture.md`、`nat-comms-2025-corpus.md`、`submission-package.md`） | 大綱、寫作與潤稿 | 強化 `paper-outline` 與 `academic-revision`；與 RP1–RP3 合併 | 部分已做（Draft）：論文架構；CS 段落走法語料待 Q11 |
+| NS5 | ☆ | 學術寫作：論文架構、各節寫法、首次投稿材料；20 篇開放取用 CS／AI 論文整理出的段落走法（只取結構，不抄句子） | 理科 | `skills/nature-writing/references/`（`article-architecture.md`、`nat-comms-2025-corpus.md`、`submission-package.md`） | 大綱、寫作與潤稿 | 強化 `paper-outline` 與 `academic-revision`；與 RP1–RP3 合併 | 已做（Draft） |
 | NS6 | ☆ | 潤色：措辭庫、已發表文章句型、各節常見動作、LaTeX 排版修正 | 共用 | `skills/nature-polishing/references/` | 寫作與潤稿 | 強化 `academic-revision` | 已做（Draft） |
 | NS7 | ☆ | 資料與程式碼可用性聲明、資料倉儲與 FAIR 中繼資料 | 共用（理科為主） | `skills/nature-data/` | 投稿對標 | 強化 `journal-fit`，或與 `ai-use-disclosure` 並列成聲明類工具 | 已做（Draft） |
 | NS8 | ☆ | 單篇精讀：還原作者真正的出發點、分清承重設計與裝飾、用小數字例走一遍關鍵公式、檢查證據能撐多遠 | 共用 | `skills/nature-paper-xray/`、`skills/nature-paper-card/` | 讀文獻 | 強化 `literature-analysis`，加單篇精讀模式 | 已做（Draft） |
