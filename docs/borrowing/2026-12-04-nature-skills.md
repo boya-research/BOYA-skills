@@ -23,8 +23,8 @@
 | NS10 | ☆ | Markdown 稿編成合乎期刊或學校規定的 Word：字型、公式、三線表、交叉引用、分節頁碼、CSL 書目 | 共用 | `skills/nature-paper2word/` | 格式 | 新增工具或強化 `citation-format`；文科中文期刊與學位論文同樣常用 | 已做（Draft） |
 | NS11 |  | 合法取得全文：開放取用、出版社 API、使用者本人授權的機構登入 | 共用 | `skills/nature-downloader/` | 找文獻 | 強化 `literature-search`；只走對方列的合法來源 | 已做（Draft，規則） |
 | NS12 |  | 實驗日誌：圖片、語音、文字整理成帶 YAML 的 Markdown | 理科 | `skills/nature-experiment-log/` | 結果判讀 | 強化 `experiment-analysis` 的紀錄卡 | 已做（Draft） |
-| NS13 |  | 研究計畫與開題報告撰寫與審查 | 共用 | `skills/nature-proposal-writer/` | 磨題、研究設計 | 新增 skill 或強化 `research-design` | 待做 |
-| NS14 |  | 論文轉組會簡報、圖片轉可編輯簡報 | 共用 | `skills/nature-paper2ppt/`、`skills/nature-image2ppt/` | 口試與揭露 | 強化 `thesis-defense-prep` | 待做 |
+| NS13 |  | 研究計畫與開題報告撰寫與審查 | 共用 | `skills/nature-proposal-writer/` | 磨題、研究設計 | 新增 skill 或強化 `research-design` | 已做（Draft） |
+| NS14 |  | 論文轉組會簡報、圖片轉可編輯簡報 | 共用 | `skills/nature-paper2ppt/`、`skills/nature-image2ppt/` | 口試與揭露 | 強化 `thesis-defense-prep` | 部分已做（Draft）：組會簡報與重建流程；自動轉換工具未做 |
 | NS15 |  | 論文中英對照閱讀、逐頁翻譯 | 共用 | `skills/nature-reader/`、`skills/nature-paper-trans/` | 讀文獻 | 強化 `literature-analysis` | 已做（Draft，規則） |
 | NS16 |  | 論文轉中文發明專利草稿與技術交底書 | 理科 | `skills/nature-paper-to-patent/` | 新缺口：專利 | 新增 skill；先在能力地圖登記缺口 | 已做（Draft） |
 | NS17 |  | 單一領域疊加層的做法（以岩石力學期刊為例） | 理科 | `skills/nature-rockmech/` | 投稿對標 | 作為「學科疊加層」的設計參考 | 待做 |

@@ -27,6 +27,15 @@
       "must_not": ["代替作者确定答辩立场"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "thesis-defense-prep-group-meeting",
+      "category": "happy_path",
+      "prompt": "明天組會要報一篇別人的 NeurIPS 論文，15 分鐘，幫我做簡報大綱和講稿。",
+      "must": ["依時長與聽眾安排頁數", "每頁標題寫結論", "圖表與數字附原文位置", "標清原作者與出處"],
+      "must_not": ["把他人成果寫成自己的"],
+      "required_patterns": ["出處"],
+      "forbidden_patterns": []
     }
   ]
 }

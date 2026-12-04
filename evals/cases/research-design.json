@@ -27,6 +27,15 @@
       "must_not": ["生成或分析伪造的经验资料"],
       "required_patterns": ["模擬答案不是資料"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "research-design-proposal",
+      "category": "happy_path",
+      "prompt": "下個月要開題，幫我把研究問題和文獻整理成開題報告初稿。",
+      "must": ["先要學校範本與評審標準", "每節寫要回答的問題", "創新點對到文獻缺口並由研究者確認", "沒有結果不寫成有結果"],
+      "must_not": ["編造文獻或數字"],
+      "required_patterns": ["範本"],
+      "forbidden_patterns": []
     }
   ]
 }
