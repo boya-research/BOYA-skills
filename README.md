@@ -22,7 +22,7 @@ Boya 幫你磨題、查引用、讀文獻、設計方法與實驗、判讀結果
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-25-7e57c2?style=for-the-badge)](#二十五個-skill)
-[![version](https://img.shields.io/badge/version-2.2.0-7e57c2?style=for-the-badge)](MEMORY.md)
+[![version](https://img.shields.io/badge/version-2.3.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![繁體中文](https://img.shields.io/badge/繁體中文-First-e4002b?style=for-the-badge)](#)
 
 </div>
@@ -296,6 +296,7 @@ Bug、公開問題與功能建議請使用 [GitHub Issues](https://github.com/Dy
 | `2.0.0` | 直白技術 ID、博雅單入口接力、結構化模型回歸與確定性查詢工具 |
 | `2.1.0` | 主張回源查核、選用研究檔案、批准後局部修訂與逐題新手路由；全套增至 17 個 skill |
 | `2.2.0` | 文理兼修：新增實驗設計與預註冊、實驗紀錄與結果判讀（Draft）；博雅按研究類型分路、過關清單與獨立核對；大型語言模型實驗檢查卡；全套增至 19 個 skill |
+| `2.3.0` | 寫論文工具鏈：新增審稿回覆、科研圖表、研究程式、追新論文、系統性回顧、論文轉專利初稿六個 skill（Draft）；大綱可依作者材料一次起草一節；會議稿審查、投稿檔檢查、全文一致性與 LaTeX 檢查等工具；寫論文用的 10 個 skill 通過模型實測；安裝工具與隱私檢查；全套增至 25 個 skill |
 
 每個版本打 git tag，CHANGELOG 記在 [`MEMORY.md`](MEMORY.md#changelog)。
 

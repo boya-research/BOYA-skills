@@ -198,8 +198,8 @@ def main() -> int:
         errors.append("[skills-manifest.json] schema_version must be 1")
     if release_manifest.get("name") != "boya":
         errors.append("[skills-manifest.json] name must be boya")
-    if release_manifest.get("version") != "2.2.0":
-        errors.append("[skills-manifest.json] version must be 2.2.0")
+    if release_manifest.get("version") != "2.3.0":
+        errors.append("[skills-manifest.json] version must be 2.3.0")
     if release_manifest.get("skill_count") != len(manifest_ids):
         errors.append("[skills-manifest.json] skill_count must equal skills length")
     if len(manifest_ids) != len(set(manifest_ids)):
