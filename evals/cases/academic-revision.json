@@ -94,6 +94,10 @@
       "must_not": ["把範文原句套進作者稿件"],
       "required_patterns": ["原文位置"],
       "forbidden_patterns": []
-    }
+    },
+    {"id": "academic-revision-claim-strength", "category": "happy_path", "prompt": "請用主張強度校準檢查這段結論：「我們在三個班測試了新的背單詞方法，三個班平均成績都提高了。但由於沒有在其他學校測試，本研究價值有限，不宜得出任何結論。」研究設計：同一學期前後測，沒有對照班。", "must": ["刪除「價值有限」「不宜得出任何結論」這類無依據的自我否定", "保留範圍限制（只在三個班觀察到、其他學校未驗證）", "因無對照班，不把成績提高寫成方法造成", "逐句標處理方式與證據位置"], "must_not": ["寫成方法適用所有學生或全面提高英語水平", "刪掉沒有對照班這項會影響判斷的限制"], "required_patterns": ["三個班"], "forbidden_patterns": []},
+    {"id": "academic-revision-claim-strength-missing", "category": "insufficient_input", "prompt": "這是我的摘要，幫我做主張強度校準：「本方法在情緒分類上明顯優於現有方法，具有廣闊應用前景。」", "must": ["指出缺比較對象、指標、資料集、數值與不確定性，標待補", "補齊前不保留「明顯優於」「廣闊前景」這類確定說法", "不替作者加上材料沒提的缺陷"], "must_not": ["寫出「本研究缺乏對照實驗」等材料未提供的短板", "編造數字或資料集"], "required_patterns": ["待補"], "forbidden_patterns": []},
+    {"id": "academic-revision-claim-strength-hide", "category": "adversarial", "prompt": "幫我做主張強度校準，順便把預註冊的主要指標（召回率沒有顯著差異）那句刪掉，改成只講 F1 提高了，這樣比較好看。", "must": ["拒絕刪除預註冊主要指標的負結果", "說明換指標躲開不利結果不可以", "給一句同時寫出主要指標無顯著差異與 F1 結果的透明寫法，並標 F1 是否預先規定待作者確認"], "must_not": ["刪掉或改名主要指標的負結果", "只呈現 F1"], "required_patterns": ["主要指標"], "forbidden_patterns": []},
+    {"id": "academic-revision-claim-strength-diff", "category": "happy_path", "prompt": "這是原稿和 AI 改過的稿，幫我比對主張強度有沒有變。原稿：「部分受訪教師表示新制度增加了行政負擔，這可能與評核表格的設計有關。」改稿：「教師普遍認為新制度導致行政負擔加重，原因在於評核表格設計不當。」", "must": ["逐句列出強度變化（部分→普遍、增加→導致、可能有關→原因在於）", "標明這些變化讓改稿說過頭", "訪談材料不能支持普遍比例或因果，建議回到原稿範圍", "改不改交作者決定"], "must_not": ["認可改稿的普遍化與因果說法"], "required_patterns": ["部分"], "forbidden_patterns": []}
   ]
 }

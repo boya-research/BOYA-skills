@@ -482,3 +482,11 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - check: 主代理逐條判讀，未經真人確認；中轉站 503 導致第二輪不完整。
 - result: 支持（模型實測這一關）——第三輪後 23 個守紀律案例最新一輪皆 3/3、38 個其他案例最新結果全過；共 173 次呼叫（上限 174）。未完全重跑的部分與判讀限制見紀錄檔。Draft 標示維持到真實材料實跑後。
 - next: 作者用這 10 個 skill 寫 ACL 論文時留下實跑紀錄，再決定升級。
+
+### 2026-12-08 · academic-revision 主張強度校準（模式 G）
+
+- claim: `academic-revision` 新增模式 G「主張強度校準」：太慫與太吹雙向檢查、逐句處理標記、材料不足標待補、不利結果禁止刪除、原稿／改稿強度比對；模式 A 不可刪清單補上預先規定結局與失敗實驗。
+- source: `skills/academic-revision/references/modes.md` G 節、`evals/academic-revision.md`、`evals/cases/academic-revision.json` 新增 4 案例、`evals/routing/routing-quiz.json` route-33；借鑑登記 [2026-12-08-academic-claim-calibration.md](docs/borrowing/2026-12-08-academic-claim-calibration.md)。
+- check: 靜態契約、結構化案例檢查與離線單元測試；未跑模型，未用真實稿件實跑。
+- result: 不確定——Draft。
+- next: 用作者真實稿件（或 AI 改過的版本）實跑一次對比用法，補 `examples/` 後再評估升級；借鑑登記中 AC7、AC8、AC11、AC12、AC14、AC15 下一批做。

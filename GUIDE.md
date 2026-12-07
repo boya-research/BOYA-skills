@@ -92,7 +92,7 @@ Boya 不適合用來做這些事：
 | 要做對照實驗、計算實驗、模型評測或模擬，想在正式跑之前把設計寫死 | `experiment-design` |
 | 實驗跑完要整理結果、記錄中途改動、判斷結論能說到哪裡 | `experiment-analysis` |
 | 搭論文章節、整理段落論證鏈 | `paper-outline` |
-| 潤段落、去 AI 腔、校準成自己的文風 | `academic-revision` |
+| 潤段落、去 AI 腔、校準成自己的文風、檢查主張說太弱或說過頭 | `academic-revision` |
 | 交出去前模擬審查、找漏洞 | `manuscript-review` |
 | 口試前壓簡報、練問題 | `thesis-defense-prep` |
 | 寫 AI 使用揭露聲明 | `ai-use-disclosure` |

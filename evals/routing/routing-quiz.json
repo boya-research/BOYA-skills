@@ -226,6 +226,13 @@
       "expected": [
         "research-design"
       ]
+    },
+    {
+      "id": "route-33",
+      "prompt": "AI 幫我改的論文越改越沒底氣，到處加「價值有限」，幫我把語氣調回跟證據相稱。",
+      "expected": [
+        "academic-revision"
+      ]
     }
   ]
 }

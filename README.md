@@ -103,7 +103,7 @@ flowchart TD
 | [`experiment-design`](skills/experiment-design) | 實驗設計與預註冊（Draft）：把要證明的一句話攤成「結果偏哪邊各說什麼」、核對比的是不是同一件事、固定其他條件、配基線與上限、調與驗分開、自動評分配人工對照、先試跑量費用再鎖定 | 實驗設計 |
 | [`experiment-analysis`](skills/experiment-analysis) | 實驗紀錄與結果判讀（Draft）：每次正式執行一張紀錄卡、鎖定後的改動寫偏離紀錄、照預註冊判定假設、每句結論標確認性／有對照未預註冊／探索性／描述性；不利結果照報 | 實驗判讀 |
 | [`paper-outline`](skills/paper-outline) | 論文骨架：選結構模式（IMRaD／綜述／思辨／政策）、長出大綱、段落論證鏈 claim–evidence–warrant（專補推理橋）；依作者材料一次起草一節，每句對到材料、缺的標待核（Draft） | 大綱 |
-| [`academic-revision`](skills/academic-revision) | 學術潤稿：依舊文校準作者聲音、修改既有段落、診斷套話與空洞結構；選用 sidecar hash 與批准清單保證「只改這幾段」 | 初稿 |
+| [`academic-revision`](skills/academic-revision) | 學術潤稿：依舊文校準作者聲音、修改既有段落、診斷套話與空洞結構；選用 sidecar hash 與批准清單保證「只改這幾段」；主張強度校準（不慫也不吹，Draft） | 初稿 |
 | [`manuscript-review`](skills/manuscript-review) | 自我審查（**模擬審查**）：一桌審稿人（方法論／領域／魔鬼代言人／主編）輪審＋誠信自查＋意見分級（必改／可辯／誤讀） | 自審 |
 | [`claim-audit`](skills/claim-audit) | 主張來源查核：優先回源核對數字、因果、比較、趨勢與核心論據；定位原文、留 verdict 與 pass/review/block，不把 DOI 存在當成內容支持 | 主張查核 |
 | [`thesis-defense-prep`](skills/thesis-defense-prep) | 口試準備：論文 → 簡報骨架、分層出難題（澄清／方法／理論／貢獻／陷阱）、答詢策略（含英文） | 口試 |
@@ -315,6 +315,7 @@ Bug、公開問題與功能建議請使用 [GitHub Issues](https://github.com/Dy
 - **Gottweis et al.（2026）**, *Accelerating scientific discovery with Co-Scientist*, Nature, [doi:10.1038/s41586-026-10644-y](https://doi.org/10.1038/s41586-026-10644-y) —— 候選兩兩辯論比較並交換順序以減少位置偏差、研究者的想法一起參賽，以及把假設拆成前提逐條驗證的做法
 - **Ghareeb et al.（2026）**, *A multi-agent system for automating scientific discovery*, Nature, [doi:10.1038/s41586-026-10652-y](https://doi.org/10.1038/s41586-026-10652-y) —— 拿掉文獻檢索後參考文獻大量編造的對照證據、AI 代跑多步分析的正確率限制，以及與一般現成工具同場比較的做法
 - **Aygün et al.（2026）**, *An AI system to help scientists write expert-level empirical software*, Nature, [doi:10.1038/s41586-026-10658-6](https://doi.org/10.1038/s41586-026-10658-6) —— 大量自動搜尋版本時另留測試資料、排除評分資訊洩漏的做法
+- [**academic-claim-calibration**](https://github.com/Qin-jiahao/academic-claim-calibration)（Qin-jiahao，MIT）與其上游 [**anti-defensive-writing-Skill**](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill)、[**oral-paper-skill**](https://github.com/Adkid-Zephyr/oral-paper-skill)（Adkid-Zephyr）—— 主張強度雙向校準、逐句處理標記、原稿／改稿強度比對的理念啟發；Boya 原創重寫，不採上游「換評價維度、不說輸」等選擇性報告做法
 - [**彭思達公開研究筆記**](https://pengsida.notion.site/c1a22465a0fa4b15a12985223916048e) —— 論文段落寫作方法（主題句前置、反向大綱）的理念啟發；僅借鑑方法理念，規則與行文原創重寫
 
 > 僅借鑑理念方向與問題意識，**提示語、結構、案例全部原創自製**——零內容轉述、不抄 prompt、不用截圖。這份分寸，也是本庫堅持的學術誠信。

@@ -1,7 +1,7 @@
 # 能力地圖：文科、理科、共用
 
 > 一張表看清每個研究階段，文科、理科、共用各有什麼 skill、還缺什麼。借鑑外部倉庫時，每個可借項目都要指到這裡的某一列（見 [借鑑規則](borrowing/README.md)）。
-> 狀態以 [VERIFICATION.md](../VERIFICATION.md) 與 `skills/` 為準；本表只做導覽，不另立標準。更新日期：2026-12-04（含 8 個舊倉庫重評）。
+> 狀態以 [VERIFICATION.md](../VERIFICATION.md) 與 `skills/` 為準；本表只做導覽，不另立標準。更新日期：2026-12-08（含 8 個舊倉庫重評與 academic-claim-calibration 借鑑）。
 
 ## 1. 對照表
 
@@ -17,7 +17,7 @@
 | 結果判讀 | — | — | `experiment-analysis`（Draft） | 共用：統計報告審查；理科：階段反思檢查點、實驗報告範本、可重現性報告 |
 | 圖表 | `research-figure`（Draft） | — | — | 共用：圖片自動檢查腳本、可編輯圖重建工具 |
 | 大綱 | `paper-outline` | 思辨、政策結構 | IMRaD | — |
-| 寫作與潤稿 | `academic-revision` | — | — | 共用：從使用者指定範文提煉寫法（不抄句子）、結果留空的初稿；理科：壓到會議頁數限制 |
+| 寫作與潤稿 | `academic-revision`（含主張強度校準，Draft） | — | — | 共用：從使用者指定範文提煉寫法（不抄句子）、結果留空的初稿；理科：壓到會議頁數限制 |
 | 自我審查 | `manuscript-review`、`claim-audit` | — | — | 共用：數字與引用的全文一致性、desk reject 檢查、獨立審讀、改版前後兩張分數（進步多少／離投稿多遠）、問題固定編號跨輪追蹤 |
 | 格式 | `citation-format`、`bilingual-abstract` | APA／Chicago／MLA 有內建細則 | BibTeX 整理（Draft）；IEEE／ACM 只依使用者給的官方規範 | 共用：Markdown 轉合規 Word／LaTeX 已有工具（Draft），待真實學校規定實跑 |
 | 投稿對標 | `journal-fit` | 期刊 | 會議分支（Draft，2026-12-04 加入） | 理科：LaTeX 投稿檔自動檢查（頁數、匿名、模板版本） |
