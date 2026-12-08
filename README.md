@@ -316,6 +316,7 @@ Bug、公開問題與功能建議請使用 [GitHub Issues](https://github.com/Dy
 - **Ghareeb et al.（2026）**, *A multi-agent system for automating scientific discovery*, Nature, [doi:10.1038/s41586-026-10652-y](https://doi.org/10.1038/s41586-026-10652-y) —— 拿掉文獻檢索後參考文獻大量編造的對照證據、AI 代跑多步分析的正確率限制，以及與一般現成工具同場比較的做法
 - **Aygün et al.（2026）**, *An AI system to help scientists write expert-level empirical software*, Nature, [doi:10.1038/s41586-026-10658-6](https://doi.org/10.1038/s41586-026-10658-6) —— 大量自動搜尋版本時另留測試資料、排除評分資訊洩漏的做法
 - [**academic-claim-calibration**](https://github.com/Qin-jiahao/academic-claim-calibration)（Qin-jiahao，MIT）與其上游 [**anti-defensive-writing-Skill**](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill)、[**oral-paper-skill**](https://github.com/Adkid-Zephyr/oral-paper-skill)（Adkid-Zephyr）—— 主張強度雙向校準、逐句處理標記、原稿／改稿強度比對的理念啟發；Boya 原創重寫，不採上游「換評價維度、不說輸」等選擇性報告做法
+- **Nam, Yoon, et al.（2026）**, *ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI*, [arXiv:2609.19644](https://arxiv.org/abs/2609.19644)（Google Cloud AI Research）—— 用公開模型校準評估流程、提升要歸到提出的設計而非通用技巧、修稿用與驗收用的審讀分開、完整性稽核分層的做法；其全自動閉環流程與 Boya 的人類在環原則相反，不採用
 - [**彭思達公開研究筆記**](https://pengsida.notion.site/c1a22465a0fa4b15a12985223916048e) —— 論文段落寫作方法（主題句前置、反向大綱）的理念啟發；僅借鑑方法理念，規則與行文原創重寫
 
 > 僅借鑑理念方向與問題意識，**提示語、結構、案例全部原創自製**——零內容轉述、不抄 prompt、不用截圖。這份分寸，也是本庫堅持的學術誠信。

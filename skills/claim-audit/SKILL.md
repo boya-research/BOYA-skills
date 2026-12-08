@@ -75,6 +75,7 @@ python3 scripts/claim_audit.py gate claim-audit.json
 - 可驗證的 `boya-claim-audit/v1` JSON。
 - 主張表：文稿位置、主張、來源定位、verdict、差異、修復動作。
 - verdict 計數與 pass／review／block 關口。
+- **分層結論**（Draft，2026-12-08）：「書目存在」「數字對上結果或重跑值」「來源支持主張」「全文內部一致」四層各自標結果，沒做的標「未執行」。一層通過不代替其他層：引用都存在、數字都重跑得出，主張仍可能沒被來源支持或前後矛盾。書目存在由 `reference-check` 做，本 skill 只引用其結果。
 
 ## 失敗處理
 

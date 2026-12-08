@@ -490,3 +490,11 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - check: 靜態契約、結構化案例檢查與離線單元測試；未跑模型，未用真實稿件實跑。
 - result: 不確定——Draft。
 - next: 用作者真實稿件（或 AI 改過的版本）實跑一次對比用法，補 `examples/` 後再評估升級；借鑑登記中 AC7、AC8、AC11、AC12、AC14、AC15 下一批做。
+
+### 2026-12-08 · ScientistTwo 借鑑第一批（管線校準、歸因檢查、修稿與驗收分開、稽核分層）
+
+- claim: `experiment-design` 加管線校準列；`experiment-analysis` 加「提升其實來自通用技巧」的歸因檢查；`manuscript-review` 加修稿與驗收分開、前後矛盾與「稽核通過不代表主張成立」的檢查，會議稿「評估完整」補歸因、規模標示與單一種子；`claim-audit` 輸出改為四層分層結論。
+- source: `evals/` 四份說明與 `evals/cases/` 新增 5 案例（含 fixture `manuscript-review-integrity-audit/paper-summary.md`，依 ScientistTwo 公開生成論文自行摘要）；借鑑登記 [2026-12-08-ScientistTwo.md](docs/borrowing/2026-12-08-ScientistTwo.md)。
+- check: 靜態契約、結構化案例檢查與離線單元測試；未跑模型，未用真實稿件實跑。fixture 中「holonomy 恆為零」的推論尚未經微分幾何專家確認。
+- result: 不確定——Draft。
+- next: 用 integrity-audit 案例跑一次 `manuscript-review`，並請懂微分幾何的人確認 P3；其餘 ST3–ST8、ST11–ST14 下一批做。
