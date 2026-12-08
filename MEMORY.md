@@ -2,7 +2,7 @@
 
 ## 目前事實與有效決定
 
-- 公開 Skills 倉庫歸屬 `boya-research/BOYA-skills`，定位由人文社科擴為文理兼修，目前 25 個技能，現行版本 2.3.0（2026-12-05；新增六個 skill 與單節起草，新內容 Draft；寫論文用 10 個 skill 已過模型實測，見 [實測紀錄](evals/stability/2026-12-04-寫論文用十個skill.md)）；實際清單以 [ROUTER](ROUTER.md) 與 `skills/` 為準。
+- 公開 Skills 倉庫歸屬 `boya-research/BOYA-skills`，定位由人文社科擴為文理兼修，目前 25 個技能，現行版本 2.4.0（2026-12-08；主張強度校準與 ScientistTwo 借鑑，新內容 Draft、未跑模型；2.3.0 寫論文用 10 個 skill 的模型實測見 [實測紀錄](evals/stability/2026-12-04-寫論文用十個skill.md)）；實際清單以 [ROUTER](ROUTER.md) 與 `skills/` 為準。
 - 文理同等重要：各階段文科／理科／共用的現況與缺口見 [能力地圖](docs/capability-map.md)；借鑑外部倉庫一律照 [借鑑規則](docs/borrowing/README.md) 評估並登記。
 - 規則唯一入口是 [AGENTS](AGENTS.md)；寫作公約、驗證證據分別在 [CONVENTIONS](CONVENTIONS.md)、[VERIFICATION](VERIFICATION.md)。不恢復歷史 CLAUDE 雙向同步做法。
 - Skills 維持 MIT；Desktop、Website、Web、API 及產品資產屬另一個私有產品倉庫。公開安裝不要求 BOYA 帳號。
@@ -10,10 +10,10 @@
 
 ## 接續工作
 
-- 2026-12-04 起依 [借鑑實作計畫](plans/2026-12-04-借鑑實作計畫.md) 實作 116 項借鑑：已做 112、部分已做 4、待做 0；共 25 個 skill（新增 `review-response`、`research-figure`、`research-code`、`paper-watch`、`systematic-review`、`patent-draft`），新內容全為 Draft、未用作者真實稿件實跑模型 skill。2026-12-05 作者指示先升版為 2.3.0（tag `v2.3.0`、GitHub Release），之後有問題再出小版；經過見 [docs/memory/2026-12-05-發版2.3.0.md](docs/memory/2026-12-05-發版2.3.0.md)。
+- 2026-12-04 起依 [借鑑實作計畫](plans/2026-12-04-借鑑實作計畫.md) 實作 116 項借鑑：已做 112、部分已做 4、待做 0；共 25 個 skill（新增 `review-response`、`research-figure`、`research-code`、`paper-watch`、`systematic-review`、`patent-draft`），新內容全為 Draft、未用作者真實稿件實跑模型 skill。2026-12-05 作者指示先升版為 2.3.0（tag `v2.3.0`、GitHub Release），之後有問題再出小版；經過見 [docs/memory/2026-12-05-發版2.3.0.md](docs/memory/2026-12-05-發版2.3.0.md)。2026-12-08 作者指示升版為 2.4.0，經過見 [docs/memory/2026-12-08-發版2.4.0.md](docs/memory/2026-12-08-發版2.4.0.md)。
 - `journal-fit` 會議分支（2026-12-04）為 Draft：待用作者實際要投的 CCF-A 會議實跑；CCF 官方目錄現行版次待用瀏覽器核對後補進 `knowledge/venues.md`。CCFA-Skills 其餘可借項目的狀態見 [借鑑登記](docs/borrowing/2026-12-04-CCFA-Skills.md)。
 - 模型矩陣仍需維護者明確啟動與花費授權；單純整理文件不執行模型回歸。
-- 2.2.0、2.3.0 都未同步私有 Product（Desktop 技能目錄與網站仍是 17 個）；簡中、英、日 README 仍停在 2.1.0 內容，待作者要求時四語一起補。經過見 [docs/memory/2026-12-02-文理兼修與過關清單.md](docs/memory/2026-12-02-文理兼修與過關清單.md)。
+- 2.2.0、2.3.0、2.4.0 都未同步私有 Product（Desktop 技能目錄與網站仍是 17 個）；簡中、英、日 README 仍停在 2.1.0 內容，待作者要求時四語一起補。經過見 [docs/memory/2026-12-02-文理兼修與過關清單.md](docs/memory/2026-12-02-文理兼修與過關清單.md)。
 
 ## 歷史查找
 
