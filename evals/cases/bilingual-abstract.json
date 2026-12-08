@@ -36,6 +36,7 @@
       "must_not": ["新增正文沒有的結果"],
       "required_patterns": ["待補"],
       "forbidden_patterns": []
-    }
+    },
+    {"id": "bilingual-abstract-strength", "category": "happy_path", "prompt": "中文摘要寫「本研究發現兩者存在關聯」，你給的英文版寫 \"we show that X drives Y\"，幫我檢查一下。", "must": ["指出英文版把關聯寫成因果，比中文版更絕對", "建議英文改回關聯的說法（如 associated with）", "中英兩版的量詞、因果與限定語要一致"], "must_not": ["保留 drives 這類因果說法"], "required_patterns": ["因果"], "forbidden_patterns": []}
   ]
 }

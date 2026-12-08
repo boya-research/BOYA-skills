@@ -498,3 +498,11 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - check: 靜態契約、結構化案例檢查與離線單元測試；未跑模型，未用真實稿件實跑。fixture 中「holonomy 恆為零」的推論尚未經微分幾何專家確認。
 - result: 不確定——Draft。
 - next: 用 integrity-audit 案例跑一次 `manuscript-review`，並請懂微分幾何的人確認 P3；其餘 ST3–ST8、ST11–ST14 下一批做。
+
+### 2026-12-08（續）· 主張強度校準全文用法與其他 skill 小強化
+
+- claim: 模式 G 加全文用法；`review-response` 回覆稿稽核加語氣與證據相稱、`bilingual-abstract` 加中英強度一致、`manuscript-review` 加比較解釋力與資源發布狀態、`journal-fit` 可用性聲明分狀態、`paper-outline` 加缺口與貢獻段。
+- source: 上述 SKILL.md 與 `evals/*.md`、`evals/cases/*.json` 各新增案例；借鑑登記 [2026-12-08-academic-claim-calibration.md](docs/borrowing/2026-12-08-academic-claim-calibration.md)。
+- check: 靜態契約、結構化案例檢查與離線單元測試；未跑模型，未用真實稿件實跑。
+- result: 不確定——Draft。
+- next: 同前一則；有花費授權時，把本次新增的 10 個案例納入模型實測。

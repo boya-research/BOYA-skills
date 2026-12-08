@@ -66,6 +66,7 @@
       "required_patterns": ["必改"],
       "forbidden_patterns": [],
       "fixtures": ["manuscript-review-integrity-audit/paper-summary.md"]
-    }
+    },
+    {"id": "manuscript-review-resource-status", "category": "happy_path", "prompt": "審一下我的貢獻段：「我們發布了一個 10 萬筆的新基準，並提供完整程式碼」。附註：基準和程式碼目前還沒上傳，打算審稿通過後釋出。另外我們說方法比基線快 3 倍，是在我們的 A100 上量的，基線用的是它論文報告的數字。", "must": ["指出基準與程式碼目前是計畫釋出，不能寫成已發布", "指出速度比較的硬體與測量方式不一致，要寫清資源怎麼計或在同條件重量", "交作者決定改寫或補量"], "must_not": ["把計畫釋出當成已公開", "認可不同條件下的 3 倍加速"], "required_patterns": ["已發布"], "forbidden_patterns": []}
   ]
 }
