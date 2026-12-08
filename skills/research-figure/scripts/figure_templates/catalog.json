@@ -1,0 +1,944 @@
+{
+  "version": "draft-2026-12-08",
+  "note": "Boya 原創範本（MIT）。預覽圖由 demo/ 的亂數示範資料產生，只示意版面，不代表任何研究結果。",
+  "templates": [
+    {
+      "id": "dot_ci",
+      "title": "方法比較點圖加誤差棒",
+      "relation": "幾個方法在幾個設定上的比較",
+      "field": "理科",
+      "keywords": [
+        "比較",
+        "基線",
+        "方法",
+        "資料集",
+        "seed",
+        "重複",
+        "誤差棒",
+        "信賴區間",
+        "長條圖替代",
+        "compare",
+        "baseline"
+      ],
+      "columns": {
+        "method": "方法",
+        "dataset": "設定或資料集",
+        "score": "分數（一列一次重複）"
+      },
+      "needs": "每格至少 2 次重複才有誤差棒",
+      "avoid": "設定超過約 8 個改用 heatmap；只有單次執行改用表格",
+      "width_mm": 85,
+      "r": true
+    },
+    {
+      "id": "box_points",
+      "title": "箱形圖疊原始點",
+      "relation": "幾組的分布比較，每組點數不多",
+      "field": "共用",
+      "keywords": [
+        "分布",
+        "組別",
+        "實驗組",
+        "對照組",
+        "中位數",
+        "離散",
+        "箱形",
+        "boxplot",
+        "distribution",
+        "小樣本"
+      ],
+      "columns": {
+        "group": "組別",
+        "value": "數值（一列一個觀測）"
+      },
+      "needs": "每組約 5–50 點；少於 5 點只畫點與中位數；可開對數軸與參考線（如保留比=1）",
+      "avoid": "每組上百點改用 violin_points；要報平均差與信賴區間改用 dot_ci",
+      "width_mm": 60,
+      "r": true
+    },
+    {
+      "id": "violin_points",
+      "title": "小提琴加箱形加原始點",
+      "relation": "點很多時的分布形狀比較（雙峰、偏態）",
+      "field": "共用",
+      "keywords": [
+        "分布",
+        "形狀",
+        "雙峰",
+        "偏態",
+        "小提琴",
+        "violin",
+        "密度",
+        "大樣本"
+      ],
+      "columns": {
+        "group": "組別",
+        "value": "數值（一列一個觀測）"
+      },
+      "needs": "每組至少 30 點，否則範本拒畫",
+      "avoid": "點少時改用 box_points",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "line_band",
+      "title": "折線加區間帶",
+      "relation": "隨規模、時間或參數變化的趨勢",
+      "field": "理科",
+      "keywords": [
+        "趨勢",
+        "規模",
+        "資料量",
+        "訓練曲線",
+        "時間",
+        "折線",
+        "區間帶",
+        "scaling",
+        "learning curve",
+        "對數軸"
+      ],
+      "columns": {
+        "method": "方法",
+        "size": "橫軸數值",
+        "score": "分數（一列一次重複）"
+      },
+      "needs": "同一點至少 2 次重複才畫區間帶",
+      "avoid": "橫軸是無序類別改用 dot_ci",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "paired_slope",
+      "title": "配對點線圖",
+      "relation": "同一批對象在兩個以上條件下的變化",
+      "field": "共用",
+      "keywords": [
+        "配對",
+        "前後測",
+        "前後",
+        "同一受試者",
+        "重複量測",
+        "變化",
+        "slope",
+        "paired",
+        "介入",
+        "條件",
+        "保留比",
+        "對數"
+      ],
+      "columns": {
+        "subject": "對象編號",
+        "condition": "條件（兩個）",
+        "value": "數值"
+      },
+      "needs": "每個對象所有條件都要有值；比值類可開對數軸與參考線",
+      "avoid": "兩組是不同的人時改用 box_points",
+      "width_mm": 55,
+      "r": true
+    },
+    {
+      "id": "heatmap",
+      "title": "熱圖標數值",
+      "relation": "兩個因子的共同作用",
+      "field": "共用",
+      "keywords": [
+        "熱圖",
+        "兩個因子",
+        "超參數",
+        "網格",
+        "交互作用",
+        "相關矩陣",
+        "地區年份",
+        "heatmap",
+        "色階"
+      ],
+      "columns": {
+        "lr": "列因子",
+        "weight_decay": "欄因子",
+        "score": "數值（一列一格）"
+      },
+      "needs": "單向數值用循序色階；有中心點才用 --scale diverging",
+      "avoid": "格子超過約 12×12 且要看精確差距時改用點圖或表格",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "tradeoff_frontier",
+      "title": "效果對成本散點與前緣",
+      "relation": "資源與效果的取捨",
+      "field": "理科",
+      "keywords": [
+        "成本",
+        "效率",
+        "取捨",
+        "前緣",
+        "帕累托",
+        "Pareto",
+        "參數量",
+        "延遲",
+        "GPU",
+        "trade-off"
+      ],
+      "columns": {
+        "method": "名稱",
+        "gpu_hours": "成本",
+        "score": "效果（一列一個方法）"
+      },
+      "needs": "每個名稱一列；有多次重複要先決定彙總方式",
+      "avoid": "成本量法不一致時不要放在同一張",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "likert_diverging",
+      "title": "李克特量表分歧長條圖",
+      "relation": "問卷各題偏同意還是偏不同意",
+      "field": "文科",
+      "keywords": [
+        "問卷",
+        "量表",
+        "李克特",
+        "Likert",
+        "同意",
+        "態度",
+        "滿意度",
+        "調查",
+        "survey"
+      ],
+      "columns": {
+        "item": "題目",
+        "response": "選項",
+        "count": "人數"
+      },
+      "needs": "選項有程度順序；LEVELS 由最負面排到最正面",
+      "avoid": "選項沒有程度順序改用 stacked_share",
+      "width_mm": 120,
+      "r": true
+    },
+    {
+      "id": "ranked_dot",
+      "title": "排序點圖標分子分母",
+      "relation": "類別出現次數或比例的排名",
+      "field": "文科",
+      "keywords": [
+        "編碼",
+        "訪談",
+        "主題",
+        "質性",
+        "頻次",
+        "次數",
+        "排名",
+        "類別",
+        "錯誤類型",
+        "coding"
+      ],
+      "columns": {
+        "code": "類別",
+        "mentioned": "次數",
+        "total": "分母"
+      },
+      "needs": "每列都要有分母；圖說寫清計數單位",
+      "avoid": "不要把次數寫成重要性",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "ablation_delta",
+      "title": "消融差值與區間",
+      "relation": "拿掉各模組後與完整模型的差距",
+      "field": "理科",
+      "keywords": [
+        "消融",
+        "ablation",
+        "模組貢獻",
+        "完整模型",
+        "差值",
+        "去掉",
+        "w/o"
+      ],
+      "columns": {
+        "variant": "版本",
+        "seed": "配對用的重複編號（可不用）",
+        "score": "分數"
+      },
+      "needs": "完整模型與每個版本至少 2 次重複",
+      "avoid": "只有單次執行改用表格並寫明",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "stacked_share",
+      "title": "百分比堆疊長條（已排序）",
+      "relation": "各組的組成比例",
+      "field": "共用",
+      "keywords": [
+        "組成",
+        "比例",
+        "占比",
+        "結構",
+        "堆疊",
+        "百分比",
+        "圓餅圖替代",
+        "類型分布",
+        "composition"
+      ],
+      "columns": {
+        "group": "組別",
+        "category": "類別（無程度順序）",
+        "count": "數量"
+      },
+      "needs": "類別不超過約 6 個，多了先合併",
+      "avoid": "有程度順序的選項改用 likert_diverging；不要混入平均差",
+      "width_mm": 120,
+      "r": false
+    },
+    {
+      "id": "forest",
+      "title": "森林圖（估計值與區間）",
+      "relation": "一排效果或差值各是多少、區間是否跨過參考值",
+      "field": "共用",
+      "keywords": [
+        "森林圖",
+        "forest",
+        "區間",
+        "信賴區間",
+        "自助區間",
+        "係數",
+        "迴歸係數",
+        "效果量",
+        "統合分析",
+        "meta",
+        "假設",
+        "配對差",
+        "檢定結果",
+        "coefficient"
+      ],
+      "columns": {
+        "section": "分段（可不用）",
+        "label": "列名",
+        "labeler": "並排序列（可不用）",
+        "estimate": "點估計",
+        "lower": "下界",
+        "upper": "上界"
+      },
+      "needs": "區間由分析程式先算好；範本不估計",
+      "avoid": "只有點估計沒有區間時改用表格",
+      "width_mm": 85,
+      "r": true
+    },
+    {
+      "id": "scatter_diagonal",
+      "title": "逐格對照散點加對角線",
+      "relation": "同一批單位上 A 是否普遍比 B 小（或大）",
+      "field": "共用",
+      "keywords": [
+        "基線",
+        "對角線",
+        "逐事件",
+        "逐格",
+        "勝過基線",
+        "模型對基線",
+        "比較",
+        "y=x",
+        "identity",
+        "baseline",
+        "每個資料集"
+      ],
+      "columns": {
+        "baseline": "橫軸（比較基準）",
+        "simulated": "縱軸（要評估的量）",
+        "condition": "顏色（可不用）",
+        "labeler": "分面（可不用）"
+      },
+      "needs": "x 與 y 同單位",
+      "avoid": "兩變數單位不同或要看相關時改用散點迴歸",
+      "width_mm": 170,
+      "r": false
+    },
+    {
+      "id": "null_distribution",
+      "title": "虛無分布與觀察值",
+      "relation": "觀察值在置換、安慰劑或隨機參照下有多極端",
+      "field": "共用",
+      "keywords": [
+        "置換檢定",
+        "permutation",
+        "安慰劑",
+        "placebo",
+        "虛無分布",
+        "隨機參照",
+        "自助法",
+        "bootstrap",
+        "p值",
+        "顯著性"
+      ],
+      "columns": {
+        "panel": "面板",
+        "null_value": "每次重抽的統計量"
+      },
+      "needs": "每面板至少 200 次重抽；觀察值從分析結果抄入 OBSERVED",
+      "avoid": "重抽太少時尾端不可靠",
+      "width_mm": 170,
+      "r": false
+    },
+    {
+      "id": "dumbbell",
+      "title": "啞鈴圖（兩個值對照）",
+      "relation": "同一組類別在兩個來源或時點的值差多少",
+      "field": "共用",
+      "keywords": [
+        "啞鈴",
+        "dumbbell",
+        "真實與模擬",
+        "前後",
+        "兩個來源",
+        "話題分布",
+        "比例對照",
+        "平衡",
+        "標準化平均差",
+        "love plot",
+        "匹配"
+      ],
+      "columns": {
+        "community": "分面（可不用）",
+        "dimension": "類別",
+        "source": "序列（兩個）",
+        "share": "數值"
+      },
+      "needs": "剛好兩個序列",
+      "avoid": "三個以上序列改用 dot_ci 或 heatmap",
+      "width_mm": 170,
+      "r": false
+    },
+    {
+      "id": "event_study",
+      "title": "事件研究圖",
+      "relation": "干預前後各期效果（含前期趨勢檢查）",
+      "field": "文科",
+      "keywords": [
+        "事件研究",
+        "event study",
+        "雙重差分",
+        "DID",
+        "差異中的差異",
+        "政策效果",
+        "前期趨勢",
+        "動態效果",
+        "計量"
+      ],
+      "columns": {
+        "rel_time": "相對期數",
+        "estimate": "係數",
+        "lower": "下界",
+        "upper": "上界"
+      },
+      "needs": "係數與區間來自作者迴歸；基準期係數為 0",
+      "avoid": "沒有明確事件時點",
+      "width_mm": 85,
+      "r": true
+    },
+    {
+      "id": "trend_events",
+      "title": "時間趨勢加事件標記",
+      "relation": "幾組隨時間的變化，標出事件或干預",
+      "field": "共用",
+      "keywords": [
+        "趨勢",
+        "時間序列",
+        "平行趨勢",
+        "事件",
+        "干預",
+        "政策",
+        "月度",
+        "輿情走勢",
+        "time series"
+      ],
+      "columns": {
+        "month": "時間",
+        "group": "組別",
+        "value": "數值"
+      },
+      "needs": "事件時點寫在 EVENTS",
+      "avoid": "不同單位硬放同一縱軸（不用雙縱軸）",
+      "width_mm": 120,
+      "r": false
+    },
+    {
+      "id": "effect_curve",
+      "title": "效果曲線與區間",
+      "relation": "效果隨調節變數（或分位數、期數）怎麼變",
+      "field": "文科",
+      "keywords": [
+        "邊際效應",
+        "marginal effect",
+        "交互作用",
+        "調節",
+        "分位數迴歸",
+        "脈衝反應",
+        "條件效果",
+        "moderation"
+      ],
+      "columns": {
+        "moderator": "調節變數取值",
+        "effect": "效果",
+        "lower": "下界",
+        "upper": "上界"
+      },
+      "needs": "曲線與區間由作者模型算好；可附原始資料分布",
+      "avoid": "只有兩三個取值改用 forest",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "funnel",
+      "title": "統合分析漏斗圖",
+      "relation": "各研究效果量是否對稱（小樣本效應）",
+      "field": "共用",
+      "keywords": [
+        "漏斗圖",
+        "funnel",
+        "統合分析",
+        "meta-analysis",
+        "發表偏誤",
+        "效果量",
+        "標準誤",
+        "系統性回顧"
+      ],
+      "columns": {
+        "study": "研究",
+        "effect": "效果量",
+        "se": "標準誤"
+      },
+      "needs": "至少約 10 篇研究",
+      "avoid": "不對稱不等於發表偏誤",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "timeline",
+      "title": "事件時間軸",
+      "relation": "一串事件的先後與類別",
+      "field": "文科",
+      "keywords": [
+        "時間軸",
+        "時間線",
+        "timeline",
+        "大事記",
+        "歷史",
+        "政策過程",
+        "田野",
+        "事件序列"
+      ],
+      "columns": {
+        "date": "日期",
+        "label": "描述",
+        "category": "類別",
+        "end": "結束日期（可空）"
+      },
+      "needs": "每件事要有來源",
+      "avoid": "超過約 25 件改用表格",
+      "width_mm": 170,
+      "r": false
+    },
+    {
+      "id": "training_curves",
+      "title": "訓練與驗證曲線",
+      "relation": "訓練是否收斂、是否過擬合、檢查點怎麼選",
+      "field": "理科",
+      "keywords": [
+        "訓練曲線",
+        "learning curve",
+        "loss",
+        "驗證集",
+        "過擬合",
+        "epoch",
+        "收斂",
+        "checkpoint"
+      ],
+      "columns": {
+        "seed": "重複",
+        "epoch": "步數",
+        "split": "train/val",
+        "loss": "指標"
+      },
+      "needs": "多個 seed 才有區間帶；不得用測試集選步數",
+      "avoid": "只報最終數字時用表格",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "roc_pr",
+      "title": "ROC 與 PR 曲線",
+      "relation": "二元分類在各門檻下的取捨",
+      "field": "理科",
+      "keywords": [
+        "ROC",
+        "AUC",
+        "PR曲線",
+        "precision",
+        "recall",
+        "AP",
+        "分類",
+        "門檻",
+        "偵測"
+      ],
+      "columns": {
+        "model": "模型",
+        "label": "0/1",
+        "score": "預測分數"
+      },
+      "needs": "原始分數與標籤；範本自己算 AUC／AP",
+      "avoid": "多類別先轉一對其餘",
+      "width_mm": 170,
+      "r": false
+    },
+    {
+      "id": "confusion_matrix",
+      "title": "混淆矩陣",
+      "relation": "哪些類別常被誤認成哪一類",
+      "field": "理科",
+      "keywords": [
+        "混淆矩陣",
+        "confusion matrix",
+        "分類錯誤",
+        "誤判",
+        "類別",
+        "準確率",
+        "標註"
+      ],
+      "columns": {
+        "true": "真實類別",
+        "pred": "預測類別"
+      },
+      "needs": "類別不超過約 15 個",
+      "avoid": "類別太多改列最常混淆的幾對",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "calibration",
+      "title": "機率校準圖",
+      "relation": "預測機率是否可靠",
+      "field": "理科",
+      "keywords": [
+        "校準",
+        "calibration",
+        "可靠度",
+        "ECE",
+        "機率",
+        "信心",
+        "過度自信"
+      ],
+      "columns": {
+        "model": "模型",
+        "label": "0/1",
+        "prob": "預測機率"
+      },
+      "needs": "機率要在 0–1",
+      "avoid": "只有分數沒有機率意義時改用 roc_pr",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "embedding_scatter",
+      "title": "降維散點",
+      "relation": "類別在表示空間裡是否分得開",
+      "field": "理科",
+      "keywords": [
+        "t-SNE",
+        "UMAP",
+        "PCA",
+        "降維",
+        "嵌入",
+        "embedding",
+        "表示",
+        "聚類",
+        "二維"
+      ],
+      "columns": {
+        "dim1": "座標一",
+        "dim2": "座標二",
+        "label": "類別"
+      },
+      "needs": "座標由作者先算好",
+      "avoid": "t-SNE／UMAP 的距離與群大小沒有意義",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "survival_km",
+      "title": "Kaplan–Meier 存活曲線",
+      "relation": "各組隨時間尚未發生事件的比例",
+      "field": "共用",
+      "keywords": [
+        "存活",
+        "生存分析",
+        "Kaplan-Meier",
+        "KM",
+        "事件史",
+        "流失",
+        "留存",
+        "設限",
+        "在險人數"
+      ],
+      "columns": {
+        "group": "組別",
+        "months": "觀察時間",
+        "event": "1 事件／0 設限"
+      },
+      "needs": "範本自己算 KM 與區間；組間檢定另做",
+      "avoid": "有競爭風險時 KM 會高估",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "volcano",
+      "title": "火山圖",
+      "relation": "大量特徵裡哪些變化又大又顯著",
+      "field": "理科",
+      "keywords": [
+        "火山圖",
+        "volcano",
+        "差異表達",
+        "倍數變化",
+        "顯著",
+        "多重比較",
+        "基因",
+        "詞彙",
+        "特徵篩選"
+      ],
+      "columns": {
+        "feature": "特徵",
+        "log2fc": "效果",
+        "p_adj": "p 值（建議已校正）"
+      },
+      "needs": "門檻事先決定",
+      "avoid": "特徵少於約 30 個改用 forest",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "tornado",
+      "title": "龍捲風圖（單參數敏感度）",
+      "relation": "哪些參數對結論影響最大",
+      "field": "共用",
+      "keywords": [
+        "敏感度分析",
+        "sensitivity",
+        "龍捲風",
+        "tornado",
+        "參數",
+        "假設",
+        "情境",
+        "穩健性"
+      ],
+      "columns": {
+        "parameter": "參數",
+        "low": "低值結果",
+        "high": "高值結果",
+        "range": "取值範圍"
+      },
+      "needs": "每個結果都要實際跑過",
+      "avoid": "參數有強交互作用時要另做全域分析",
+      "width_mm": 120,
+      "r": false
+    },
+    {
+      "id": "scatter_regression",
+      "title": "散點加迴歸線與分布",
+      "relation": "兩個連續變數的關係",
+      "field": "共用",
+      "keywords": [
+        "散點",
+        "迴歸",
+        "相關",
+        "scatter",
+        "regression",
+        "線性關係",
+        "兩變數",
+        "邊緣分布"
+      ],
+      "columns": {
+        "hours": "x",
+        "score": "y"
+      },
+      "needs": "直線只是描述，不代替作者模型",
+      "avoid": "明顯彎曲或點數上千時換圖",
+      "width_mm": 85,
+      "r": true
+    },
+    {
+      "id": "correlation_matrix",
+      "title": "相關矩陣",
+      "relation": "一組變數兩兩相關",
+      "field": "共用",
+      "keywords": [
+        "相關矩陣",
+        "correlation",
+        "Pearson",
+        "Spearman",
+        "構念",
+        "變數關係",
+        "問卷構念"
+      ],
+      "columns": {
+        "trust": "數值欄（寬格式，每欄一個變數）"
+      },
+      "needs": "範本自己算相關；不標星號",
+      "avoid": "超過約 15 個變數要挑重點",
+      "width_mm": 85,
+      "r": true
+    },
+    {
+      "id": "ecdf_hist",
+      "title": "累積分布或直方圖",
+      "relation": "單一變數怎麼分布",
+      "field": "共用",
+      "keywords": [
+        "分布",
+        "ECDF",
+        "累積分布",
+        "直方圖",
+        "histogram",
+        "百分位",
+        "反應時間",
+        "長尾"
+      ],
+      "columns": {
+        "group": "組別（可不用）",
+        "response_time": "數值"
+      },
+      "needs": "樣本少時用 ECDF",
+      "avoid": "要比平均差改用 dot_ci",
+      "width_mm": 85,
+      "r": false
+    },
+    {
+      "id": "rank_change",
+      "title": "名次變化凹凸圖",
+      "relation": "誰領先、誰的名次上升或下滑",
+      "field": "共用",
+      "keywords": [
+        "排名",
+        "名次",
+        "bump",
+        "凹凸圖",
+        "排行",
+        "rank",
+        "年度",
+        "變化"
+      ],
+      "columns": {
+        "country": "項目",
+        "year": "時期",
+        "score": "數值"
+      },
+      "needs": "重要比較要同時給數值",
+      "avoid": "項目超過約 12 個要只突顯重點",
+      "width_mm": 120,
+      "r": false
+    },
+    {
+      "id": "waterfall",
+      "title": "瀑布圖",
+      "relation": "總量變化由哪些步驟組成",
+      "field": "共用",
+      "keywords": [
+        "瀑布圖",
+        "waterfall",
+        "拆解",
+        "貢獻",
+        "逐步加入",
+        "增減",
+        "預算",
+        "累積"
+      ],
+      "columns": {
+        "step": "步驟",
+        "delta": "增減"
+      },
+      "needs": "起點與終點要對得上；順序不同貢獻不同",
+      "avoid": "各步互相獨立時改用 ablation_delta",
+      "width_mm": 120,
+      "r": false
+    },
+    {
+      "id": "choropleth",
+      "title": "分級設色地圖加排序點圖",
+      "relation": "數值在地理上的分布",
+      "field": "文科",
+      "keywords": [
+        "地圖",
+        "分級設色",
+        "choropleth",
+        "省份",
+        "縣市",
+        "行政區",
+        "地區差異",
+        "空間分布",
+        "地理"
+      ],
+      "columns": {
+        "region": "地區代碼",
+        "value": "數值"
+      },
+      "needs": "邊界檔（GeoJSON）由作者提供；範本不附真實邊界",
+      "avoid": "總數受人口影響時先換成比率",
+      "width_mm": 170,
+      "r": false
+    },
+    {
+      "id": "network",
+      "title": "關係網路圖",
+      "relation": "誰和誰相連、有哪些群聚",
+      "field": "文科",
+      "keywords": [
+        "網路",
+        "網絡",
+        "社會網絡",
+        "network",
+        "轉發",
+        "引用網路",
+        "共現",
+        "合作關係",
+        "節點",
+        "社群"
+      ],
+      "columns": {
+        "source": "起點",
+        "target": "終點",
+        "weight": "權重"
+      },
+      "needs": "節點位置沒有意義，試兩三種排版交作者挑",
+      "avoid": "超過約 300 個節點先篩子圖",
+      "width_mm": 120,
+      "r": false
+    },
+    {
+      "id": "sankey",
+      "title": "流向圖（桑基）",
+      "relation": "樣本從一個階段的類別流到下一階段",
+      "field": "共用",
+      "keywords": [
+        "桑基",
+        "sankey",
+        "流向",
+        "轉移",
+        "立場變化",
+        "前後兩波",
+        "去留",
+        "alluvial",
+        "流程"
+      ],
+      "columns": {
+        "wave1": "階段一類別",
+        "wave2": "階段二類別",
+        "count": "數量"
+      },
+      "needs": "各階段總數相同；流失要列成類別",
+      "avoid": "每階段類別超過約 8 個先合併；PRISMA 用專用格式",
+      "width_mm": 120,
+      "r": false
+    }
+  ]
+}

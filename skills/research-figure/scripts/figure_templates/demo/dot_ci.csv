@@ -1,0 +1,61 @@
+method,dataset,seed,score
+Ours,D1,0,83.21
+Ours,D1,1,84.88
+Ours,D1,2,83.25
+Ours,D1,3,84.6
+Ours,D1,4,84.33
+Ours,D2,0,78.22
+Ours,D2,1,76.85
+Ours,D2,2,78.14
+Ours,D2,3,75.3
+Ours,D2,4,75.69
+Ours,D3,0,69.26
+Ours,D3,1,69.33
+Ours,D3,2,68.91
+Ours,D3,3,71.02
+Ours,D3,4,69.62
+Ours,D4,0,78.25
+Ours,D4,1,79.86
+Ours,D4,2,79.39
+Ours,D4,3,79.84
+Ours,D4,4,79.88
+Baseline A,D1,0,82.27
+Baseline A,D1,1,81.63
+Baseline A,D1,2,82.28
+Baseline A,D1,3,80.41
+Baseline A,D1,4,81.78
+Baseline A,D2,0,73.36
+Baseline A,D2,1,74.77
+Baseline A,D2,2,73.9
+Baseline A,D2,3,73.43
+Baseline A,D2,4,71.47
+Baseline A,D3,0,68.03
+Baseline A,D3,1,67.78
+Baseline A,D3,2,66.63
+Baseline A,D3,3,67.88
+Baseline A,D3,4,69.02
+Baseline A,D4,0,75.48
+Baseline A,D4,1,77.04
+Baseline A,D4,2,75.6
+Baseline A,D4,3,76.76
+Baseline A,D4,4,75.98
+Baseline B,D1,0,80.14
+Baseline B,D1,1,82.42
+Baseline B,D1,2,80.71
+Baseline B,D1,3,80.59
+Baseline B,D1,4,80.19
+Baseline B,D2,0,72.95
+Baseline B,D2,1,72.58
+Baseline B,D2,2,71.59
+Baseline B,D2,3,72.94
+Baseline B,D2,4,71.6
+Baseline B,D3,0,63.99
+Baseline B,D3,1,66.97
+Baseline B,D3,2,66.16
+Baseline B,D3,3,67.46
+Baseline B,D3,4,65.52
+Baseline B,D4,0,75.16
+Baseline B,D4,1,73.06
+Baseline B,D4,2,75.02
+Baseline B,D4,3,74.43
+Baseline B,D4,4,72.63

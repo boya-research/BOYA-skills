@@ -1,0 +1,37 @@
+community,dimension,source,share
+Community A,Economy,Real,22.6
+Community A,Security,Real,10.5
+Community A,Diplomacy,Real,26.1
+Community A,Technology,Real,6.1
+Community A,Public health,Real,29.5
+Community A,No dimension,Real,5.1
+Community A,Economy,Simulated,17.0
+Community A,Security,Simulated,17.6
+Community A,Diplomacy,Simulated,26.3
+Community A,Technology,Simulated,9.5
+Community A,Public health,Simulated,23.8
+Community A,No dimension,Simulated,5.8
+Community B,Economy,Real,19.7
+Community B,Security,Real,28.2
+Community B,Diplomacy,Real,5.5
+Community B,Technology,Real,22.1
+Community B,Public health,Real,6.3
+Community B,No dimension,Real,18.2
+Community B,Economy,Simulated,15.9
+Community B,Security,Simulated,32.8
+Community B,Diplomacy,Simulated,12.9
+Community B,Technology,Simulated,18.2
+Community B,Public health,Simulated,6.8
+Community B,No dimension,Simulated,13.4
+Community C,Economy,Real,11.8
+Community C,Security,Real,32.1
+Community C,Diplomacy,Real,19.8
+Community C,Technology,Real,22.2
+Community C,Public health,Real,5.2
+Community C,No dimension,Real,8.9
+Community C,Economy,Simulated,0.8
+Community C,Security,Simulated,22.8
+Community C,Diplomacy,Simulated,26.3
+Community C,Technology,Simulated,40.8
+Community C,Public health,Simulated,6.7
+Community C,No dimension,Simulated,2.6

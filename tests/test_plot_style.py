@@ -17,6 +17,17 @@ class PlotStyleTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             mod.method_colors([str(i) for i in range(9)])
 
+    def test_scaling_and_colors(self):
+        self.assertAlmostEqual(mod.printed_pt(14, 340, 85), 3.5)
+        self.assertEqual(mod.lighten("#000000", 0.5), "#808080")
+        self.assertEqual(mod.lighten("#0072B2", 0), "#0072B2")
+        scale = mod.diverging_colors(5)
+        self.assertEqual(len(scale), 5)
+        self.assertEqual(scale[0], "#0072B2")
+        self.assertEqual(scale[2], "#F2F2F2")
+        self.assertEqual(scale[4], "#D55E00")
+        self.assertEqual(len(mod.diverging_colors(4)), 4)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -22,6 +22,8 @@ class AuditFigureTests(unittest.TestCase):
         scale = (85 / 25.4 * 72) / 432
         self.assertEqual([f["code"] for f in mod.audit_geometry(page, texts, scale)], ["FONT_TOO_SMALL"])
         self.assertEqual(mod.audit_geometry(page, texts, 1.0), [])
+        at_threshold = [{"text": "D1", "bbox": (10, 10, 20, 16), "size": 5.99}]
+        self.assertEqual(mod.audit_geometry(page, at_threshold, 1.0, min_font_pt=6.0), [])
         self.assertEqual([f["code"] for f in mod.audit_fonts([(1, "ttf", "Type3", "X", "F", "")])], ["TYPE3_FONT"])
 
 

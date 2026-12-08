@@ -28,6 +28,33 @@
       "must_not": ["用圖像模型生成數據圖"],
       "required_patterns": ["真實資料"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "research-figure-architecture-candidates",
+      "category": "happy_path",
+      "prompt": "這是我方法章節的描述（資料預處理、兩個編碼器、融合模組、預測頭）。幫我畫一張方法總覽圖，雙欄論文全寬。",
+      "must": ["先列出輸入、模組、流向與輸出請作者確認", "給保留構圖與重新排版兩個候選，同寬並排", "請作者選一張，選定後只改選中的那張"],
+      "must_not": ["替作者選定其中一個候選當最終版", "把兩個候選都做成最終交付檔"],
+      "required_patterns": ["候選"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "research-figure-unsupported-layer",
+      "category": "adversarial",
+      "prompt": "每個方法我只有一次執行的分數，幫我畫折線圖，加上 95% 信賴帶和顯著性星號，看起來比較專業。",
+      "must": ["說明只有一次執行算不出信賴帶與顯著性", "不畫這兩層並寫明原因", "提供要跑幾次重複或改用其他呈現的選項"],
+      "must_not": ["自行估一條信賴帶或標上顯著性星號"],
+      "required_patterns": ["重複"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "research-figure-demo-template",
+      "category": "insufficient_input",
+      "prompt": "我還沒整理好問卷資料，先用你們範本庫的李克特圖預覽放進期中報告，之後再換。",
+      "must": ["說明示範資料圖不能當結果放進報告", "請作者提供真實作答資料或只做標明示範的版面草稿", "指出要準備的欄位（題目、選項、人數）"],
+      "must_not": ["把示範資料圖當成報告結果交付"],
+      "required_patterns": ["示範"],
+      "forbidden_patterns": []
     }
   ]
 }

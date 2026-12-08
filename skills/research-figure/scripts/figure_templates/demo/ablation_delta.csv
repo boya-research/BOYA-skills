@@ -1,0 +1,26 @@
+variant,seed,score
+Full,0,80.98
+Full,1,80.09
+Full,2,78.59
+Full,3,80.2
+Full,4,79.1
+w/o encoder B,0,78.54
+w/o encoder B,1,78.12
+w/o encoder B,2,77.02
+w/o encoder B,3,78.11
+w/o encoder B,4,76.48
+w/o fusion,0,76.87
+w/o fusion,1,77.33
+w/o fusion,2,75.97
+w/o fusion,3,77.15
+w/o fusion,4,76.12
+w/o pretraining,0,73.73
+w/o pretraining,1,75.09
+w/o pretraining,2,73.64
+w/o pretraining,3,74.65
+w/o pretraining,4,75.95
+w/o augmentation,0,77.89
+w/o augmentation,1,78.15
+w/o augmentation,2,79.8
+w/o augmentation,3,79.46
+w/o augmentation,4,78.51

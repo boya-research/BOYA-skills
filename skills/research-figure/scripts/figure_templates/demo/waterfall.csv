@@ -1,0 +1,6 @@
+step,delta
++ pretraining,9.4
++ encoder B,4.1
++ fusion,3.6
++ augmentation,1.6
+− dropout,-0.4

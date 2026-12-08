@@ -50,7 +50,8 @@ def audit_geometry(page: Rect, texts: list[dict], scale: float = 1.0, min_font_p
             findings.append({"level": "必改", "code": "TEXT_CLIPPED", "detail": f"「{t['text']}」超出頁面"})
         elif min(x0 - page[0], y0 - page[1], page[2] - x1, page[3] - y1) < margin_pt:
             findings.append({"level": "請看一眼", "code": "TEXT_NEAR_EDGE", "detail": f"「{t['text']}」貼近頁緣"})
-    small = [(t["size"] * scale, t["text"].strip()) for t in boxes if t["size"] * scale < min_font_pt]
+    # 留 0.05 pt 容差：PDF 讀出的字級常有 5.99 這類捨入，不該把剛好等於門檻的字判成太小
+    small = [(t["size"] * scale, t["text"].strip()) for t in boxes if t["size"] * scale < min_font_pt - 0.05]
     if small:
         smallest = min(size for size, _ in small)
         examples = "、".join(f"「{text}」" for _, text in small[:3])

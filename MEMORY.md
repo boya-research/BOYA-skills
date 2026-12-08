@@ -12,6 +12,7 @@
 
 - 2026-12-04 起依 [借鑑實作計畫](plans/2026-12-04-借鑑實作計畫.md) 實作 116 項借鑑：已做 112、部分已做 4、待做 0；共 25 個 skill（新增 `review-response`、`research-figure`、`research-code`、`paper-watch`、`systematic-review`、`patent-draft`），新內容全為 Draft、未用作者真實稿件實跑模型 skill。2026-12-05 作者指示先升版為 2.3.0（tag `v2.3.0`、GitHub Release），之後有問題再出小版；經過見 [docs/memory/2026-12-05-發版2.3.0.md](docs/memory/2026-12-05-發版2.3.0.md)。2026-12-08 作者指示升版為 2.4.0，經過見 [docs/memory/2026-12-08-發版2.4.0.md](docs/memory/2026-12-08-發版2.4.0.md)。
 - `journal-fit` 會議分支（2026-12-04）為 Draft：待用作者實際要投的 CCF-A 會議實跑；CCF 官方目錄現行版次待用瀏覽器核對後補進 `knowledge/venues.md`。CCFA-Skills 其餘可借項目的狀態見 [借鑑登記](docs/borrowing/2026-12-04-CCFA-Skills.md)。
+- 2026-12-08 `research-figure` 借鑑 vivid-illustration-skill（只借方法）與 FriendsDontLetFriends，新增 36 個原創圖表範本（8 個有 R 版），全為 Draft；證據見 VERIFICATION 同日「續二」。
 - 模型矩陣仍需維護者明確啟動與花費授權；單純整理文件不執行模型回歸。
 - 2.2.0、2.3.0、2.4.0 都未同步私有 Product（Desktop 技能目錄與網站仍是 17 個）；簡中、英、日 README 仍停在 2.1.0 內容，待作者要求時四語一起補。經過見 [docs/memory/2026-12-02-文理兼修與過關清單.md](docs/memory/2026-12-02-文理兼修與過關清單.md)。
 

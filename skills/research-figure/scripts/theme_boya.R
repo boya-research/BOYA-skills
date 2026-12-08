@@ -20,6 +20,24 @@ theme_boya <- function(base_pt = 7) {
       legend.text = ggplot2::element_text(size = base_pt - 1),
       legend.title = ggplot2::element_blank(),
       legend.background = ggplot2::element_blank(),
-      plot.margin = ggplot2::margin(2, 2, 2, 2)
+      plot.margin = ggplot2::margin(3, 3, 3, 3)
     )
+}
+
+# 與 plot_style.py 的 lighten()、diverging_colors() 同一套算法，兩邊顏色一致。
+mix_hex <- function(a, b, t) {
+  ra <- grDevices::col2rgb(a)[, 1]
+  rb <- grDevices::col2rgb(b)[, 1]
+  v <- round(ra + (rb - ra) * t)
+  sprintf("#%02X%02X%02X", v[1], v[2], v[3])
+}
+
+lighten <- function(color, amount = 0.6) mix_hex(color, "#FFFFFF", amount)
+
+diverging_colors <- function(n = 7, low = "#0072B2", high = "#D55E00", neutral = "#F2F2F2") {
+  if (n < 2) stop("n 至少為 2")
+  half <- (n - 1) / 2
+  vapply(seq_len(n) - 1, function(i) {
+    if (i < half) mix_hex(low, neutral, i / half) else if (i > half) mix_hex(neutral, high, (i - half) / half) else toupper(neutral)
+  }, character(1))
 }

@@ -74,3 +74,5 @@ Boya 是文理兼修的技能庫。某一類技能目前較少，代表那邊還
 | 2026-12-04（首次完整評估） | Imbad0202/academic-research-skills | [2026-12-04-academic-research-skills.md](2026-12-04-academic-research-skills.md) |
 | 2026-12-08 | Qin-jiahao/academic-claim-calibration | [2026-12-08-academic-claim-calibration.md](2026-12-08-academic-claim-calibration.md) |
 | 2026-12-08 | ScientistTwo（網站與 arXiv:2609.19644v1，無公開程式） | [2026-12-08-ScientistTwo.md](2026-12-08-ScientistTwo.md) |
+| 2026-12-08 | yjz211/vivid-illustration-skill（個人非商業授權，禁止衍生作品；只借方法） | [2026-12-08-vivid-illustration-skill.md](2026-12-08-vivid-illustration-skill.md) |
+| 2026-12-08 | cxli233/FriendsDontLetFriends（MIT；含同批範本來源授權篩選） | [2026-12-08-FriendsDontLetFriends.md](2026-12-08-FriendsDontLetFriends.md) |

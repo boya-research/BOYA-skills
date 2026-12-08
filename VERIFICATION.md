@@ -506,3 +506,11 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - check: 靜態契約、結構化案例檢查與離線單元測試；未跑模型，未用真實稿件實跑。
 - result: 不確定——Draft。
 - next: 同前一則；有花費授權時，把本次新增的 10 個案例納入模型實測。
+
+### 2026-12-08（續二）· research-figure 借鑑與範本庫
+
+- claim: `research-figure` 加選圖前資料摘要（`profile_data.py`）、先比兩種畫法、統計圖層要有資料依據、最終寬度字級換算、修圖最多三輪、方法架構圖雙候選交作者選、色彩分工與圖集清單；新增圖表範本庫 `scripts/figure_templates/`：36 個 Boya 原創範本（其中 8 個另有 R 版）、示範資料、預覽圖與檢索複製工具；`audit_figure.py` 字級門檻加 0.05 pt 容差。
+- source: 上述檔案、`evals/research-figure.md`、`evals/cases/research-figure.json` 新增 3 案例、`tests/test_figure_templates.py`、`tests/test_profile_data.py`；借鑑登記 [2026-12-08-vivid-illustration-skill.md](docs/borrowing/2026-12-08-vivid-illustration-skill.md)（對方授權禁止衍生作品，只借方法）與 [2026-12-08-FriendsDontLetFriends.md](docs/borrowing/2026-12-08-FriendsDontLetFriends.md)。
+- check: 靜態契約、結構化案例、離線單元測試（CI 沒有 matplotlib／R 時跳過實際繪圖測試）；本機另以 matplotlib 3.11 與 R 4.5／ggplot2 4.0 實際畫出全部示範圖，36 張 Python 圖與 8 張 R 圖跑 `audit_figure.py` 無「必改」，並逐張目視；另用一份未公開研究的真實結果試接 4 個範本（未進倉庫）。未跑模型 skill。
+- result: 不確定——Draft。範本能正確出圖，但尚未在作者真實論文中完整使用。
+- next: 作者用真實論文資料畫圖時留下實跑紀錄（`examples/`），再評估升級；地圖以外的空間圖、R 版其餘範本視需求補。
