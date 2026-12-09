@@ -76,3 +76,4 @@ Boya 是文理兼修的技能庫。某一類技能目前較少，代表那邊還
 | 2026-12-08 | ScientistTwo（網站與 arXiv:2609.19644v1，無公開程式） | [2026-12-08-ScientistTwo.md](2026-12-08-ScientistTwo.md) |
 | 2026-12-08 | yjz211/vivid-illustration-skill（個人非商業授權，禁止衍生作品；只借方法） | [2026-12-08-vivid-illustration-skill.md](2026-12-08-vivid-illustration-skill.md) |
 | 2026-12-08 | cxli233/FriendsDontLetFriends（MIT；含同批範本來源授權篩選） | [2026-12-08-FriendsDontLetFriends.md](2026-12-08-FriendsDontLetFriends.md) |
+| 2026-12-09 | gulucaptain/Best-Paper-Writing-Skill（CC BY 4.0，範文摘句版權屬原作者；只借思路） | [2026-12-09-Best-Paper-Writing-Skill.md](2026-12-09-Best-Paper-Writing-Skill.md) |

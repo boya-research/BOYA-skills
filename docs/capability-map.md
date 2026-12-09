@@ -50,10 +50,10 @@
 | 審稿回覆與修改紀錄 | CCFA B5、nature-skills NS2、Supervisor SV5、ARS AR3、ScientistTwo ST8 |
 | 壓到頁數限制 | CCFA B19 |
 | 數字與引用一致性、desk reject | CCFA B18／B20、nature-skills NS4、ARS AR1、ScientistTwo ST4／ST10（P1–P4 可做 eval） |
-| 數據圖與方法架構圖 | CCFA B6／B29、nature-skills NS1、Supervisor SV2／SV8、RPWS RP7、vivid-illustration-skill VI1–VI14、FriendsDontLetFriends FD1–FD3 |
-| 會議論文寫法（引言、方法、實驗、相關工作） | RPWS RP1–RP5、Supervisor SV3／SV4／SV7、nature-skills NS5、CCFA B24 |
+| 數據圖與方法架構圖 | CCFA B6／B29、nature-skills NS1、Supervisor SV2／SV8、RPWS RP7、vivid-illustration-skill VI1–VI14、FriendsDontLetFriends FD1–FD3、BPWS BP11／BP12 |
+| 會議論文寫法（引言、方法、實驗、相關工作） | RPWS RP1–RP5、Supervisor SV3／SV4／SV7、nature-skills NS5、CCFA B24、BPWS BP1–BP5 |
 | 會議投稿對標的來源 | Awesome-Journal-Skills AJ1–AJ3、CCFA B27、paper-quality-filter PQ1 |
-| 投稿前審查（LaTeX、圖、文法） | Supervisor SV1、RPWS RP4、CCFA B3 |
+| 投稿前審查（LaTeX、圖、文法） | Supervisor SV1、RPWS RP4、CCFA B3、BPWS BP13 |
 | 研究程式與實驗執行 | CCFA B8、EvoScientist EV1–EV7、ScientistTwo ST1–ST6 |
 | 想法的新穎性與機制評審 | ScientistTwo ST7 |
 | 新論文追蹤 | CCFA B7、frontier-tracker FT1–FT5、nature-skills NS19 |
