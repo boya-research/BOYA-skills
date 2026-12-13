@@ -1,0 +1,27 @@
+{
+  "_note": "Fill this in from the official submission page for the current edition; the source_id of each rule points to the journal-fit source table. Delete any field you do not know in full; do not guess. The values below only illustrate the format and are not the real rules of any conference.",
+  "venue": "(conference or journal name)",
+  "year": "(year)",
+  "stage": "review version",
+  "documentclass": {"name": "article", "source_id": "S1"},
+  "required_packages": [
+    {"name": "(template package name)", "options": ["review"], "source_id": "S1"}
+  ],
+  "forbidden_patterns": [
+    {"label": "changes to page margins", "pattern": "\\\\usepackage(\\[[^\\]]*\\])?\\{geometry\\}", "source_id": "S2"},
+    {"label": "negative vertical spacing", "pattern": "\\\\vspace\\*?\\{\\s*-", "source_id": "S2"}
+  ],
+  "anonymity": {
+    "required": true,
+    "source_id": "S2",
+    "patterns": {
+      "acknowledgments section": "\\\\(section|subsection)\\*?\\{(Acknowledg|致謝)",
+      "code link that may reveal identity": "github\\.com/(?!anonymous)",
+      "author email": "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[a-z]{2,}"
+    }
+  },
+  "required_text": [
+    {"label": "LLM use statement", "pattern": "(LLM|Large Language Model)", "source_id": "S3"}
+  ],
+  "max_pages": {"value": 0, "counting": "(as the official page states: whether references and appendices count)", "source_id": "S1"}
+}

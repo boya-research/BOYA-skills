@@ -53,6 +53,14 @@ Boya 不適合用來做這些事：
 - 進入下一階段前，要交出什麼產出物。
 - 哪些判斷不能交給 AI。
 
+### 用英文叫用（2.6.0 起，Draft）
+
+每個 skill 都有英文觸發語，使用者用英文提問時會用英文回覆，固定標記照 [knowledge/en/output-glossary.md](knowledge/en/output-glossary.md)。英文範本在 `templates/en/`，英文知識卡在 `knowledge/en/`。規則主檔仍是繁體中文一份，鐵律與硬停不因語言改變。英文使用者請看 [GUIDE.en.md](GUIDE.en.md)。例如：
+
+```text
+boya, I'm new to research and don't know where to start. Take me through it.
+```
+
 ## Boya 2.0 名稱遷移
 
 2.0 不保留舊 skill 目錄，避免舊、新名稱同時被載入。升級前先列出現有安裝目錄，確認沒有自訂修改；有修改先備份，再移除舊副本並複製完整 2.0 `skills/`。不可只把新目錄蓋上去。
@@ -161,7 +169,7 @@ manuscript-review
 - `templates/experiment-log.md`：實驗紀錄卡、偏離紀錄、獨立重算與更正紀錄。
 - `templates/skill-lesson-proposal.md`：維護者用的經驗回寫提案。
 
-使用模板時，請把空格填成你的真實材料；查不到的資料保留「待補」，不要請 AI 猜。
+使用模板時，請把空格填成你的真實材料；查不到的資料保留「待補」，不要請 AI 猜。每份範本在 `templates/en/` 有英文版（`paper-思辨` 對應 `paper-argument`，`paper-政策` 對應 `paper-policy`）。
 
 ### knowledge/
 
@@ -170,6 +178,7 @@ manuscript-review
 - `knowledge/venues.md`：選刊方法與帶來源、查證日期的策展期刊事實表；它不是即時完整資料庫，待補／待複查項承重前仍須回官網。
 - `knowledge/zh-academic-style.md`：中文學術寫作常見問題與修法。
 - `knowledge/ai-experiments.md`：用大型語言模型做評測、模擬、標註時的檢查卡（模型設定、失敗處理、模型當標註員、可能看過答案、費用額度、常見誤讀）。
+- `knowledge/en/`：上述知識卡的英文版、英文學術寫作症狀卡（`en-academic-style.md`）與英文固定標記對照（`output-glossary.md`）。期刊事實表只留 `knowledge/venues.md` 一份，英文卡說明怎麼讀。
 
 ### evals/
 

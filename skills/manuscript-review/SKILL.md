@@ -1,6 +1,6 @@
 ---
 name: manuscript-review
-description: 對論文或章節做嚴格自審，含會議稿 desk reject 檢查。當使用者說「幫我審稿」「交出去前挑毛病」「模擬審稿意見」「會不會被直接退稿」時使用。檢查方法、論證、證據與誠信，輸出必改／可辯／誤讀；只診斷不代筆，未知處明確標示。
+description: 對論文或章節做嚴格自審，含會議稿 desk reject 檢查。當使用者說「幫我審稿」「交出去前挑毛病」「模擬審稿意見」「會不會被直接退稿」時使用。檢查方法、論證、證據與誠信，輸出必改／可辯／誤讀；只診斷不代筆，未知處明確標示。 English — Strict pre-submission review of a paper or chapter, including desk-reject checks for conference papers. Use when the user says "review my paper", "find problems before I hand it in", "simulate reviewer comments", "will this be desk rejected". Checks method, argument, evidence, and integrity, grades comments as Must fix, Debatable, or Misreading, and diagnoses without rewriting.
 ---
 
 # 論文自審

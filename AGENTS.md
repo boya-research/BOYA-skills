@@ -11,6 +11,7 @@
 - 內容流（單一真實來源）：`skills/` 倉庫是唯一真實來源；持續打磨倉庫 → 書隨時跟進倉庫（所有標準以倉庫為準）→ 自媒體依書與倉庫撰寫發佈。方向單向下游，發現問題先修倉庫再讓下游跟進，不得用書／自媒體覆蓋倉庫標準。
 - 技能規範：`skills/<name>/SKILL.md` 是繁體中文規則主檔，frontmatter 僅含 name 與 description；每個 skill 另有 `agents/openai.yaml`，脆弱工具步驟可附標準庫 `scripts/`。
 - 寫作公約：新增或修改 skill 前先讀 [CONVENTIONS.md](CONVENTIONS.md)（目錄／frontmatter／段落模板／出案例硬規／命名）。
+- 英文叫用（2.6.0 起）：規則主檔仍只有繁體中文一份；觸發語、固定標記、範本與知識卡另有英文（`templates/en/`、`knowledge/en/`），改中文版時同一次提交一起改英文版。規則見 CONVENTIONS.md §12。
 - 內容鐵律：絕不編造（查核類技能尤其），所有工作流原創撰寫，思路來源在 README 致謝具名。**編造指「憑記憶／無來源生成事實」；人工查證過的真資料（如帶來源的期刊條目）可內建或引用，但每筆須附來源＋查證日期、過時標「待複查」、承重前回原始出處核對，缺欄留「待補」絕不從記憶填。**
 - 版本策略：0.0.X＝打磨輪；0.X.0＝新 skill 或工作流結構調整；1.0.0＝首套穩定版；2.X.0＝技術 ID、安裝介面或其他破壞性變更。每版打 git tag，版本史記於 MEMORY.md。
 - 版權模式：倉庫內全部內容 MIT（版權人 Dylan Chiang／蔣濤，外部貢獻按 inbound=outbound 同樣以 MIT 授入）；專案名稱與品牌不在 MIT 授權範圍內。
@@ -45,7 +46,7 @@ skill 附帶的查詢腳本屬使用時工具；離線測試不得連網，實�
 
 - frontmatter 僅 `name`、`description` 兩欄；**不加版本欄位**（版本走倉庫級 git tag）。
 - `name` 與目錄同名，一律 kebab-case。
-- `description` 必須寫明「當使用者說……時使用」把觸發語寫進去（ROUTER 從這裡抽）；誠信類技能須在此聲明「絕不編造／查無即標註」。
+- `description` 必須寫明「當使用者說……時使用」把觸發語寫進去（ROUTER 從這裡抽）；誠信類技能須在此聲明「絕不編造／查無即標註」。同一行接 `English — ` 英文段，含至少兩個英文觸發語（CONVENTIONS.md §2、§12）。
 - SKILL.md 至少含四段：`## 你的角色`、`## 鐵律`、`## 工作流`、輸出格式。
 - **分層參考料**（CONVENTIONS.md §8）：預設全部留在 SKILL.md；跨 skill 複用的料 → `knowledge/`（參考卡）或 `templates/`（骨架）；該 skill 獨佔又塞不進四段的長料 → `skills/<name>/references/`。SKILL.md **> 200 行**時強制檢查一次是否該拆。
 
@@ -76,8 +77,8 @@ skill 附帶的查詢腳本屬使用時工具；離線測試不得連網，實�
 | `VERIFICATION.md` | 驗證狀態表＋evidence ledger＋刻意不採用的重型設計 |
 | `evals/` | 手動回歸斷言（每 skill 一份，與 skill 同名） |
 | `examples/` | 實跑真錄（升版號的前置條件） |
-| `knowledge/` | 跨 skill 共用的輕量參考卡（venue 分級嚴禁編造） |
-| `templates/` | 可填空骨架，非範文 |
+| `knowledge/` | 跨 skill 共用的輕量參考卡（venue 分級嚴禁編造）；`knowledge/en/` 為英文版與英文標記對照 |
+| `templates/` | 可填空骨架，非範文；`templates/en/` 為英文版 |
 | `scripts/` | 維護輔助腳本（唯讀、只報告、非 build 依賴）；`check-skills.py`＝frontmatter 契約＋ROUTER 同步防呆檢查 |
 | `docs/superpowers/` | 設計 spec 與實作 plan |
 | `docs/capability-map.md` | 各研究階段文科／理科／共用的 skill 現況與缺口 |

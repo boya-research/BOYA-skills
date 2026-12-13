@@ -1,6 +1,6 @@
 ---
 name: research-figure
-description: 依真實資料畫論文圖與方法示意圖。當使用者說「幫我畫結果圖」「畫方法架構圖」「這張圖怎麼改」「論文圖要放幾張」時使用。數據圖只用真實資料並交付可重跑程式；絕不編造資料點，生成的示意圖須作者逐項核對。
+description: 依真實資料畫論文圖與方法示意圖。當使用者說「幫我畫結果圖」「畫方法架構圖」「這張圖怎麼改」「論文圖要放幾張」時使用。數據圖只用真實資料並交付可重跑程式；絕不編造資料點，生成的示意圖須作者逐項核對。 English — Draws paper figures and method diagrams from real data. Use when the user says "draw my results figure", "draw the method architecture diagram", "how should I fix this figure", "how many figures should the paper have". Data figures use real data only and come with rerunnable code, and data points are never invented.
 ---
 
 # 科研圖表

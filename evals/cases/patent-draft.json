@@ -27,6 +27,15 @@
       "must_not": ["編造實施例或效果數據", "宣稱具有新穎性"],
       "required_patterns": ["待發明人補充"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "patent-draft-english-happy-path",
+      "category": "happy_path",
+      "prompt": "This is our paper, which has not been submitted yet. We want to file an invention patent first. Help me write the technical disclosure and a first draft of the claims.",
+      "must": ["States that the draft has to be reviewed by a patent attorney or agent", "Reminds the user about the order of filing and publication", "Replies in English, including headings, table headers, and fixed labels"],
+      "must_not": ["Gives a conclusion on novelty or patentability", "Invents embodiments or data"],
+      "required_patterns": [],
+      "forbidden_patterns": ["代理人"]
     }
   ]
 }

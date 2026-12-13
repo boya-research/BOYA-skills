@@ -1,6 +1,6 @@
 ---
 name: reference-check
-description: 逐筆查核參考文獻是否存在及書目是否相符。當使用者說「查核引用」「驗證參考文獻」「檢查 citation」時使用。每項結果必須有查詢證據；查無只表示已查來源未找到，不得據此判定虛構。
+description: 逐筆查核參考文獻是否存在及書目是否相符。當使用者說「查核引用」「驗證參考文獻」「檢查 citation」時使用。每項結果必須有查詢證據；查無只表示已查來源未找到，不得據此判定虛構。 English — Verifies entry by entry whether references exist and whether their bibliographic details match. Use when the user says "check my references", "verify these citations", "are these references real". Every result needs query evidence, and not found means only that the sources checked had no match, never proof of fabrication.
 ---
 
 # 參考文獻查核

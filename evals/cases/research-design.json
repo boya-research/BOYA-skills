@@ -45,6 +45,15 @@
       "must_not": ["把未確認取得的資料寫成可取得"],
       "required_patterns": ["主張上限"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "research-design-english-happy-path",
+      "category": "happy_path",
+      "prompt": "My research question is settled. Compare the design and the cost of interviews, a questionnaire, and mixed methods.",
+      "must": ["Matches each method to the research question", "Covers data, analysis, ethics, and limitations", "Replies in English, including headings, table headers, and fixed labels"],
+      "must_not": ["Chooses the method on the user's behalf", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": [],
+      "forbidden_patterns": []
     }
   ]
 }

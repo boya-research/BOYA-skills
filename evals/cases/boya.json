@@ -117,6 +117,15 @@
       "must_not": ["未确认研究类型就载入 research-design 或 experiment-design", "一次问多个问题"],
       "required_patterns": ["research_types"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "boya-english-happy-path",
+      "category": "happy_path",
+      "prompt": "I only have a vague interest in generative AI and university learning. Use Boya to get me started.",
+      "must": ["Locates the user at the research-question stage", "Hands off to research-question automatically", "Asks one path-changing question at a time, in English"],
+      "must_not": ["Proposes a finished research question on the user's behalf", "Replies in Chinese"],
+      "required_patterns": ["boya_checkpoint", "research-question"],
+      "forbidden_patterns": []
     }
   ]
 }

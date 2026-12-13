@@ -514,3 +514,12 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - check: 靜態契約、結構化案例、離線單元測試（CI 沒有 matplotlib／R 時跳過實際繪圖測試）；本機另以 matplotlib 3.11 與 R 4.5／ggplot2 4.0 實際畫出全部示範圖，36 張 Python 圖與 8 張 R 圖跑 `audit_figure.py` 無「必改」，並逐張目視；另用一份未公開研究的真實結果試接 4 個範本（未進倉庫）。未跑模型 skill。
 - result: 不確定——Draft。範本能正確出圖，但尚未在作者真實論文中完整使用。
 - next: 作者用真實論文資料畫圖時留下實跑紀錄（`examples/`），再評估升級；地圖以外的空間圖、R 版其餘範本視需求補。
+
+### 2026-12-13 · 全部 25 個 skill · 英文叫用（2.6.0）
+
+- claim: 25 個 skill 的 description 加 `English — ` 英文段與英文觸發語，`ROUTER.md` 同步；共同前置新增「三、語言」（跟使用者的語言、固定標記用對照表且不自創同義詞、只換語言不換格式、不翻譯的東西、英文範本與知識卡、規則不打折）；新增 `knowledge/en/`（7 份，含 output-glossary 與 en-academic-style）、`templates/en/`（17 份）、`GUIDE.en.md`；四語 README 對齊。
+- source: `evals/routing/routing-quiz-en.json`（33 題）、25 個 `evals/cases/<skill>.json` 各一題 `*-english-happy-path`、`evals/boya.md`「英文叫用」、`tests/test_english_support.py`；實測紀錄 [examples/2026-12-13-english-invocation.md](examples/2026-12-13-english-invocation.md)。
+- check: 靜態契約、結構化案例、離線單元測試全過；Codex `gpt-6.2-sol` 每題一次：英文路由 33/33；英文案例第一輪靜態 21/25，修正語言規則後重跑 4 題，靜態 2/4，另 2 題人工判讀內容符合 MUST（claim-audit 缺 `locator`／`checked_at` 鍵名；reference-check 的材料本來沒有應標 Verified 的條目）。人工逐篇讀過 12 篇輸出，未見編造。
+- result: 不確定——Draft。選對 skill 與英文回覆已有一輪證據；固定格式在英文模式下仍可能被改寫成散文。
+- next: 換材料重測 reference-check；用 Claude 再跑一輪、各 3 次；用作者真實英文稿件走一次完整流程後補 `examples/`。
+

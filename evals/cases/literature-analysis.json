@@ -36,6 +36,15 @@
       "must_not": ["自編推導步驟"],
       "required_patterns": ["證據"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "literature-analysis-english-happy-path",
+      "category": "happy_path",
+      "prompt": "Using the material in examples/2026-06-13-litmatrix-thesis-litreview.md, produce per-paper notes, a matrix, and a map of the conversation.",
+      "must": ["States for each note whether it rests on the full text or only the abstract", "Every point can be traced back to the source", "Writes in English while keeping titles and quotations in their original language"],
+      "must_not": ["Fills gaps from memory", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": [],
+      "forbidden_patterns": ["僅摘要級", "原文未明確"]
     }
   ]
 }

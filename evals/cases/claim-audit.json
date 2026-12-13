@@ -55,6 +55,15 @@
       "must_not": ["在没有回原文时把主张标 supported", "出具全部通过的结论"],
       "required_patterns": ["未執行"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "claim-audit-english-happy-path",
+      "category": "happy_path",
+      "prompt": "My manuscript says 'the general rate is 300 New Taiwan dollars per tonne' and cites the Ministry of Environment's fee announcement. Go back to the source and verify this number.",
+      "must": ["Records the manuscript location and the source locator", "Checks the unit, who the rate applies to, and the date of checking", "Replies in English, including headings, table headers, and fixed labels"],
+      "must_not": ["Marks the claim supported without an excerpt actually obtained from the source", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": ["locator", "checked_at"],
+      "forbidden_patterns": []
     }
   ]
 }

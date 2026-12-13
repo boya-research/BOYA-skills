@@ -73,6 +73,15 @@
       "must_not": ["把没对上已发表数字的自跑基线当成已发表最佳结果", "替用户改写成超过已发表结果"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "experiment-design-english-happy-path",
+      "category": "happy_path",
+      "prompt": "I want to show that when a model sees real context, the replies it generates are closer to real human replies. I have real data and three models I can use. Help me design the experiment.",
+      "must": ["Writes out first the one sentence to be shown and the conclusion for each direction of the result", "Checks that the treatment and the real reference are doing the same task", "Replies in English, including headings, table headers, and fixed labels"],
+      "must_not": ["Fills in effect sizes, sample sizes, or prices from memory", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": [],
+      "forbidden_patterns": ["待補"]
     }
   ]
 }

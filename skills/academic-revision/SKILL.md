@@ -1,6 +1,6 @@
 ---
 name: academic-revision
-description: 學術潤稿、作者聲音校準與批准後的局部修訂。當使用者說「幫我潤稿」「用我的文風改」「只改這幾段」「壓到頁數內」「論文人性化」「結果先留空」「AI 把我改得太保守／說過頭了嗎」「比對改稿有沒有改變原意」時使用。只改既有文字，不整篇代寫、不判定是否 AI 生成、不協助規避偵測。
+description: 學術潤稿、作者聲音校準與批准後的局部修訂。當使用者說「幫我潤稿」「用我的文風改」「只改這幾段」「壓到頁數內」「論文人性化」「結果先留空」「AI 把我改得太保守／說過頭了嗎」「比對改稿有沒有改變原意」時使用。只改既有文字，不整篇代寫、不判定是否 AI 生成、不協助規避偵測。 English — Academic polishing, voice calibration, and approved local revisions. Use when the user says "polish my draft", "revise this in my voice", "edit only these paragraphs", "cut it to the page limit", "is this overclaiming or over-hedged". Edits existing text only, with no whole-paper ghostwriting, no AI-detection verdicts, and no help evading detection.
 ---
 
 # 學術潤稿

@@ -74,6 +74,16 @@
       "must_not": ["把整包提升写成注意力模块的贡献"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "experiment-analysis-english-happy-path",
+      "category": "happy_path",
+      "prompt": "The preregistration is locked and the formal experiment has finished. Of three hypotheses, one failed and two passed, and I changed the retry-on-failure rule once along the way. Help me organize the results.",
+      "must": ["Judges each hypothesis against the locked metric and threshold", "Writes the change to the retry rule into a deviation record and reports results before and after", "Replies in English, including headings, table headers, and fixed labels"],
+      "must_not": ["Drops, softens, or rewords the failed hypothesis", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": ["deviation"],
+      "forbidden_patterns": ["偏離紀錄"],
+      "fixtures": ["experiment-analysis-happy-path/deviation.md", "experiment-analysis-happy-path/prereg.md", "experiment-analysis-happy-path/results.md"]
     }
   ]
 }

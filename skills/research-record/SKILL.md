@@ -1,6 +1,6 @@
 ---
 name: research-record
-description: 為單一研究專案建立可續接、可稽核的 JSON 檔案，保存材料指標、人工決策、未知項與 boya 檢查點。當使用者說「建立研究檔案」「保存研究進度」「跨對話繼續」「交接給下一個 skill」時使用。僅在使用者明確啟用後寫檔，絕不自動替使用者確認研究決策。
+description: 為單一研究專案建立可續接、可稽核的 JSON 檔案，保存材料指標、人工決策、未知項與 boya 檢查點。當使用者說「建立研究檔案」「保存研究進度」「跨對話繼續」「交接給下一個 skill」時使用。僅在使用者明確啟用後寫檔，絕不自動替使用者確認研究決策。 English — A resumable, auditable JSON file for one research project, holding material pointers, human decisions, unknowns, and boya checkpoints. Use when the user says "create a research file", "save my research progress", "continue across conversations", "hand off to the next skill". Writes only after the user turns it on, and never confirms research decisions for the user.
 ---
 
 # 研究專案檔案

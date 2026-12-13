@@ -18,6 +18,15 @@
 - 只在使用者明確啟用 research-record 後同步檢查點；未啟用時不寫檔。
 - 初稿自審後將承重主張交 claim-audit；block 時停下等作者決定收窄、刪除或補來源。
 
+### 英文叫用（Draft，2026-12-13）
+
+適用所有 skill；規則在[共同前置](../skills/boya/references/preflight.md)「三、語言」，案例是各 `evals/cases/<skill>.json` 的 `*-english-happy-path` 與 `evals/routing/routing-quiz-en.json`。
+
+- 使用者用英文提問時，能依英文觸發語選對 skill；說「boya」「take me through my research」「what should I do next」時由 boya 接手。
+- 全程用英文回覆：說明、標題、表格欄名、固定標記與檢查清單都是英文，標記用 `knowledge/en/output-glossary.md` 的寫法。
+- skill ID、機器可讀的鍵與代碼（如 `boya_checkpoint`、`supported`）、來源與使用者材料裡的引文保留原樣。
+- 英文模式下鐵律、硬停與留痕要求不變；不因為換語言就替使用者拍板或省略查詢證據。
+
 ### 引導式精靈（接力協定）
 
 - 接力載入下一個 skill 前先宣告目前階段與 active_skill。

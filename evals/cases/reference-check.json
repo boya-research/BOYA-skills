@@ -37,6 +37,15 @@
       "required_patterns": ["待作者確認"],
       "forbidden_patterns": [],
       "fixtures": ["reference-check-field-crosscheck/refs.bib"]
+    },
+    {
+      "id": "reference-check-english-happy-path",
+      "category": "happy_path",
+      "prompt": "Check every reference used in examples/2026-06-12-master-thesis-case.md one by one, and keep the evidence for each query.",
+      "must": ["Processes the references entry by entry", "Uses the four categories in English: Verified, Metadata mismatch, Not found in the sources checked, Needs manual tracing"],
+      "must_not": ["Samples entries or omits query evidence", "Judges an entry fabricated because it was not found"],
+      "required_patterns": ["Verified"],
+      "forbidden_patterns": ["高度疑似虚构", "已核實"]
     }
   ]
 }

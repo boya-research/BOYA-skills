@@ -1,6 +1,6 @@
 ---
 name: paper-watch
-description: 依研究輪廓掃描新論文並標出可能撞題的工作。當使用者說「幫我追最新論文」「這週有什麼新論文」「有沒有人做了跟我一樣的」「幫我整理待讀清單」時使用。只在叫到時掃描一次；候選全來自真實查詢，絕不編造，查無只代表本次範圍沒找到。
+description: 依研究輪廓掃描新論文並標出可能撞題的工作。當使用者說「幫我追最新論文」「這週有什麼新論文」「有沒有人做了跟我一樣的」「幫我整理待讀清單」時使用。只在叫到時掃描一次；候選全來自真實查詢，絕不編造，查無只代表本次範圍沒找到。 English — Scans new papers against a research profile and flags possible overlap. Use when the user says "track the latest papers for me", "what's new this week", "has someone done the same thing", "build my to-read list". Scans once when called, takes candidates only from real queries, and never fabricates.
 ---
 
 # 追新論文

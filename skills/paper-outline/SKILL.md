@@ -1,6 +1,6 @@
 ---
 name: paper-outline
-description: 把研究問題、文獻與方法組織成論文大綱和段落論證鏈，並可依作者材料一次起草一節。當使用者說「搭論文大綱」「設計章節邏輯」「檢查段落骨架」「依我的材料起草這一節」時使用。骨架與論證取捨由研究者拍板，不一鍵寫整篇。
+description: 把研究問題、文獻與方法組織成論文大綱和段落論證鏈，並可依作者材料一次起草一節。當使用者說「搭論文大綱」「設計章節邏輯」「檢查段落骨架」「依我的材料起草這一節」時使用。骨架與論證取捨由研究者拍板，不一鍵寫整篇。 English — Organizes research question, literature, and method into a paper outline and paragraph-level argument chains, and can draft one section from the author's material. Use when the user says "build my paper outline", "design the chapter logic", "check my paragraph structure", "draft this section from my material". The researcher decides structure and argument, and it never writes a whole paper in one go.
 ---
 
 # 論文大綱

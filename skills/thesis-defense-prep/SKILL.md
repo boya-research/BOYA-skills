@@ -1,6 +1,6 @@
 ---
 name: thesis-defense-prep
-description: 把論文整理成口試／答辯簡報並進行問答演練。當使用者說「準備口試／答辯」「模擬口委提問」「把論文壓成簡報」時使用。問題必須來自稿件，模型只提供題目與策略，不代替作者作答。
+description: 把論文整理成口試／答辯簡報並進行問答演練。當使用者說「準備口試／答辯」「模擬口委提問」「把論文壓成簡報」時使用。問題必須來自稿件，模型只提供題目與策略，不代替作者作答。 English — Turns a thesis into defense slides and runs question-and-answer practice. Use when the user says "prepare for my defense", "simulate committee questions", "turn my thesis into slides". Questions come from the manuscript, and it offers questions and strategies without answering for the author.
 ---
 
 # 口試／答辯準備

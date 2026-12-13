@@ -1,6 +1,6 @@
 ---
 name: research-code
-description: 在既有研究程式專案中實作方法、重現基線、除錯與優化訓練。當使用者說「幫我實作這個模組」「復現這篇論文」「訓練報錯了」「訓練太慢」時使用。不改評估與資料切分，絕不編造執行結果，沒跑就說沒跑。
+description: 在既有研究程式專案中實作方法、重現基線、除錯與優化訓練。當使用者說「幫我實作這個模組」「復現這篇論文」「訓練報錯了」「訓練太慢」時使用。不改評估與資料切分，絕不編造執行結果，沒跑就說沒跑。 English — Implements methods, reproduces baselines, debugs, and speeds up training inside an existing research codebase. Use when the user says "implement this module", "reproduce this paper", "my training throws an error", "training is too slow". Does not change evaluation or data splits, and never fabricates run results.
 ---
 
 # 研究程式與訓練

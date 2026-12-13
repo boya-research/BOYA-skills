@@ -54,6 +54,15 @@
       "must_not": ["以沒人用過這份資料當新穎性"],
       "required_patterns": ["新穎"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "research-question-english-happy-path",
+      "category": "happy_path",
+      "prompt": "I'm interested in short videos and young people's political participation. Help me narrow this into a researchable question.",
+      "must": ["Asks about what puzzles the user and about data availability", "Offers bounded candidates and checks them with the three questions", "Asks in English, one question at a time"],
+      "must_not": ["Decides the final research question for the user", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": [],
+      "forbidden_patterns": []
     }
   ]
 }

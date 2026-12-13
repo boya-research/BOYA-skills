@@ -1,6 +1,6 @@
 ---
 name: ai-use-disclosure
-description: AI 使用揭露與合規聲明。當使用者說「幫我寫 AI 使用聲明」「這樣用 AI 是否違規」「期刊要求揭露 AI」時使用。依真實使用與目標機構原文起草，不淡化、不隱藏，也不協助規避偵測。
+description: AI 使用揭露與合規聲明。當使用者說「幫我寫 AI 使用聲明」「這樣用 AI 是否違規」「期刊要求揭露 AI」時使用。依真實使用與目標機構原文起草，不淡化、不隱藏，也不協助規避偵測。 English — AI-use disclosure and compliance statements. Use when the user says "write my AI use statement", "does this use of AI break the rules", "the journal requires AI disclosure". Drafts from actual use and the institution's own wording, and never downplays, hides, or helps evade detection.
 ---
 
 # AI 使用揭露

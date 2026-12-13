@@ -1,6 +1,6 @@
 ---
 name: journal-fit
-description: 以目標期刊或會議的真實作者須知、投稿頁對標定稿。當使用者說「我要投這本刊」「我要投這個會議／CCF-A」「投稿前還差什麼」「作者須知對上了嗎」「camera-ready 還差什麼」時使用。每條硬要求必須附來源；絕不編造，無來源標待補，只列差距、不代寫或代選 venue。
+description: 以目標期刊或會議的真實作者須知、投稿頁對標定稿。當使用者說「我要投這本刊」「我要投這個會議／CCF-A」「投稿前還差什麼」「作者須知對上了嗎」「camera-ready 還差什麼」時使用。每條硬要求必須附來源；絕不編造，無來源標待補，只列差距、不代寫或代選 venue。 English — Checks a final manuscript against the real author guidelines of a target journal or conference. Use when the user says "I want to submit to this journal", "I'm submitting to this conference", "what's missing before submission", "does it meet the author guidelines", "camera-ready check". Every hard requirement needs a source, nothing is fabricated, and it lists gaps without choosing a venue.
 ---
 
 # 期刊與會議投稿對標

@@ -22,7 +22,7 @@ Boya 幫你磨題、查引用、讀文獻、設計方法與實驗、判讀結果
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-25-7e57c2?style=for-the-badge)](#二十五個-skill)
-[![version](https://img.shields.io/badge/version-2.5.0-7e57c2?style=for-the-badge)](MEMORY.md)
+[![version](https://img.shields.io/badge/version-2.6.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![繁體中文](https://img.shields.io/badge/繁體中文-First-e4002b?style=for-the-badge)](#)
 
 </div>
@@ -38,7 +38,7 @@ Boya 幫你磨題、查引用、讀文獻、設計方法與實驗、判讀結果
 - **要做實驗**：先寫死怎麼判輸贏並鎖定預註冊，再正式跑；跑完照事先的規則如實判讀，沒通過也照寫。
 - **初稿要交**：先自我審查、排引用格式、寫 AI 使用揭露，再準備口試或投稿。
 
-简体中文与中国大陆高校使用说明见 [README.zh-CN.md](README.zh-CN.md)。English and Japanese introductions are available in [README.en.md](README.en.md) and [README.ja.md](README.ja.md).
+简体中文与中国大陆高校使用说明见 [README.zh-CN.md](README.zh-CN.md)。English and Japanese introductions are available in [README.en.md](README.en.md) and [README.ja.md](README.ja.md). 2.6.0 起每個 skill 都能用英文叫用並以英文回覆，見下方「[用英文叫用](#-用英文叫用)」與 [GUIDE.en.md](GUIDE.en.md)。
 
 完整使用手冊見 [GUIDE.md](GUIDE.md)：安裝後從哪裡開始、不同研究階段該用哪個 skill、templates / knowledge / evals 怎麼配合。
 
@@ -234,6 +234,17 @@ cp -r BOYA-skills/skills/* .claude/skills/
 
 裝好後在 Claude Code 裡直接用自然語言觸發，例如：「幫我查核這份參考文獻的真偽」。
 
+## 🌐 用英文叫用
+
+2.6.0 起，英文使用者不必懂中文就能用整套 Boya（Draft：實測範圍見 [`VERIFICATION.md`](VERIFICATION.md) 2026-12-13 一列）。
+
+- **用英文叫得動**：25 個 skill 的說明都加了英文觸發語，例如 "check my references"、"review my paper"、"take me through my research"；`ROUTER.md` 同步列出。
+- **用英文回覆**：共同前置新增語言規則，使用者用什麼語言問，就用什麼語言答；必改／可辯／誤讀、已核實／待補這類固定標記，照 [`knowledge/en/output-glossary.md`](knowledge/en/output-glossary.md) 的英文寫法。
+- **英文範本與知識卡**：[`templates/en/`](templates/en) 有 17 份英文範本，[`knowledge/en/`](knowledge/en) 有英文知識卡與英文學術寫作症狀卡。
+- **沒有變的**：給 agent 讀的規則主檔（`SKILL.md`、`references/`）仍只有繁體中文一份，鐵律、硬停與留痕要求在任何語言下都一樣；skill 附帶腳本的終端輸出仍是中文，由 agent 轉成英文回報。
+
+英文說明見 [README.en.md](README.en.md) 與 [GUIDE.en.md](GUIDE.en.md)。
+
 ## 🔬 實測案例
 
 每個 skill 都拿**真實研究材料**跑過、把暴露的坑寫回規則——多數用在作者自己那本碩士論文上，是一條工作流全鏈的真實示範。
@@ -270,9 +281,9 @@ cp -r BOYA-skills/skills/* .claude/skills/
 - **單文件 skill**：每個 skill 一個 `SKILL.md`，看得懂、改得動，歡迎 fork 改造成你的領域版本。
 - **不編造**：所有 skill 內建「查無即標註、不確定即說明」的硬規則。
 - **用—磨—寫**：每個 skill 都先拿真實材料跑、把坑寫回規則，才升版號——不閉門造框架。
-- **中文優先、文理兼修**：為華語研究場景設計（含台灣學術環境的引用與政策語境）；人文社科的訪談、文本與政策研究，和理工、計算研究的實驗與評測，都有對應流程。
+- **中文優先、英文可用、文理兼修**：為華語研究場景設計（含台灣學術環境的引用與政策語境），2.6.0 起可用英文叫用並以英文產出；人文社科的訪談、文本與政策研究，和理工、計算研究的實驗與評測，都有對應流程。
 - **事先寫死、如實報告**：實驗先鎖定判定規則再正式跑，鎖定後的改動留偏離紀錄，沒通過的結果照寫。
-- **輕量參考層**：`VERIFICATION.md` 彙總實測證據，`knowledge/` 放 venue、中文學術寫作與大型語言模型實驗的速查卡，`templates/` 放可填空論文與口試骨架。
+- **輕量參考層**：`VERIFICATION.md` 彙總實測證據，`knowledge/` 放 venue、中文學術寫作與大型語言模型實驗的速查卡，`templates/` 放可填空論文與口試骨架；兩者各有 `en/` 英文版。
 - **可驗證版本契約**：`skills-manifest.json` 固定版號、25 個技術 ID、角色與工作流順序，供 Desktop、網站與書稿同步檢查。
 - **不做重型自動化框架**：不引入 `_shared/` fragments、`manifest.yaml` 分片載入、多 agent 長跑 orchestrator；除非某個 skill 真的長到不可讀，才把少量共用材料外移。
 
@@ -299,6 +310,7 @@ Bug、公開問題與功能建議請使用 [GitHub Issues](https://github.com/Dy
 | `2.3.0` | 寫論文工具鏈：新增審稿回覆、科研圖表、研究程式、追新論文、系統性回顧、論文轉專利初稿六個 skill（Draft）；大綱可依作者材料一次起草一節；會議稿審查、投稿檔檢查、全文一致性與 LaTeX 檢查等工具；寫論文用的 10 個 skill 通過模型實測；安裝工具與隱私檢查；全套增至 25 個 skill |
 | `2.4.0` | 主張強度校準：學術潤稿可雙向檢查說太弱與說過頭、比對原稿與改稿、全文逐節盤點；審稿回覆、雙語摘要、自我審查、投稿對標與大綱補相應規則；實驗設計管線校準、結果歸因檢查、修稿與驗收分開、查核分層結論（皆 Draft） |
 | `2.5.0` | 科研圖表範本庫：36 個原創圖表範本（8 個另有 R 版，附示範資料與預覽）、選圖前先摸清資料、兩種畫法比較、最終寬度字級換算與圖集清單對帳（皆 Draft）；新增 Best-Paper-Writing-Skill 借鑑評估 |
+| `2.6.0` | 英文叫用：25 個 skill 加英文觸發語，共同前置新增語言規則（使用者用什麼語言就用什麼語言回覆）；新增英文固定標記對照、17 份英文範本、英文知識卡與英文學術寫作症狀卡；英文路由小測驗與每個 skill 一個英文案例；四語 README 對齊、新增英文使用手冊（皆 Draft） |
 
 每個版本打 git tag，CHANGELOG 記在 [`MEMORY.md`](MEMORY.md#changelog)。
 

@@ -1,6 +1,6 @@
 ---
 name: review-response
-description: 審稿意見逐條回覆與修改紀錄。當使用者說「幫我回審稿意見」「寫 rebuttal」「寫修改後重投的回覆信」「檢查我的回覆有沒有漏」時使用。每條意見固定編號並對到稿件位置；絕不編造結果，只承諾作者同意且做得到的修改。
+description: 審稿意見逐條回覆與修改紀錄。當使用者說「幫我回審稿意見」「寫 rebuttal」「寫修改後重投的回覆信」「檢查我的回覆有沒有漏」時使用。每條意見固定編號並對到稿件位置；絕不編造結果，只承諾作者同意且做得到的修改。 English — Point-by-point responses to reviewer comments with a revision ledger. Use when the user says "help me respond to the reviewers", "write the rebuttal", "write the response letter for resubmission", "check my responses for anything missed". Every comment gets a fixed number tied to a manuscript location, results are never invented, and only changes the author agrees to are promised.
 ---
 
 # 審稿回覆

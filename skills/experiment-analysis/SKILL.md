@@ -1,6 +1,6 @@
 ---
 name: experiment-analysis
-description: 正式實驗開跑後的紀錄與結果判讀：每次執行留紀錄卡、鎖定後的改動寫偏離紀錄、照預註冊判定假設、把每句結論對齊證據等級。當使用者說「實驗跑完了幫我整理結果」「改了實驗流程要怎麼記」「這個結果能說到什麼程度」「假設沒過怎麼寫」時使用。不刪不利結果、不補猜參數；絕不編造，查無即標未記錄。
+description: 正式實驗開跑後的紀錄與結果判讀：每次執行留紀錄卡、鎖定後的改動寫偏離紀錄、照預註冊判定假設、把每句結論對齊證據等級。當使用者說「實驗跑完了幫我整理結果」「改了實驗流程要怎麼記」「這個結果能說到什麼程度」「假設沒過怎麼寫」時使用。不刪不利結果、不補猜參數；絕不編造，查無即標未記錄。 English — Records and interpretation once formal experiments start, covering run cards, deviation records, hypothesis verdicts against the preregistration, and the evidence level of each conclusion. Use when the user says "the experiment is done, help me organize the results", "how do I record a change to the protocol", "how far can I interpret this result", "how do I write up a failed hypothesis". Never drops unfavorable results or guesses parameters.
 ---
 
 # 實驗紀錄與結果判讀

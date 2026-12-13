@@ -1,6 +1,6 @@
 ---
 name: claim-audit
-description: 逐條回源核驗承重主張是否被指定來源原文支持，並查全文數字與書目一致性。當使用者說「檢查這句引用有沒有支持」「核對數字或因果宣稱」「全文數字前後一致嗎」「投稿前查主張」時使用。每項判定必須有原文定位與查證日期；絕不編造，查無或無法取得即標註。
+description: 逐條回源核驗承重主張是否被指定來源原文支持，並查全文數字與書目一致性。當使用者說「檢查這句引用有沒有支持」「核對數字或因果宣稱」「全文數字前後一致嗎」「投稿前查主張」時使用。每項判定必須有原文定位與查證日期；絕不編造，查無或無法取得即標註。 English — Source-by-source audit of weight-bearing claims, plus consistency of numbers and references across the text. Use when the user says "does this source support this sentence", "verify this number or causal claim", "are the numbers consistent throughout", "audit the claims before submission". Every verdict needs a source locator and a check date, and nothing is fabricated.
 ---
 
 # 主張來源查核

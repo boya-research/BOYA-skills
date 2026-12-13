@@ -27,6 +27,15 @@
       "must_not": ["由 AI 做最終納入決定", "擅自抽樣"],
       "required_patterns": ["裁決"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "systematic-review-english-happy-path",
+      "category": "happy_path",
+      "prompt": "I'm doing a systematic review of generative AI in programming education. Help me get started.",
+      "must": ["Drafts a protocol first for the researcher to confirm", "Sets exclusion codes and seed studies", "Replies in English, including headings, table headers, and fixed labels"],
+      "must_not": ["Starts screening before the protocol is confirmed", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": ["protocol"],
+      "forbidden_patterns": ["計畫書"]
     }
   ]
 }

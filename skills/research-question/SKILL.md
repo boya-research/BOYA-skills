@@ -1,6 +1,6 @@
 ---
 name: research-question
-description: 把模糊興趣收斂成可研究的問題。當使用者說「幫我想研究題目」「把題目縮小」「這題可行嗎」時使用。透過追問和可行性檢查提出候選，最終研究問題必須由研究者本人決定。
+description: 把模糊興趣收斂成可研究的問題。當使用者說「幫我想研究題目」「把題目縮小」「這題可行嗎」時使用。透過追問和可行性檢查提出候選，最終研究問題必須由研究者本人決定。 English — Narrows a vague interest into a researchable question. Use when the user says "help me find a research topic", "narrow my topic", "is this question feasible". Proposes candidates through questioning and feasibility checks, and the researcher decides the final question.
 ---
 
 # 研究問題打磨

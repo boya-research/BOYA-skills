@@ -1,6 +1,6 @@
 ---
 name: research-design
-description: 依研究問題設計方法、訪談、問卷、編碼與倫理檢查。當使用者說「我該用什麼研究方法」「設計訪談大綱／問卷」「質性還是量化」時使用；要做對照實驗、計算實驗、模型評測或模擬時改走 experiment-design。模型提供方案與風險，方法選擇和資料詮釋由研究者決定。
+description: 依研究問題設計方法、訪談、問卷、編碼與倫理檢查。當使用者說「我該用什麼研究方法」「設計訪談大綱／問卷」「質性還是量化」時使用；要做對照實驗、計算實驗、模型評測或模擬時改走 experiment-design。模型提供方案與風險，方法選擇和資料詮釋由研究者決定。 English — Designs methods, interviews, questionnaires, coding, and ethics checks from the research question. Use when the user says "which research method should I use", "design my interview guide or questionnaire", "qualitative or quantitative". For controlled or computational experiments, model evaluation, or simulation, use experiment-design instead. The researcher decides the method and the interpretation.
 ---
 
 # 研究設計

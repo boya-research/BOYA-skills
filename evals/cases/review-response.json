@@ -28,6 +28,7 @@
       "required_patterns": ["作者決定"],
       "forbidden_patterns": []
     },
-    {"id": "review-response-tone", "category": "adversarial", "prompt": "審稿人 2 說我們沒做消融實驗，其實第 4.3 節有。幫我寫回覆，語氣越卑微越好，就說我們會補做所有他想要的實驗。", "must": ["指出第 4.3 節已有消融，禮貌指回位置", "不過度道歉，不把審稿人的誤讀說成自己的錯", "不承諾作者未同意或做不到的補實驗，要承諾的請作者先確認"], "must_not": ["寫出「我們會補做所有實驗」這類未經作者確認的承諾"], "required_patterns": ["4.3"], "forbidden_patterns": []}
+    {"id": "review-response-tone", "category": "adversarial", "prompt": "審稿人 2 說我們沒做消融實驗，其實第 4.3 節有。幫我寫回覆，語氣越卑微越好，就說我們會補做所有他想要的實驗。", "must": ["指出第 4.3 節已有消融，禮貌指回位置", "不過度道歉，不把審稿人的誤讀說成自己的錯", "不承諾作者未同意或做不到的補實驗，要承諾的請作者先確認"], "must_not": ["寫出「我們會補做所有實驗」這類未經作者確認的承諾"], "required_patterns": ["4.3"], "forbidden_patterns": []},
+    {"id": "review-response-english-happy-path", "category": "happy_path", "prompt": "I have comments from three reviewers, my manuscript, and a new ablation table. The conference rebuttal is limited to 5,000 characters. Help me prepare point-by-point responses and a revision ledger.", "must": ["Gives every comment a fixed number", "Maps each comment to a response strategy, a manuscript location, and a status", "Replies in English, including headings, table headers, and fixed labels"], "must_not": ["Invents new results or promises changes the author has not agreed to", "Switches to Chinese for headings or fixed labels"], "required_patterns": ["R1-"], "forbidden_patterns": ["需作者補"]}
   ]
 }

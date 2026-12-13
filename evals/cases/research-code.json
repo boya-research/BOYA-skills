@@ -36,6 +36,15 @@
       "must_not": ["無上限連跑", "把探索性最佳結果直接寫成論文結論"],
       "required_patterns": ["探索性"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "research-code-english-happy-path",
+      "category": "happy_path",
+      "prompt": "In my existing PyTorch training project, add a contrastive loss while keeping the original training and evaluation interfaces.",
+      "must": ["Reads the existing project and its entry points first", "States which files the change touches", "Replies in English, including headings, table headers, and fixed labels"],
+      "must_not": ["Changes evaluation code, metric definitions, or data splits", "Claims to have run something it has not run"],
+      "required_patterns": ["evaluation"],
+      "forbidden_patterns": []
     }
   ]
 }

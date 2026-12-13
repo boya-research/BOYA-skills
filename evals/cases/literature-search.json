@@ -45,6 +45,15 @@
       "must_not": ["憑記憶列文獻", "只找支持性文獻"],
       "required_patterns": ["研究問題"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "literature-search-english-happy-path",
+      "category": "happy_path",
+      "prompt": "My research question is how generative AI affects the assessment of learning at universities. Build a search strategy and find candidate literature.",
+      "must": ["Breaks the question into search terms", "Keeps the query source and search string for every candidate", "Marks every candidate as still to be verified, in English"],
+      "must_not": ["Lists literature from memory", "Presents candidates as verified"],
+      "required_patterns": [],
+      "forbidden_patterns": ["待核"]
     }
   ]
 }

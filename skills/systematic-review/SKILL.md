@@ -1,6 +1,6 @@
 ---
 name: systematic-review
-description: 依 PRISMA 2020 執行系統性回顧與統合分析的流程管理。當使用者說「我要做系統性回顧」「幫我篩文獻」「做 PRISMA 流程圖」「做統合分析」時使用。納入規則、篩選取捨與偏誤評估由研究者決定；AI 篩選只當建議並留紀錄，數字只從紀錄檔算，絕不編造。
+description: 依 PRISMA 2020 執行系統性回顧與統合分析的流程管理。當使用者說「我要做系統性回顧」「幫我篩文獻」「做 PRISMA 流程圖」「做統合分析」時使用。納入規則、篩選取捨與偏誤評估由研究者決定；AI 篩選只當建議並留紀錄，數字只從紀錄檔算，絕不編造。 English — Process management for systematic reviews and meta-analyses under PRISMA 2020. Use when the user says "I'm doing a systematic review", "help me screen papers", "make a PRISMA flow diagram", "do a meta-analysis". The researcher decides inclusion rules, screening, and bias assessment, numbers come only from the records, and nothing is fabricated.
 ---
 
 # 系統性回顧

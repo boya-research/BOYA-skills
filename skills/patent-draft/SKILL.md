@@ -1,6 +1,6 @@
 ---
 name: patent-draft
-description: 把研究論文或技術材料整理成中國發明專利的技術交底書與申請文件初稿，供專利代理人審改。當使用者說「這篇論文能不能申請專利」「幫我寫技術交底書」「把論文轉成專利草稿」時使用。不提供法律意見、不做新穎性結論；實施例與數據只來自作者材料，絕不編造。
+description: 把研究論文或技術材料整理成中國發明專利的技術交底書與申請文件初稿，供專利代理人審改。當使用者說「這篇論文能不能申請專利」「幫我寫技術交底書」「把論文轉成專利草稿」時使用。不提供法律意見、不做新穎性結論；實施例與數據只來自作者材料，絕不編造。 English — Turns a paper or technical material into a technical disclosure and a first-draft application for a China invention patent, for a patent agent to review. Use when the user says "can this paper be patented", "write a technical disclosure", "turn my paper into a patent draft". Gives no legal advice or novelty conclusions, and takes embodiments and data only from the author's material.
 ---
 
 # 論文轉專利初稿

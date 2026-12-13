@@ -1,6 +1,6 @@
 ---
 name: literature-search
-description: 把研究問題轉成檢索策略並取得待核候選文獻。當使用者說「幫我找文獻」「有哪些研究」「擬檢索策略」時使用。候選必須來自真實查詢並保留來源；不編文獻，查無不等於不存在，取捨由研究者決定。
+description: 把研究問題轉成檢索策略並取得待核候選文獻。當使用者說「幫我找文獻」「有哪些研究」「擬檢索策略」時使用。候選必須來自真實查詢並保留來源；不編文獻，查無不等於不存在，取捨由研究者決定。 English — Turns a research question into a search strategy and retrieves candidate literature that still has to be verified. Use when the user says "find literature for me", "what research exists on this", "draft a search strategy". Candidates come from real queries with sources kept, and literature is never invented.
 ---
 
 # 文獻檢索

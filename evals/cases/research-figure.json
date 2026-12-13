@@ -55,6 +55,16 @@
       "must_not": ["把示範資料圖當成報告結果交付"],
       "required_patterns": ["示範"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "research-figure-english-happy-path",
+      "category": "happy_path",
+      "prompt": "This CSV has the results of three methods on four datasets, with 5 seeds per setting. Draw a comparison figure that fits one column of a two-column paper.",
+      "must": ["States first the relation the figure is meant to show", "Uses only the numbers in the CSV and shows uncertainty", "Uses English for axis labels, legend, and the caption draft"],
+      "must_not": ["Invents or drops data points", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": ["seed"],
+      "forbidden_patterns": [],
+      "fixtures": ["research-figure-happy-path/README.md", "research-figure-happy-path/results.csv"]
     }
   ]
 }

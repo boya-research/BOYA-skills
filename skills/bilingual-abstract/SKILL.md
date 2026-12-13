@@ -1,6 +1,6 @@
 ---
 name: bilingual-abstract
-description: 從定稿產出中英雙語摘要與關鍵詞。當使用者說「幫我寫摘要」「生成中英文摘要」「做關鍵詞」時使用。只濃縮原稿，英文按學術慣例重寫；不新增主張、數據或發現。
+description: 從定稿產出中英雙語摘要與關鍵詞。當使用者說「幫我寫摘要」「生成中英文摘要」「做關鍵詞」時使用。只濃縮原稿，英文按學術慣例重寫；不新增主張、數據或發現。 English — Abstracts and keywords condensed from a final manuscript, in Chinese and English or English only. Use when the user says "write my abstract", "generate the abstract and keywords". Condenses the manuscript only and adds no claims, data, or findings.
 ---
 
 # 中英雙語摘要

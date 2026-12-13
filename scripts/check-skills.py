@@ -105,7 +105,9 @@ def live_files() -> list[Path]:
         "evals/*.md",
         "evals/cases/*.json",
         "templates/*.md",
+        "templates/en/*.md",
         "knowledge/*.md",
+        "knowledge/en/*.md",
     ):
         files.update(path for path in REPO.glob(pattern) if path.is_file())
     return sorted(files)
@@ -198,8 +200,8 @@ def main() -> int:
         errors.append("[skills-manifest.json] schema_version must be 1")
     if release_manifest.get("name") != "boya":
         errors.append("[skills-manifest.json] name must be boya")
-    if release_manifest.get("version") != "2.5.0":
-        errors.append("[skills-manifest.json] version must be 2.5.0")
+    if release_manifest.get("version") != "2.6.0":
+        errors.append("[skills-manifest.json] version must be 2.6.0")
     if release_manifest.get("skill_count") != len(manifest_ids):
         errors.append("[skills-manifest.json] skill_count must equal skills length")
     if len(manifest_ids) != len(set(manifest_ids)):
@@ -237,8 +239,18 @@ def main() -> int:
             errors.append(f"[{skill}] description must state when to use the skill")
         if "「" not in description or "」" not in description:
             errors.append(f"[{skill}] description must include concrete trigger examples")
-        if len(description) > 240:
-            warnings.append(f"[{skill}] description is {len(description)} characters; consider shortening")
+        english = description.split("English — ", 1)[1] if "English — " in description else ""
+        if not english:
+            errors.append(f"[{skill}] description must include an English segment starting with 'English — '")
+        elif len(re.findall(r'"[^"]+"', english)) < 2:
+            errors.append(f"[{skill}] English segment must include at least two quoted trigger phrases")
+        elif ": " in english or " #" in english:
+            errors.append(f"[{skill}] English segment must stay a plain YAML scalar (no ': ' or ' #')")
+        chinese = description.split("English — ", 1)[0]
+        if len(chinese) > 240:
+            warnings.append(f"[{skill}] Chinese description is {len(chinese)} characters; consider shortening")
+        if len(description) > 1000:
+            errors.append(f"[{skill}] description is {len(description)} characters; keep it under 1000")
         if line_count > 200:
             warnings.append(f"[{skill}] SKILL.md is {line_count} lines; review progressive disclosure")
         if not (REPO / "evals" / f"{skill}.md").is_file():

@@ -1,0 +1,28 @@
+% Response letter skeleton (for review-response, Draft). Follow the venue's official instructions for this round on format.
+% Quote revised text with \RevisedExcerpt{...}; check_response.py verifies that it really is in the revised manuscript.
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{xr}                 % When you need to cite numbering in the revised manuscript: \externaldocument{revised/main}
+\newcommand{\Comment}[2]{\par\medskip\noindent\textbf{#1}\quad\textit{#2}\par}
+\newcommand{\Response}[1]{\par\noindent\textbf{Response.}\ #1\par}
+\newcommand{\Change}[1]{\par\noindent\textbf{Change in manuscript.}\ #1\par}
+\newcommand{\RevisedExcerpt}[1]{\begin{quote}\color{blue!60!black}#1\end{quote}}
+
+\begin{document}
+
+\noindent\textbf{Response to Reviewers}\\
+Manuscript: \textit{(Title)}\quad ID: (Submission number)
+
+\section*{Summary of changes}
+% Write only changes that are complete; for anything not yet done, say clearly that it is planned.
+
+\section*{Reviewer 1}
+
+\Comment{R1-C1}{(The comment in its original wording, not paraphrased)}
+\Response{(Response: clarify / add evidence / revise / acknowledge a limitation / disagree with grounds)}
+\Change{(Location: section, page, line; if nothing is changed, give the reason)}
+\RevisedExcerpt{(New text copied word for word from the revised manuscript)}
+
+\end{document}

@@ -2,7 +2,7 @@
 
 ## 目前事實與有效決定
 
-- 公開 Skills 倉庫歸屬 `boya-research/BOYA-skills`，定位由人文社科擴為文理兼修，目前 25 個技能，現行版本 2.5.0（2026-12-09；科研圖表範本庫與 Best-Paper-Writing-Skill 借鑑評估，新內容 Draft、未跑模型；2.3.0 寫論文用 10 個 skill 的模型實測見 [實測紀錄](evals/stability/2026-12-04-寫論文用十個skill.md)）；實際清單以 [ROUTER](ROUTER.md) 與 `skills/` 為準。
+- 公開 Skills 倉庫歸屬 `boya-research/BOYA-skills`，定位由人文社科擴為文理兼修，目前 25 個技能，現行版本 2.6.0（2026-12-13；英文叫用，Draft，經過見 [docs/memory/2026-12-13-發版2.6.0-英文叫用.md](docs/memory/2026-12-13-發版2.6.0-英文叫用.md)）；實際清單以 [ROUTER](ROUTER.md) 與 `skills/` 為準。
 - 文理同等重要：各階段文科／理科／共用的現況與缺口見 [能力地圖](docs/capability-map.md)；借鑑外部倉庫一律照 [借鑑規則](docs/borrowing/README.md) 評估並登記。
 - 規則唯一入口是 [AGENTS](AGENTS.md)；寫作公約、驗證證據分別在 [CONVENTIONS](CONVENTIONS.md)、[VERIFICATION](VERIFICATION.md)。不恢復歷史 CLAUDE 雙向同步做法。
 - Skills 維持 MIT；Desktop、Website、Web、API 及產品資產屬另一個私有產品倉庫。公開安裝不要求 BOYA 帳號。
@@ -15,7 +15,8 @@
 - 2026-12-08 `research-figure` 借鑑 vivid-illustration-skill（只借方法）與 FriendsDontLetFriends，新增 36 個原創圖表範本（8 個有 R 版），全為 Draft；證據見 VERIFICATION 同日「續二」。
 - 2026-12-09 登記 Best-Paper-Writing-Skill 借鑑（可借 18 項皆待做，三項維護者決定已記入登記檔）；動手時第一批 BP2、BP3、BP11、BP13，見 [借鑑登記](docs/borrowing/2026-12-09-Best-Paper-Writing-Skill.md)。
 - 模型矩陣仍需維護者明確啟動與花費授權；單純整理文件不執行模型回歸。
-- 2.2.0～2.5.0 都未同步私有 Product（Desktop 技能目錄與網站仍是 17 個）；簡中、英、日 README 仍停在 2.1.0 內容，待作者要求時四語一起補。經過見 [docs/memory/2026-12-02-文理兼修與過關清單.md](docs/memory/2026-12-02-文理兼修與過關清單.md)。
+- 2.2.0～2.6.0 都未同步私有 Product（Desktop 技能目錄與網站仍是 17 個）。四語 README 已於 2.6.0 對齊。
+- 英文叫用（2.6.0）待補：換材料重測 reference-check 英文案例、用 Claude 各跑 3 次、用真實英文稿件走完整流程；規則改中文版範本或知識卡時，同一次提交改 `templates/en/`、`knowledge/en/`（CONVENTIONS §12）。經過見 [docs/memory/2026-12-02-文理兼修與過關清單.md](docs/memory/2026-12-02-文理兼修與過關清單.md)。
 
 ## 歷史查找
 

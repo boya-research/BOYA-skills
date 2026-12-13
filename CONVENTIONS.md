@@ -13,11 +13,12 @@
 ```yaml
 ---
 name: <kebab-case，與目錄同名>
-description: <一句話功能 ＋ 觸發情境。必須寫明「當使用者說……時使用」，把觸發語寫進去，ROUTER 從這裡抽。誠信類技能須在此聲明「絕不編造／查無即標註」。>
+description: <一句話功能 ＋ 觸發情境。必須寫明「當使用者說……時使用」，把觸發語寫進去，ROUTER 從這裡抽。誠信類技能須在此聲明「絕不編造／查無即標註」。> English — <one-sentence function. Use when the user says "…", "…". Integrity boundary in one sentence.>
 ---
 ```
 
 - 僅 `name`、`description` 兩個欄位；不加版本欄位（版本走倉庫級 tag）。
+- description 寫在同一行：中文在前，接 `English — ` 再接英文段（2.6.0 起）。英文段至少兩個用 `"…"` 括起的觸發語，不含中文；為了維持 YAML 純量，英文段不得出現冒號加空格（`: `）或空格加井號（` #`）。全長不超過 1000 字元。`scripts/check-skills.py` 會檢查。
 
 ## 3. SKILL.md 段落模板
 
@@ -50,6 +51,7 @@ description: <一句話功能 ＋ 觸發情境。必須寫明「當使用者說�
 
 - `knowledge/`：輕量參考卡，每份一頁量級；venue 分級嚴禁編造，未證實標「待補」。
 - `templates/`：可填空骨架，非範文；結構與對應 skill 保持一致。
+- `templates/en/`、`knowledge/en/`：英文版範本與知識卡，檔名與中文版相同（`paper-思辨`→`paper-argument`、`paper-政策`→`paper-policy`）。改中文版時同一次提交一起改英文版；帶來源與查證日期的事實表只留一份（`knowledge/venues.md`），英文卡只給讀法，不複製事實。見 §12。
 - `VERIFICATION.md`：skill 每次實測後補一行（版本／日期／材料／坑／example）。
 
 ## 8. 分層參考料
@@ -127,3 +129,14 @@ description: <一句話功能 ＋ 觸發情境。必須寫明「當使用者說�
 - **誰批准**：維護者。批准前不得修改 `SKILL.md`、`evals/` 或 `ROUTER.md`；退回的提案保留理由。
 - **批准後**：照 [AGENTS.md](AGENTS.md)「新增或修改 skill 的固定節奏」先改 eval、再改 skill，並在 `VERIFICATION.md` 補一列 evidence ledger。
 - **隱私**：提案不貼個資、帳號、憑證，也不貼使用者尚未公開的研究細節；只寫可公開的抽象現象與證據位置。
+
+## 12. 英文叫用（2.6.0 起，Draft）
+
+> 目標：英文使用者不必懂中文，就能叫動每個 skill、拿到英文產出。規則主檔仍只有繁體中文一份。
+
+- **規則只有一份。** `SKILL.md` 與 `references/` 用繁體中文寫，不做英文鏡像；英文模式靠[共同前置](skills/boya/references/preflight.md)「三、語言」讓 agent 用英文執行同一套規則。
+- **使用者看得到的都有英文。** 觸發語（description 的 `English — ` 段與 `ROUTER.md`）、固定標記（[knowledge/en/output-glossary.md](knowledge/en/output-glossary.md)）、範本（`templates/en/`）、知識卡（`knowledge/en/`）、`README.en.md` 與 `GUIDE.en.md`。
+- **新增或改名固定標記時**，同一次提交補進 output-glossary；機器可讀的鍵與代碼不翻譯。
+- **eval**：每個 skill 的 `evals/cases/<skill>.json` 保留一個 `<skill>-english-happy-path`；新 skill 同步加一題進 `evals/routing/routing-quiz-en.json`。`tests/test_english_support.py` 檢查鏡像與涵蓋。
+- **不在範圍**：skill 附帶腳本的終端輸出、`agents/openai.yaml` 的展示欄位仍是中文；agent 回報時依對照表轉成英文。
+

@@ -1,6 +1,6 @@
 ---
 name: theoretical-framework
-description: 從研究問題與文獻地圖比較並設計理論框架。當使用者說「用什麼理論框架」「主框架怎麼選」「檢查框架是否撐得住」時使用。候選必須說明證據和代價，主框架由研究者在硬門處拍板。
+description: 從研究問題與文獻地圖比較並設計理論框架。當使用者說「用什麼理論框架」「主框架怎麼選」「檢查框架是否撐得住」時使用。候選必須說明證據和代價，主框架由研究者在硬門處拍板。 English — Compares and designs theoretical frameworks from the research question and the literature map. Use when the user says "which theoretical framework should I use", "how do I choose the main framework", "check whether my framework holds". Candidates come with evidence and costs, and the researcher chooses the main framework at a hard gate.
 ---
 
 # 理論框架設計

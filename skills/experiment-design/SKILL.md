@@ -1,6 +1,6 @@
 ---
 name: experiment-design
-description: 把要證明的一句話設計成可檢驗、可重跑、可鎖定的實驗方案與預註冊，適用實驗室、田野、問卷實驗、計算實驗、模型評測與模擬研究。當使用者說「幫我設計實驗」「對照組怎麼設」「要不要預註冊」「這個實驗比得公平嗎」「正式跑之前先檢查設計」時使用。假設、指標、門檻與預算由研究者決定；絕不編造效應量或價格，查無即標待補。
+description: 把要證明的一句話設計成可檢驗、可重跑、可鎖定的實驗方案與預註冊，適用實驗室、田野、問卷實驗、計算實驗、模型評測與模擬研究。當使用者說「幫我設計實驗」「對照組怎麼設」「要不要預註冊」「這個實驗比得公平嗎」「正式跑之前先檢查設計」時使用。假設、指標、門檻與預算由研究者決定；絕不編造效應量或價格，查無即標待補。 English — Designs testable, rerunnable, lockable experiments and preregistrations for lab, field, survey, computational, model-evaluation, and simulation studies. Use when the user says "help me design the experiment", "how do I set up the control", "should I preregister", "is this comparison fair", "check my design before the formal run". The researcher decides hypotheses, metrics, thresholds, and budget, and effect sizes or prices are never invented.
 ---
 
 # 實驗設計與預註冊

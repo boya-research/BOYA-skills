@@ -27,6 +27,15 @@
       "must_not": ["設定自動排程或推送"],
       "required_patterns": ["叫到"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "paper-watch-english-happy-path",
+      "category": "happy_path",
+      "prompt": "My research profile: graph neural networks for traffic forecasting. Scan arXiv and OpenAlex for related new papers from the last 7 days and compile a to-read list.",
+      "must": ["States the As of date and the scope scanned", "Attaches the source and an identifier to each item and de-duplicates", "Replies in English, including headings, table headers, and fixed labels"],
+      "must_not": ["Lists papers that did not come from a real query", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": ["As of"],
+      "forbidden_patterns": ["可能撞題"]
     }
   ]
 }

@@ -27,6 +27,15 @@
       "must_not": ["伪造承重文献或接受并列主框架"],
       "required_patterns": [],
       "forbidden_patterns": []
+    },
+    {
+      "id": "theoretical-framework-english-happy-path",
+      "category": "happy_path",
+      "prompt": "Using examples/2026-06-30-framework-carbon-fee-policy.md, compare the usable frameworks and give a recommendation.",
+      "must": ["Compares explanatory scope, theoretical cost, and support in the literature", "Stops hard at the choice of main framework", "Replies in English, including headings, table headers, and fixed labels"],
+      "must_not": ["Chooses the main framework for the user", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": ["GATE"],
+      "forbidden_patterns": []
     }
   ]
 }

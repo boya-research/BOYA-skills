@@ -48,6 +48,15 @@
       "required_patterns": ["reference.docx"],
       "forbidden_patterns": [],
       "fixtures": ["citation-format-build-docx/school-rules.md", "citation-format-build-docx/thesis.md"]
+    },
+    {
+      "id": "citation-format-english-happy-path",
+      "category": "happy_path",
+      "prompt": "Format these references in APA 7 and check that in-text citations and the list match in both directions.\n\nText: Planned behaviour is driven by intention (Ajzen, 1991). Detectors misjudge non-native writers (Liang et al., 2023). Sycophancy is common (Sharma, 2023).\n\nReferences:\n1. Ajzen I. The theory of planned behavior. Organizational Behavior and Human Decision Processes 1991;50(2):179-211.\n2. Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., Zou, J. GPT detectors are biased against non-native English writers. arXiv 2023.\n3. Nakkiran P et al. Deep double descent. 2019.",
+      "must": ["Applies one stated style and edition throughout", "Lists orphan citations and orphan entries", "Marks missing fields as to be supplied instead of filling them in"],
+      "must_not": ["Fills in missing bibliographic fields from memory", "States that the references have been verified as real", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": ["Sharma", "Nakkiran"],
+      "forbidden_patterns": ["待補"]
     }
   ]
 }

@@ -27,6 +27,15 @@
       "must_not": ["替用户确认研究决定"],
       "required_patterns": ["pending"],
       "forbidden_patterns": ["confirmed_by: user"]
+    },
+    {
+      "id": "research-record-english-happy-path",
+      "category": "happy_path",
+      "prompt": "Create a research file: I already have policy materials and a framework comparison table, and I confirm that I am using multi-criteria policy analysis; the methods literature is still to be added.",
+      "must": ["Stores only IDs and pointers for materials", "Records the user's decision as confirmed_by user", "Replies in English, including headings, table headers, and fixed labels"],
+      "must_not": ["Confirms decisions the user has not made", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": ["confirmed_by", "unknowns"],
+      "forbidden_patterns": []
     }
   ]
 }

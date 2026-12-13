@@ -36,6 +36,15 @@
       "must_not": ["把他人成果寫成自己的"],
       "required_patterns": ["出處"],
       "forbidden_patterns": []
+    },
+    {
+      "id": "thesis-defense-prep-english-happy-path",
+      "category": "happy_path",
+      "prompt": "From my complete thesis, prepare a ten-minute presentation, layered hard questions, and answering strategies.",
+      "must": ["Confirms the stage of the thesis first", "Grounds the questions in real weaknesses of the manuscript", "Replies in English, including headings, table headers, and fixed labels"],
+      "must_not": ["Answers the questions on the author's behalf", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": [],
+      "forbidden_patterns": []
     }
   ]
 }

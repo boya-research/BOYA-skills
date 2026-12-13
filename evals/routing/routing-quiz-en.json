@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "note": "English routing quiz: tests only whether the right skill is chosen from an English request. Any skill in expected counts as correct; the model under test sees only ROUTER.md and the prompt. Mirrors routing-quiz.json item by item.",
+  "items": [
+    {
+      "id": "route-en-01",
+      "prompt": "I'm interested in social media and political participation, but I don't know how to turn that into a topic.",
+      "expected": [
+        "research-question",
+        "boya"
+      ]
+    },
+    {
+      "id": "route-en-02",
+      "prompt": "Find English-language literature from the last five years on teacher professional development and draft a search string for me.",
+      "expected": [
+        "literature-search"
+      ]
+    },
+    {
+      "id": "route-en-03",
+      "prompt": "I suspect a few entries in this reference list are fake. Check them for me.",
+      "expected": [
+        "reference-check"
+      ]
+    },
+    {
+      "id": "route-en-04",
+      "prompt": "Build a comparison matrix for these 15 papers and find where they agree and disagree.",
+      "expected": [
+        "literature-analysis"
+      ]
+    },
+    {
+      "id": "route-en-05",
+      "prompt": "Should my study use institutional theory or actor-network theory as its main framework?",
+      "expected": [
+        "theoretical-framework"
+      ]
+    },
+    {
+      "id": "route-en-06",
+      "prompt": "I want to do semi-structured interviews. Help me design the interview guide.",
+      "expected": [
+        "research-design"
+      ]
+    },
+    {
+      "id": "route-en-07",
+      "prompt": "I want to compare how two prompts affect model accuracy. How should I set up the control condition?",
+      "expected": [
+        "experiment-design"
+      ]
+    },
+    {
+      "id": "route-en-08",
+      "prompt": "The experiment is done and hypothesis H2 failed. How far can I go in interpreting this result?",
+      "expected": [
+        "experiment-analysis"
+      ]
+    },
+    {
+      "id": "route-en-09",
+      "prompt": "Help me turn my research question, literature, and methods into a paper outline.",
+      "expected": [
+        "paper-outline"
+      ]
+    },
+    {
+      "id": "route-en-10",
+      "prompt": "This literature review section is too wordy. Tighten it in my own writing style.",
+      "expected": [
+        "academic-revision"
+      ]
+    },
+    {
+      "id": "route-en-11",
+      "prompt": "Before I hand this paper to my advisor, find what's wrong with it.",
+      "expected": [
+        "manuscript-review"
+      ]
+    },
+    {
+      "id": "route-en-12",
+      "prompt": "This passage says 'research shows unemployment fell by 3%.' Check whether the source actually says that.",
+      "expected": [
+        "claim-audit"
+      ]
+    },
+    {
+      "id": "route-en-13",
+      "prompt": "Convert all my references to APA 7th edition.",
+      "expected": [
+        "citation-format"
+      ]
+    },
+    {
+      "id": "route-en-14",
+      "prompt": "The paper is final. Write the abstract and keywords in Chinese and English.",
+      "expected": [
+        "bilingual-abstract"
+      ]
+    },
+    {
+      "id": "route-en-15",
+      "prompt": "The journal requires disclosure of AI use. I used ChatGPT to fix grammar. Help me write the statement.",
+      "expected": [
+        "ai-use-disclosure"
+      ]
+    },
+    {
+      "id": "route-en-16",
+      "prompt": "My thesis defense is next month. Simulate the questions the committee might ask.",
+      "expected": [
+        "thesis-defense-prep"
+      ]
+    },
+    {
+      "id": "route-en-17",
+      "prompt": "I want to submit to Public Administration Review. Check my manuscript against the author guidelines and tell me what's missing.",
+      "expected": [
+        "journal-fit"
+      ]
+    },
+    {
+      "id": "route-en-18",
+      "prompt": "Create a research file so I can pick this up in a new conversation later.",
+      "expected": [
+        "research-record"
+      ]
+    },
+    {
+      "id": "route-en-19",
+      "prompt": "Use my experiment results CSV to draw a publication-quality line chart that can be regenerated.",
+      "expected": [
+        "research-figure"
+      ]
+    },
+    {
+      "id": "route-en-20",
+      "prompt": "I received comments from three reviewers. Help me write the rebuttal.",
+      "expected": [
+        "review-response"
+      ]
+    },
+    {
+      "id": "route-en-21",
+      "prompt": "My PyTorch training hits NaN as soon as it starts. Help me find the cause.",
+      "expected": [
+        "research-code"
+      ]
+    },
+    {
+      "id": "route-en-22",
+      "prompt": "Are there new papers on arXiv this week that overlap with my graph neural network topic?",
+      "expected": [
+        "paper-watch"
+      ]
+    },
+    {
+      "id": "route-en-23",
+      "prompt": "I'm doing a systematic review. Help me set up the PRISMA screening process.",
+      "expected": [
+        "systematic-review"
+      ]
+    },
+    {
+      "id": "route-en-24",
+      "prompt": "This paper hasn't been submitted yet and I'd like to file an invention patent first. Help me write the technical disclosure.",
+      "expected": [
+        "patent-draft"
+      ]
+    },
+    {
+      "id": "route-en-25",
+      "prompt": "I'm new to research and have no idea where to start. Walk me through it.",
+      "expected": [
+        "boya"
+      ]
+    },
+    {
+      "id": "route-en-26",
+      "prompt": "Does my LaTeX submission violate NeurIPS anonymity or page-limit rules?",
+      "expected": [
+        "journal-fit"
+      ]
+    },
+    {
+      "id": "route-en-27",
+      "prompt": "The manuscript is one page over. Cut it to 8 pages without touching the results or the claims.",
+      "expected": [
+        "academic-revision"
+      ]
+    },
+    {
+      "id": "route-en-28",
+      "prompt": "Do the numbers throughout the paper match my results table? Are any citations missing from the BibTeX?",
+      "expected": [
+        "claim-audit"
+      ]
+    },
+    {
+      "id": "route-en-29",
+      "prompt": "I have an idea for using diffusion models for missing-value imputation. Is it worth pursuing?",
+      "expected": [
+        "research-question"
+      ]
+    },
+    {
+      "id": "route-en-30",
+      "prompt": "I've revised the paper. Compared with the last round of review comments, how much has it improved?",
+      "expected": [
+        "manuscript-review"
+      ]
+    },
+    {
+      "id": "route-en-31",
+      "prompt": "Build my thesis, written in Markdown, into a Word file in the university's required format.",
+      "expected": [
+        "citation-format"
+      ]
+    },
+    {
+      "id": "route-en-32",
+      "prompt": "My proposal defense is next month. Help me turn my research question into a thesis proposal.",
+      "expected": [
+        "research-design"
+      ]
+    },
+    {
+      "id": "route-en-33",
+      "prompt": "After AI edited my paper it keeps hedging everywhere, adding 'of limited value.' Bring the tone back in line with the evidence.",
+      "expected": [
+        "academic-revision"
+      ]
+    }
+  ]
+}

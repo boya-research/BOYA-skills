@@ -1,6 +1,6 @@
 ---
 name: citation-format
-description: 統一參考文獻與隨文引註格式。當使用者說「排成 APA」「轉成 Chicago／MLA」「檢查引註和文獻清單」時使用。只處理格式與對應關係；缺欄標待補，不驗真偽、不編造書目。
+description: 統一參考文獻與隨文引註格式。當使用者說「排成 APA」「轉成 Chicago／MLA」「檢查引註和文獻清單」時使用。只處理格式與對應關係；缺欄標待補，不驗真偽、不編造書目。 English — Uniform reference lists and in-text citations. Use when the user says "format in APA", "convert to Chicago, MLA, or IEEE", "check citations against the reference list". Handles format and matching only, marks missing fields instead of inventing them, and does not verify authenticity.
 ---
 
 # 引用格式整理

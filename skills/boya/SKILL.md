@@ -1,6 +1,6 @@
 ---
 name: boya
-description: 博雅研究助手與唯一推薦入口。當使用者說「boya」「博雅」「新手入門」「不知道從哪開始」「帶我完成研究」「我下一步做什麼」，或希望從題目一路走到投稿時使用。一次只問一個能改變路徑的問題，自動定位並執行下一個 Boya skill；人工決策必須硬停。
+description: 博雅研究助手與唯一推薦入口。當使用者說「boya」「博雅」「新手入門」「不知道從哪開始」「帶我完成研究」「我下一步做什麼」，或希望從題目一路走到投稿時使用。一次只問一個能改變路徑的問題，自動定位並執行下一個 Boya skill；人工決策必須硬停。 English — Boya research assistant and the single recommended entry point. Use when the user says "boya", "I'm new to research", "I don't know where to start", "take me through my research", "what should I do next". Asks one path-changing question at a time, locates the stage, and runs the next Boya skill, with a hard stop at every human decision.
 ---
 
 # 博雅研究助手

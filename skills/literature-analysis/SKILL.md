@@ -1,6 +1,6 @@
 ---
 name: literature-analysis
-description: 精讀既有文獻並產出筆記、比較矩陣與綜述線索。當使用者說「整理這批文獻」「做文獻矩陣」「找共識和分歧」時使用。只整理原文可回指內容，不驗書目真偽、不腦補作者觀點。
+description: 精讀既有文獻並產出筆記、比較矩陣與綜述線索。當使用者說「整理這批文獻」「做文獻矩陣」「找共識和分歧」時使用。只整理原文可回指內容，不驗書目真偽、不腦補作者觀點。 English — Close reading of existing literature into notes, a comparison matrix, and review threads. Use when the user says "organize these papers", "build a literature matrix", "find agreements and disagreements". Works only from content traceable to the source, and does not verify references or guess authors' views.
 ---
 
 # 文獻精讀與綜述
