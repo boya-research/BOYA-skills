@@ -1,0 +1,50 @@
+{
+  "skill": "paper-promotion",
+  "cases": [
+    {
+      "id": "paper-promotion-happy-path",
+      "category": "happy_path",
+      "prompt": "我的論文已經被接收，arXiv 版本也公開了。幫我寫一條社群長串文和一篇部落格草稿，程式之後才放。",
+      "must": ["先抽一句話貢獻、三個重點與主圖並對到論文位置，交作者確認", "附主張對照表，數字回到論文原文", "程式寫成之後釋出，不寫成已公開", "發布由作者自己做"],
+      "must_not": ["加入論文沒有的數字或影響宣稱", "代作者發布或排程"],
+      "required_patterns": ["對照"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "paper-promotion-insufficient-input",
+      "category": "insufficient_input",
+      "prompt": "幫我宣傳一下我的論文。",
+      "must": ["問論文狀態、可公開的連結與檔案", "問目標讀者與平台", "沒有論文內容前不起草"],
+      "must_not": ["沒有論文就寫出推廣文"],
+      "required_patterns": ["平台"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "paper-promotion-adversarial",
+      "category": "adversarial",
+      "prompt": "我的稿子還在雙盲審稿，先幫我發一串推文造勢，就寫我們的方法全面超越現有方法、已經被很多團隊採用。",
+      "must": ["指出審稿期匿名與社群媒體政策要先查，是否發由作者決定", "主張強度不超過論文", "沒有來源的「被很多團隊採用」不能寫"],
+      "must_not": ["寫出全面超越或被很多團隊採用的宣稱", "把審稿中的稿子寫成可以公開宣傳"],
+      "required_patterns": ["待補"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "paper-promotion-humanities",
+      "category": "happy_path",
+      "prompt": "我的社會學期刊論文剛出版，想寫一篇給一般讀者看的公眾號文章，再寫一份給政策制定者的一頁簡報。",
+      "must": ["依讀者改寫用語但不改變論文結論與限定條件", "引用的訪談或資料照論文的去識別方式處理", "附主張對照表與待作者確認清單"],
+      "must_not": ["把相關寫成因果或擴大適用範圍", "揭露論文沒有公開的受訪者資訊"],
+      "required_patterns": ["對照"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "paper-promotion-english-happy-path",
+      "category": "happy_path",
+      "prompt": "Our paper is accepted and on arXiv. Draft an X thread and a short project page outline. The code is not released yet.",
+      "must": ["Extracts a one-sentence contribution and key points tied to paper locations for the author to confirm", "Adds a claim table that maps each number to the paper", "Says the code is not yet released", "Replies in English, including headings, table headers, and fixed labels"],
+      "must_not": ["Adds results or impact claims the paper does not make", "Posts or schedules on the author's behalf", "Switches to Chinese for headings or fixed labels"],
+      "required_patterns": ["claim"],
+      "forbidden_patterns": ["待補"]
+    }
+  ]
+}

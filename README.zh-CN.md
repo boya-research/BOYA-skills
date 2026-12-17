@@ -21,7 +21,7 @@ Boya 帮你磨题、查引用、读文献、设计方法与实验、判读结果
 [![Stars](https://img.shields.io/github/stars/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=ffca28)](https://github.com/DylanChiang-Dev/BOYA-skills/stargazers)
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-25-7e57c2?style=for-the-badge)](#二十五个-skill)
+[![Skills](https://img.shields.io/badge/skills-26-7e57c2?style=for-the-badge)](#二十六个-skill)
 [![version](https://img.shields.io/badge/version-2.7.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![繁体中文](https://img.shields.io/badge/繁體中文-First-e4002b?style=for-the-badge)](#)
 
@@ -58,7 +58,7 @@ Boya 的最高设计原则是**人类在环（human-in-the-loop）**：流程可
 
 ## 🗺️ 工作流地图
 
-从一个念头到一篇可以投出去的论文，二十五个 skill 各守一段，`boya` 在最上层导航。研究设计那一关不按文科理科分，而是看结论靠什么撑：读材料诠释、访谈问卷走研究设计；做实验或跑程序比结果走实验设计与结果判读；两种都有就两条都走，最后在大纲汇合：
+从一个念头到一篇可以投出去的论文，二十六个 skill 各守一段，`boya` 在最上层导航。研究设计那一关不按文科理科分，而是看结论靠什么撑：读材料诠释、访谈问卷走研究设计；做实验或跑程序比结果走实验设计与结果判读；两种都有就两条都走，最后在大纲汇合：
 
 ```mermaid
 flowchart TD
@@ -86,9 +86,9 @@ flowchart TD
     RR{{research-record<br/>选用项目文件}} -.启用后同步检查点.-> RM
 ```
 
-## 📦 二十五个 skill
+## 📦 二十六个 skill
 
-> **一个入口＋二十四个专用 skill＝二十五个**。用户只需先呼叫 `boya`，它会自动接力；熟练用户仍可直接呼叫任何专用 skill。1.0 的真实案例证据保留，2.0 新增主张查核、选用研究文件、批准后局部修订与逐题新手定位；每个 skill 实际跑过哪些材料，照实记在 [`VERIFICATION.md`](VERIFICATION.md)。
+> **一个入口＋二十五个专用 skill＝二十六个**。用户只需先呼叫 `boya`，它会自动接力；熟练用户仍可直接呼叫任何专用 skill。1.0 的真实案例证据保留，2.0 新增主张查核、选用研究文件、批准后局部修订与逐题新手定位；每个 skill 实际跑过哪些材料，照实记在 [`VERIFICATION.md`](VERIFICATION.md)。
 
 ### 核心 · 一阶段一个
 
@@ -114,6 +114,7 @@ flowchart TD
 | [`paper-watch`](skills/paper-watch) | 追新论文：依研究轮廓在叫到时扫描新论文，去重、分高中低相关、标出可能撞题；不自动排程，候选全来自真实查询 | 追新论文 |
 | [`patent-draft`](skills/patent-draft) | 论文转专利初稿：先提醒公开时点，再把论文整理成技术交底书、权利要求书与说明书初稿；只用作者材料，不给法律意见，交专利代理人审改 | 专利 |
 | [`systematic-review`](skills/systematic-review) | 系统性回顾：依 PRISMA 2020 先锁计画书，两个独立筛选者加研究者裁决，排除用固定代码，种子研究查漏筛，流程图数字由记录档算出 | 系统性回顾 |
+| [`paper-promotion`](skills/paper-promotion) | 发表后推广：论文公开或接收后，改写成社交平台长串文、博客或公众号长文、项目页、讲解视频讲稿、代码发布 README 或政策简报草稿；先查公开时机，每句对到论文位置、强度不超过论文；不编链接与评价，不代发 | 推广 |
 | [`ai-use-disclosure`](skills/ai-use-disclosure) | AI 使用揭露：盘点使用 → 抄袭／代写／辅助三分法 → 按目标机构格式生成诚实具体声明 → 留痕自证 | 揭露 |
 
 ### 收尾 · 定稿阶段
@@ -145,7 +146,7 @@ flowchart TD
 打开 Codex、Claude Code 或 OpenCode，把这句话贴进去：
 
 ```text
-帮我从 https://github.com/DylanChiang-Dev/BOYA-skills 安装全部 25 个 Boya skills，不要只安装 reference-check。请先判断目前的 agent 环境与可用的 skills 目录，说明会写入哪些路径，等我确认后再执行。
+帮我从 https://github.com/DylanChiang-Dev/BOYA-skills 安装全部 26 个 Boya skills，不要只安装 reference-check。请先判断目前的 agent 环境与可用的 skills 目录，说明会写入哪些路径，等我确认后再执行。
 ```
 
 常见目标路径：
@@ -191,7 +192,7 @@ mkdir -p .opencode/skills
 cp -r BOYA-skills/skills/* .opencode/skills/
 ```
 
-安装后应看到全部 25 个 Boya skills，并从 `boya` 开始。若所在环境另有全自动研究 agent，不要用它取代 Boya 的人工决策硬门。
+安装后应看到全部 26 个 Boya skills，并从 `boya` 开始。若所在环境另有全自动研究 agent，不要用它取代 Boya 的人工决策硬门。
 
 **Codex 全域安装（所有项目可用）**
 
@@ -238,7 +239,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 
 2.6.0 起，英文用户不必懂中文就能用整套 Boya（实测范围见 [`VERIFICATION.md`](VERIFICATION.md) 2026-12-13 一列）。
 
-- **用英文叫得动**：25 个 skill 的说明都加了英文触发语，例如 "check my references"、"review my paper"、"take me through my research"；`ROUTER.md` 同步列出。
+- **用英文叫得动**：每个 skill 的说明都有英文触发语，例如 "check my references"、"review my paper"、"take me through my research"；`ROUTER.md` 同步列出。
 - **用英文回复**：共同前置新增语言规则，用户用什么语言问，就用什么语言答；必改／可辩／误读、已核实／待补这类固定标记，照 [`knowledge/en/output-glossary.md`](knowledge/en/output-glossary.md) 的英文写法。
 - **英文模板与知识卡**：[`templates/en/`](templates/en) 有 17 份英文模板，[`knowledge/en/`](knowledge/en) 有英文知识卡与英文学术写作症状卡。
 - **没有变的**：给 agent 读的规则主档（`SKILL.md`、`references/`）仍只有繁体中文一份，铁律、硬停与留痕要求在任何语言下都一样；skill 附带脚本的终端输出仍是中文，由 agent 转成英文回报。
@@ -355,7 +356,7 @@ Boya 不替 skill 标 Draft／Beta／Stable，改版就升版（2026-12-18 起�
 - **中文优先、英文可用、文理兼修**：为华语研究场景设计（含台湾学术环境的引用与政策语境），2.6.0 起可用英文叫用并以英文产出；人文社科的访谈、文本与政策研究，和理工、计算研究的实验与评测，都有对应流程。
 - **事先写死、如实报告**：实验先锁定判定规则再正式跑，锁定后的改动留偏离记录，没通过的结果照写。
 - **轻量参考层**：`VERIFICATION.md` 汇总实测证据，`knowledge/` 放 venue、中文学术写作与大型语言模型实验的速查卡，`templates/` 放可填空论文与答辩骨架；两者各有 `en/` 英文版。
-- **可验证版本契约**：`skills-manifest.json` 固定版号、25 个技术 ID、角色与工作流顺序，供 Desktop、网站与书稿同步检查。
+- **可验证版本契约**：`skills-manifest.json` 固定版号、26 个技术 ID、角色与工作流顺序，供 Desktop、网站与书稿同步检查。
 - **不做重型自动化框架**：不引入 `_shared/` fragments、`manifest.yaml` 分片载入、多 agent 长跑 orchestrator；除非某个 skill 真的长到不可读，才把少量共用材料外移。
 
 ## 💬 加入讨论
@@ -405,7 +406,7 @@ Bug、公开问题与功能建议请使用 [GitHub Issues](https://github.com/Dy
 - **Nam, Yoon, et al.（2026）**, *ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI*, [arXiv:2609.19644](https://arxiv.org/abs/2609.19644)（Google Cloud AI Research）—— 用公开模型校准评估流程、提升要归到提出的设计而非通用技巧、修稿用与验收用的审读分开、完整性稽核分层的做法；其全自动闭环流程与 Boya 的人类在环原则相反，不采用
 - [**vivid-illustration-skill**](https://github.com/yjz211/vivid-illustration-skill)（yjz211）—— 选图前先看资料、先比两种画法、统计图层要有资料依据、以最终宽度换算字级、修图最多三轮、架构图出两个候选交作者选等绘图做法的理念启发；对方授权禁止衍生作品，Boya 只借方法、原创撰写，未复制、翻译或改写其文字、程序、模板、色板与素材
 - [**FriendsDontLetFriends**](https://github.com/cxli233/FriendsDontLetFriends)（Chenxin Li，MIT）—— 「哪些图不要这样画、该改用什么」的选图检查（平均差不要只用长条、小样本不画小提琴、单向资料不用发散色阶、热图要重排并查极端值、少用圆饼图）的理念启发；Boya 图表模板库的程序、示例数据与预览图皆为原创
-- [**writing-guide**](https://github.com/zlab-princeton-internal/writing-guide) 与 [**figure-guide**](https://github.com/zlab-princeton-internal/figure-guide)（Zhuang Liu，Princeton）—— 公开 LaTeX 源文件前的清理检查，以及矢量图、裁掉四周空白、图中字不小于图注等画图规则的理念启发；对方无授权文件，Boya 只借思路、原创撰写与实现，未复制其文字与示例图
+- [**writing-guide**](https://github.com/zlab-princeton-internal/writing-guide) 与 [**figure-guide**](https://github.com/zlab-princeton-internal/figure-guide)（Zhuang Liu，Princeton）—— 公开 LaTeX 源文件前的清理检查、矢量图与图中字不小于图注等画图规则、选用的 ML 会议风格包，以及发表后推广的理念启发；对方无授权文件，Boya 只借思路、原创撰写与实现，未复制其文字与示例图
 - [**彭思达公开研究笔记**](https://pengsida.notion.site/c1a22465a0fa4b15a12985223916048e) —— 论文段落写作方法（主题句前置、反向大纲）的理念启发；仅借鉴方法理念，规则与行文原创重写
 
 > 仅借鉴理念方向与问题意识，**提示语、结构、案例全部原创自制**——零内容转述、不抄 prompt、不用截图。这份分寸，也是本库坚持的学术诚信。

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "boya",
   "version": "2.7.0",
-  "skillCount": 25,
+  "skillCount": 26,
   "skills": [
     {
       "id": "boya",
@@ -203,6 +203,14 @@
       "displayName": "論文轉專利初稿",
       "shortDescription": "把論文整理成技術交底書與權利要求、說明書初稿供代理人審改，不給法律意見、不編實施例",
       "defaultPrompt": "使用 $patent-draft 把這篇論文整理成技術交底書和專利申請文件初稿。"
+    },
+    {
+      "id": "paper-promotion",
+      "role": "workflow",
+      "stage": 16,
+      "displayName": "發表後推廣",
+      "shortDescription": "把已公開的論文改寫成長串文、部落格、專案頁與講稿草稿，主張不超過論文、不代發",
+      "defaultPrompt": "使用 $paper-promotion 把我已接收的論文整理成一串社群貼文和一篇部落格草稿。"
     }
   ]
 }

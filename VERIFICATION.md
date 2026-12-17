@@ -511,6 +511,14 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - result: 不確定——Draft。範本能正確出圖，但尚未在作者真實論文中完整使用。
 - next: 作者用真實論文資料畫圖時留下實跑紀錄（`examples/`），再評估升級；地圖以外的空間圖、R 版其餘範本視需求補。
 
+### 2026-12-18（續）· paper-promotion 新增、ML 會議風格包
+
+- claim: 新增第 26 個 skill `paper-promotion`（發表後推廣：只用論文已有內容、主張不超過論文、先查公開時機、不代發），附中英模板；新增選用的 ML 會議風格包：`knowledge/ml-conference-style.md`（中英）、`latex_lint.py --style ml-conference`（十種建議，不影響結束碼）、`plot_style.py` 的 `apply_style(pack="ml-conference")` 與 `nice_ticks()`。借鑑 zlab writing-guide WG18、WG19 與兩份指南的偏好條目（無授權檔，只借思路，不採用對方色碼）。
+- source: `skills/paper-promotion/`、`evals/paper-promotion.md`、`evals/cases/paper-promotion.json`、`academic-revision-ml-style-pack` 案例、`tests/test_latex_lint.py`、`tests/test_plot_style.py`、兩份借鑑登記。
+- check: 靜態契約、結構化案例與離線單元測試；風格包的 LaTeX 檢查用 ConvNeXt、Wanda、DyT 三篇 arXiv 原始檔實跑，首輪把「Background」節當成相關工作，已排除並補測試；作圖風格包用 matplotlib 3.11 出圖並跑 `audit_figure.py`。`paper-promotion` 沒有工具，未實跑；模型矩陣未跑。
+- result: 不確定。工具可用；風格包的建議在三篇論文上屬實但屬偏好，不代表論文有問題；`paper-promotion` 只有規則與案例，尚未用真實論文產出推廣稿。
+- next: 有作者真實、已公開的論文時實跑 `paper-promotion` 並留 `examples/`（不是升版前提）。
+
 ### 2026-12-18 · journal-fit 公開原始檔清理、research-figure 圖檔檢查擴充
 
 - claim: `journal-fit` 新增 `check_source_release.py`，上傳 arXiv 或公開 LaTeX 原始檔前列出註解、隱藏段、作者批註巨集、TODO、沒用到的檔、舊版與回覆檔、`.git`、編譯產物與缺 `.bbl`（唯讀、不刪檔）；`research-figure` 的 `audit_figure.py` 加點陣圖、四周空白、圖中字對圖說字級三項檢查。借鑑 zlab writing-guide WG12、figure-guide FG2–FG4（無授權檔，只借思路）。

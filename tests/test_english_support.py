@@ -17,6 +17,7 @@ KNOWLEDGE_EN = {
     "argument-discipline.md",
     "cs-experiments.md",
     "en-academic-style.md",
+    "ml-conference-style.md",
     "output-glossary.md",
     "statistical-reporting.md",
     "venues.md",

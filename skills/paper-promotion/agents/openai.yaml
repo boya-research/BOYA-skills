@@ -1,0 +1,4 @@
+interface:
+  display_name: "發表後推廣"
+  short_description: "把已公開的論文改寫成長串文、部落格、專案頁與講稿草稿，主張不超過論文、不代發"
+  default_prompt: "使用 $paper-promotion 把我已接收的論文整理成一串社群貼文和一篇部落格草稿。"

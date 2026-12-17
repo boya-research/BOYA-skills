@@ -12,6 +12,10 @@
 畫布不得不寬於最終寬度時，用 printed_pt() 先算縮小後的字級。柱、箱、區間帶用 lighten() 淡填色配原色邊；
 正負偏差用 diverging_colors()（中心為中性色）。這三個工具的做法借鑑 vivid-illustration-skill 的配色與字級規則
 （只借方法，原創撰寫，未使用對方色板數值）。
+
+nice_ticks(lo, hi) 給整齊的刻度（30、50、70，而不是 30.3、50.8），任何樣式都可用。
+選用的 ML 會議風格包（作者指定才用，見 knowledge/ml-conference-style.md）：apply_style(pack="ml-conference")
+加淡虛線格線、刻度與圖例字級和內文同級；配色不變。思路借鑑 zlab figure-guide（只借思路，未採用其色碼）。
 """
 
 from __future__ import annotations
@@ -89,8 +93,36 @@ def diverging_colors(n: int = 7, low: str = "#0072B2", high: str = "#D55E00",
     return out
 
 
-def style_params(base_pt: float = 7.0) -> dict:
-    return {
+PACKS = ("ml-conference",)
+
+
+def nice_ticks(lo: float, hi: float, target: int = 5) -> list[float]:
+    """回傳落在 [lo, hi] 內的整齊刻度（步長為 1、2、2.5、5 乘 10 的次方，個數最接近 target）。
+
+    用法：ax.set_yticks(nice_ticks(*ax.get_ylim()))。
+    """
+    import math
+
+    if not (math.isfinite(lo) and math.isfinite(hi)) or hi <= lo or target < 2:
+        raise ValueError("需要 lo < hi 的有限數值，target 至少 2")
+    base = math.floor(math.log10((hi - lo) / target))
+    best: list[float] = []
+    for power in (base - 1, base, base + 1):
+        for mult in (1, 2, 2.5, 5):
+            step = mult * 10 ** power
+            first = math.ceil(lo / step - 1e-9)
+            last = math.floor(hi / step + 1e-9)
+            ticks = [round(k * step, 10) for k in range(first, last + 1)]
+            if len(ticks) >= 2 and (not best or abs(len(ticks) - target) < abs(len(best) - target)
+                                    or (abs(len(ticks) - target) == abs(len(best) - target) and step > best[1] - best[0])):
+                best = ticks
+    return best
+
+
+def style_params(base_pt: float = 7.0, pack: str | None = None) -> dict:
+    if pack is not None and pack not in PACKS:
+        raise ValueError(f"未知的風格包：{pack}；可用 {PACKS}")
+    params = {
         "pdf.fonttype": 42, "ps.fonttype": 42, "svg.fonttype": "none",
         "font.size": base_pt, "axes.labelsize": base_pt, "axes.titlesize": base_pt,
         "xtick.labelsize": base_pt - 1, "ytick.labelsize": base_pt - 1, "legend.fontsize": base_pt - 1,
@@ -100,13 +132,20 @@ def style_params(base_pt: float = 7.0) -> dict:
         "axes.prop_cycle": None, "legend.frameon": False,
         "savefig.bbox": "tight", "savefig.pad_inches": 0.02, "figure.dpi": 150, "savefig.dpi": 600,
     }
+    if pack == "ml-conference":
+        params.update({
+            "axes.grid": True, "axes.axisbelow": True, "grid.linestyle": "--", "grid.linewidth": 0.4,
+            "grid.alpha": 0.5, "grid.color": "#B0B0B0",
+            "xtick.labelsize": base_pt, "ytick.labelsize": base_pt, "legend.fontsize": base_pt,
+        })
+    return params
 
 
-def apply_style(base_pt: float = 7.0) -> None:
+def apply_style(base_pt: float = 7.0, pack: str | None = None) -> None:
     import matplotlib as mpl
     from cycler import cycler
 
-    params = style_params(base_pt)
+    params = style_params(base_pt, pack)
     params["axes.prop_cycle"] = cycler(color=OKABE_ITO)
     # 逐字回退只在 font.family 列出具體字型時生效，所以只放本機真的有裝的。
     from matplotlib import font_manager

@@ -50,3 +50,7 @@
 - **MINOR**：文法、格式、小的呈現問題。
 
 LaTeX 與排版細項（溢出、浮動體位置、交叉引用壞掉、表格超寬）列在 MINOR，除非影響篇幅或匿名。
+
+## E. ML 會議風格包（選用）
+
+作者指定時，把 [knowledge/ml-conference-style.md](../../../knowledge/ml-conference-style.md) 當附加清單，結果另列一欄「建議」，不併入必改、也不影響嚴重度。當屆官方規定優先；期刊稿與文科稿不套用。

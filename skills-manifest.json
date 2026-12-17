@@ -2,7 +2,7 @@
   "schema_version": 1,
   "name": "boya",
   "version": "2.7.0",
-  "skill_count": 25,
+  "skill_count": 26,
   "skills": [
     { "id": "boya", "role": "entry", "stage": 0 },
     { "id": "research-record", "role": "optional", "stage": 0 },
@@ -28,6 +28,7 @@
     { "id": "paper-watch", "role": "workflow", "stage": 2 },
     { "id": "research-code", "role": "workflow", "stage": 6 },
     { "id": "systematic-review", "role": "workflow", "stage": 4 },
-    { "id": "patent-draft", "role": "workflow", "stage": 14 }
+    { "id": "patent-draft", "role": "workflow", "stage": 14 },
+    { "id": "paper-promotion", "role": "workflow", "stage": 16 }
   ]
 }

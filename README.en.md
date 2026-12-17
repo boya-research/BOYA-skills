@@ -21,7 +21,7 @@ it does not make up literature, ghostwrite conclusions, pick the good-looking re
 [![Stars](https://img.shields.io/github/stars/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=ffca28)](https://github.com/DylanChiang-Dev/BOYA-skills/stargazers)
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-25-7e57c2?style=for-the-badge)](#-the-25-skills)
+[![Skills](https://img.shields.io/badge/skills-26-7e57c2?style=for-the-badge)](#-the-26-skills)
 [![version](https://img.shields.io/badge/version-2.7.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![English](https://img.shields.io/badge/English-Supported-e4002b?style=for-the-badge)](#-using-boya-in-english)
 
@@ -58,7 +58,7 @@ Boya's highest design principle is **human-in-the-loop**: the workflow can hand 
 
 ## 🗺️ Workflow map
 
-From an idea to a paper that can be submitted, twenty-five skills each cover one stretch, with `boya` navigating on top. The research design gate does not split by humanities and science. It looks at what the conclusions rest on: interpreting materials or interviews and questionnaires go to research design; running experiments or code to compare results goes to experiment design and analysis; a study with both takes both routes, and they meet again at the outline:
+From an idea to a paper that can be submitted, twenty-six skills each cover one stretch, with `boya` navigating on top. The research design gate does not split by humanities and science. It looks at what the conclusions rest on: interpreting materials or interviews and questionnaires go to research design; running experiments or code to compare results goes to experiment design and analysis; a study with both takes both routes, and they meet again at the outline:
 
 ```mermaid
 flowchart TD
@@ -86,9 +86,9 @@ flowchart TD
     RR{{research-record<br/>optional project file}} -.syncs checkpoints once turned on.-> RM
 ```
 
-## 📦 The 25 skills
+## 📦 The 26 skills
 
-> **One entry point plus twenty-four dedicated skills makes twenty-five.** You only need to call `boya` first and it hands off automatically; experienced users can still call any dedicated skill directly. The real-case evidence from 1.0 is kept. 2.0 added claim auditing, the optional research file, approved local revision, and one-question-at-a-time onboarding; what each skill has actually been run on is recorded as it is in [`VERIFICATION.md`](VERIFICATION.md).
+> **One entry point plus twenty-five dedicated skills makes twenty-six.** You only need to call `boya` first and it hands off automatically; experienced users can still call any dedicated skill directly. The real-case evidence from 1.0 is kept. 2.0 added claim auditing, the optional research file, approved local revision, and one-question-at-a-time onboarding; what each skill has actually been run on is recorded as it is in [`VERIFICATION.md`](VERIFICATION.md).
 
 ### Core · one per stage
 
@@ -114,6 +114,7 @@ flowchart TD
 | [`paper-watch`](skills/paper-watch) | Tracking new papers: scans new papers against your research profile when called, de-duplicates, tiers by relevance, and flags possible overlap; no automatic scheduling, and candidates come only from real queries | New papers |
 | [`patent-draft`](skills/patent-draft) | Paper to patent first draft: reminds you about the timing of disclosure first, then turns the paper into a technical disclosure and first drafts of claims and description for a China invention patent; uses the author's material only, gives no legal advice, and goes to a patent agent for review | Patent |
 | [`systematic-review`](skills/systematic-review) | Systematic review: locks the protocol first under PRISMA 2020, two independent screeners plus the researcher's ruling, fixed exclusion codes, seed studies to check for misses, and flow-diagram numbers calculated from the record files | Systematic review |
+| [`paper-promotion`](skills/paper-promotion) | Promotion after publication: once the paper is public or accepted, drafts a social media thread, a blog or newsletter post, a project page, a talk video script, a code release README, or a policy brief; checks the timing of disclosure first, ties every sentence to the paper and never claims more than the paper; no invented links or praise, and never posts for the author | Promotion |
 | [`ai-use-disclosure`](skills/ai-use-disclosure) | AI use disclosure: inventory of use → plagiarism / ghostwriting / assistance → an honest, specific statement in the target institution's format → a trail as your own evidence | Disclosure |
 
 ### Finishing · the final version
@@ -145,7 +146,7 @@ What is public at present is a macOS Apple Silicon Preview. For Windows, Intel M
 Open Codex, Claude Code, or OpenCode and paste in this sentence:
 
 ```text
-Install all 25 Boya skills for me from https://github.com/DylanChiang-Dev/BOYA-skills, not just reference-check. First work out the current agent environment and the available skills directory, tell me which paths you will write to, and run the installation only after I confirm.
+Install all 26 Boya skills for me from https://github.com/DylanChiang-Dev/BOYA-skills, not just reference-check. First work out the current agent environment and the available skills directory, tell me which paths you will write to, and run the installation only after I confirm.
 ```
 
 Common target paths:
@@ -154,7 +155,7 @@ Common target paths:
 - Codex: global `~/.agents/skills/`; within a project `.agents/skills/`; if you use Codex's built-in `$skill-installer`, it may also write to `$CODEX_HOME/skills/` (commonly `~/.codex/skills/` by default)
 - Claude Code: global `~/.claude/skills/`; within a project `.claude/skills/`
 
-Only when you want a single skill should you change "all 25 Boya skills" to a specific skill name, for example `reference-check`.
+Only when you want a single skill should you change "all 26 Boya skills" to a specific skill name, for example `reference-check`.
 
 ### Option 3: use the installer (repeatable, keeps your changes)
 
@@ -191,7 +192,7 @@ mkdir -p .opencode/skills
 cp -r BOYA-skills/skills/* .opencode/skills/
 ```
 
-After installing you should see all 25 Boya skills; start from `boya`. If your environment also has a fully automatic research agent, do not use it in place of Boya's hard gates for human decisions.
+After installing you should see all 26 Boya skills; start from `boya`. If your environment also has a fully automatic research agent, do not use it in place of Boya's hard gates for human decisions.
 
 **Codex global install (available to all projects)**
 
@@ -238,7 +239,7 @@ Once installed, trigger skills in Claude Code in natural language, for example: 
 
 From 2.6.0, English-speaking users can use the whole of Boya without reading Chinese (for what has been tested, see the 2026-12-13 row of [`VERIFICATION.md`](VERIFICATION.md)).
 
-- **Invoke in English**: the description of each of the 25 skills carries English trigger phrases, for example "check my references," "review my paper," "take me through my research"; `ROUTER.md` lists them too.
+- **Invoke in English**: the description of every skill carries English trigger phrases, for example "check my references," "review my paper," "take me through my research"; `ROUTER.md` lists them too.
 - **Replies in English**: the shared preflight has a language rule: whatever language you write in, the reply uses it. Fixed labels such as Must fix / Debatable / Misreading or Verified / To be supplied follow [`knowledge/en/output-glossary.md`](knowledge/en/output-glossary.md).
 - **English templates and knowledge cards**: [`templates/en/`](templates/en) has 17 English templates, and [`knowledge/en/`](knowledge/en) has the English knowledge cards and a card of symptoms in English academic writing.
 - **What has not changed**: the rule files that agents read (`SKILL.md`, `references/`) exist in Traditional Chinese only, and the rules, hard stops, and requirements to keep a trail are the same in every language. The terminal output of scripts bundled with skills is still in Chinese, and the agent reports it in English.
@@ -296,7 +297,7 @@ From 2026-12-18, Boya no longer labels skills as Draft, Beta, or Stable; changes
 - **Chinese first, usable in English, humanities and science alike**: designed for Chinese-language research settings (including the citation and policy context of academia in Taiwan), and from 2.6.0 it can be invoked in English with English output. Interviews, texts, and policy research in the humanities and social sciences, and experiments and evaluation in science, engineering, and computational research, all have matching procedures.
 - **Fixed in advance, reported as it is**: experiments lock their decision rules before the formal run, changes after locking leave a deviation record, and results that did not pass are written up.
 - **A light reference layer**: `VERIFICATION.md` gathers the tested evidence; `knowledge/` holds quick-reference cards on venues, academic writing, and experiments with large language models; `templates/` holds fill-in skeletons for papers and defenses. Each has an English version under `en/`.
-- **A verifiable version contract**: `skills-manifest.json` fixes the version number, the 25 technical IDs, the roles, and the order of the workflow, for Desktop, the website, and the book manuscript to check against.
+- **A verifiable version contract**: `skills-manifest.json` fixes the version number, the 26 technical IDs, the roles, and the order of the workflow, for Desktop, the website, and the book manuscript to check against.
 - **No heavy automation framework**: no `_shared/` fragments, no `manifest.yaml` shard loading, no long-running multi-agent orchestrator; only when a skill really grows too long to read is a small amount of shared material moved out.
 
 ## 💬 Join the discussion
@@ -346,7 +347,7 @@ The thinking behind the workflow was inspired by the following public projects a
 - **Nam, Yoon, et al. (2026)**, *ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI*, [arXiv:2609.19644](https://arxiv.org/abs/2609.19644) (Google Cloud AI Research): calibrating the evaluation pipeline with public models, attributing gains to the proposed design and not to generic tricks, separating reading for revision from reading for acceptance, and layered integrity audits; its fully automatic closed loop is the opposite of Boya's human-in-the-loop principle and is not adopted
 - [**vivid-illustration-skill**](https://github.com/yjz211/vivid-illustration-skill) (yjz211): inspiration for looking at the data before choosing a figure, comparing two ways of drawing first, requiring a data basis for statistical layers, converting font size at final width, at most three rounds of figure fixes, and two candidate architecture diagrams for the author to choose from; its license forbids derivative works, so Boya borrowed methods only and wrote everything originally
 - [**FriendsDontLetFriends**](https://github.com/cxli233/FriendsDontLetFriends) (Chenxin Li, MIT): inspiration for the checks on "which figures not to draw this way, and what to use instead"; the code, demo data, and previews of Boya's figure template library are all original
-- [**writing-guide**](https://github.com/zlab-princeton-internal/writing-guide) and [**figure-guide**](https://github.com/zlab-princeton-internal/figure-guide) (Zhuang Liu, Princeton): inspiration for the clean-up check before publishing LaTeX source, and for figure rules such as vector output, cropping white space, and figure text no smaller than the caption. These repositories have no license file; Boya borrows only the ideas and writes and implements everything originally, without copying their text or example figures
+- [**writing-guide**](https://github.com/zlab-princeton-internal/writing-guide) and [**figure-guide**](https://github.com/zlab-princeton-internal/figure-guide) (Zhuang Liu, Princeton): inspiration for the clean-up check before publishing LaTeX source, figure rules such as vector output and figure text no smaller than the caption, the optional ML conference style pack, and promotion after publication. These repositories have no license file; Boya borrows only the ideas and writes and implements everything originally, without copying their text or example figures
 - [**Sida Peng's public research notes**](https://pengsida.notion.site/c1a22465a0fa4b15a12985223916048e): inspiration for methods of paragraph writing (topic sentence first, reverse outlining); only the ideas were borrowed, and the rules and prose are original
 
 > Only directions of thought and ways of framing problems were borrowed. **Prompts, structure, and cases are all original**: no content paraphrased, no prompts copied, no screenshots used. That sense of proportion is also the academic integrity this library holds to.

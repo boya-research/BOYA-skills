@@ -70,6 +70,7 @@
 
 - **措辭**：改英文稿時，依句子功能與證據強度選句型，見 [phrasebank.md](phrasebank.md)；結果動詞的強度照證據表，不加強也不削弱作者的主張。
 - **排版小問題**：LaTeX 稿可先跑 `scripts/latex_lint.py main.tex sections/*.tex --log build/main.log`，列出未跳脫的 %、缺 `~`、直式引號、\label 位置、未定義引用、負值 \vspace、殘留 TODO，以及 log 裡的超出版心、浮動體太大、未定義引用或文獻。工具只提示，改不改由作者決定。
+- **ML 會議風格包（選用）**：作者指定時加 `--style ml-conference`，對照 [knowledge/ml-conference-style.md](../../../knowledge/ml-conference-style.md) 列出標題、相關工作位置、縮寫、自誇詞、破折號、精度與未附引用的共識宣稱等建議。全部只是建議，當屆官方規定優先；期刊稿與文科稿不套用。參考文獻數量只是提醒，不得為湊數加文獻。
 - **浮動體版面**：圖表擠成一頁或標題被留在頁尾時，先看編譯 log 與實際頁面，再調圖的長寬比或位置；不要為了省頁數把圖縮到字看不清（字級照 `research-figure` 的最終寬度檢查）。
 
 ## G. 主張強度校準

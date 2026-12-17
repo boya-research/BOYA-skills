@@ -21,7 +21,7 @@ Boya はテーマの絞り込み、引用確認、文献読解、方法と実験
 [![Stars](https://img.shields.io/github/stars/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=ffca28)](https://github.com/DylanChiang-Dev/BOYA-skills/stargazers)
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-25-7e57c2?style=for-the-badge)](#-25-個の-skill)
+[![Skills](https://img.shields.io/badge/skills-26-7e57c2?style=for-the-badge)](#-26-個の-skill)
 [![version](https://img.shields.io/badge/version-2.7.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![日本語](https://img.shields.io/badge/日本語-Aligned-e4002b?style=for-the-badge)](#)
 
@@ -58,7 +58,7 @@ Boya の最上位の設計原則は**ヒューマン・イン・ザ・ループ�
 
 ## 🗺️ ワークフローマップ
 
-一つのアイデアから投稿可能な論文まで、25 個の skill がそれぞれ一区間を担当し、`boya` が最上層でナビゲートします。研究設計の関門は文系・理系では分けず、結論が何に支えられるかで分けます。資料の解釈やインタビュー・質問紙は研究設計へ、実験やプログラムで結果を比べる研究は実験設計と結果判読へ。両方ある場合は両方を通り、アウトラインで合流します：
+一つのアイデアから投稿可能な論文まで、26 個の skill がそれぞれ一区間を担当し、`boya` が最上層でナビゲートします。研究設計の関門は文系・理系では分けず、結論が何に支えられるかで分けます。資料の解釈やインタビュー・質問紙は研究設計へ、実験やプログラムで結果を比べる研究は実験設計と結果判読へ。両方ある場合は両方を通り、アウトラインで合流します：
 
 ```mermaid
 flowchart TD
@@ -86,9 +86,9 @@ flowchart TD
     RR{{research-record<br/>任意のプロジェクトファイル}} -.有効化後にチェックポイントを同期.-> RM
 ```
 
-## 📦 25 個の skill
+## 📦 26 個の skill
 
-> **入口 1 つ＋専用 skill 24 個＝25 個**。まず `boya` を呼ぶだけで自動的に引き継がれます。慣れた利用者は専用 skill を直接呼ぶこともできます。1.0 の実例による証拠は保持しています。2.0 で主張の照合、任意の研究ファイル、承認後の部分修正、一問ずつの初心者案内を追加し、各 skill が実際にどの材料で実行されたかは、ありのまま [`VERIFICATION.md`](VERIFICATION.md) に記録しています。
+> **入口 1 つ＋専用 skill 25 個＝26 個**。まず `boya` を呼ぶだけで自動的に引き継がれます。慣れた利用者は専用 skill を直接呼ぶこともできます。1.0 の実例による証拠は保持しています。2.0 で主張の照合、任意の研究ファイル、承認後の部分修正、一問ずつの初心者案内を追加し、各 skill が実際にどの材料で実行されたかは、ありのまま [`VERIFICATION.md`](VERIFICATION.md) に記録しています。
 
 ### コア · 一段階に一つ
 
@@ -114,6 +114,7 @@ flowchart TD
 | [`paper-watch`](skills/paper-watch) | 新着論文の追跡：呼ばれたときに研究プロファイルに沿って新着論文を走査し、重複を除き、関連度で分け、テーマが重なりそうなものに印を付ける。自動スケジュールはせず、候補はすべて実際の検索から | 新着論文 |
 | [`patent-draft`](skills/patent-draft) | 論文から特許草稿へ：公開の時期を先に注意喚起し、論文を中国の発明特許向けの技術開示書、請求項と明細書の初稿に整理。著者の材料だけを使い、法的助言はせず、弁理士の審査に回す | 特許 |
 | [`systematic-review`](skills/systematic-review) | システマティックレビュー：PRISMA 2020 に沿ってプロトコルを先にロックし、独立した二名のスクリーニングと研究者の裁定、固定の除外コード、シード研究による漏れの確認、フロー図の数値は記録ファイルから算出 | システマティックレビュー |
+| [`paper-promotion`](skills/paper-promotion) | 発表後の広報：論文が公開または採録された後、SNS のスレッド、ブログやニュースレター記事、プロジェクトページ、解説動画の台本、コード公開の README、政策向け要約の草稿を作る。公開の時期を先に確認し、各文を論文の位置に対応させ、論文より強く主張しない。リンクや評価を作らず、代わりに投稿しない | 広報 |
 | [`ai-use-disclosure`](skills/ai-use-disclosure) | AI 利用の開示：利用の棚卸し → 剽窃／代筆／補助の三分類 → 対象機関の様式に沿った正直で具体的な声明 → 自分の証拠となる記録 | 開示 |
 
 ### 仕上げ · 最終稿の段階
@@ -145,7 +146,7 @@ flowchart TD
 Codex、Claude Code、OpenCode を開き、次の文を貼り付けます：
 
 ```text
-https://github.com/DylanChiang-Dev/BOYA-skills から Boya skills を 25 個すべてインストールしてください。reference-check だけではありません。まず現在の agent 環境と利用可能な skills ディレクトリを判断し、書き込むパスを説明して、私が確認してから実行してください。
+https://github.com/DylanChiang-Dev/BOYA-skills から Boya skills を 26 個すべてインストールしてください。reference-check だけではありません。まず現在の agent 環境と利用可能な skills ディレクトリを判断し、書き込むパスを説明して、私が確認してから実行してください。
 ```
 
 よくある書き込み先：
@@ -154,7 +155,7 @@ https://github.com/DylanChiang-Dev/BOYA-skills から Boya skills を 25 個す�
 - Codex：グローバル `~/.agents/skills/`、プロジェクト内 `.agents/skills/`。Codex 内蔵の `$skill-installer` を使う場合は `$CODEX_HOME/skills/`（既定では多くの場合 `~/.codex/skills/`）に書き込むこともあります
 - Claude Code：グローバル `~/.claude/skills/`、プロジェクト内 `.claude/skills/`
 
-単一の skill だけを入れたいときに限り、「25 個すべて」を具体的な skill 名（例：`reference-check`）に変えてください。
+単一の skill だけを入れたいときに限り、「26 個すべて」を具体的な skill 名（例：`reference-check`）に変えてください。
 
 ### 方法 3：インストーラを使う（繰り返し実行でき、あなたの変更を保持）
 
@@ -191,7 +192,7 @@ mkdir -p .opencode/skills
 cp -r BOYA-skills/skills/* .opencode/skills/
 ```
 
-インストール後は 25 個すべての Boya skills が見えるはずです。`boya` から始めてください。環境に全自動の研究 agent が別にある場合、それで Boya の人による決定のハードゲートを置き換えないでください。
+インストール後は 26 個すべての Boya skills が見えるはずです。`boya` から始めてください。環境に全自動の研究 agent が別にある場合、それで Boya の人による決定のハードゲートを置き換えないでください。
 
 **Codex グローバルインストール（すべてのプロジェクトで利用可）**
 
@@ -238,7 +239,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 
 2.6.0 から、英語の利用者は中国語が分からなくても Boya 一式を使えます（検証した範囲は [`VERIFICATION.md`](VERIFICATION.md) の 2026-12-13 の行）。
 
-- **英語で呼び出せる**：25 個の skill の説明に英語のトリガーフレーズ（例："check my references"、"review my paper"、"take me through my research"）を加え、`ROUTER.md` にも列挙しました。
+- **英語で呼び出せる**：各 skill の説明に英語のトリガーフレーズ（例："check my references"、"review my paper"、"take me through my research"）を加え、`ROUTER.md` にも列挙しました。
 - **英語で回答する**：共通の前置きに言語ルールを追加しました。利用者が書いた言語で回答します。Must fix／Debatable／Misreading や Verified／To be supplied などの固定ラベルは [`knowledge/en/output-glossary.md`](knowledge/en/output-glossary.md) の英語表記に従います。
 - **英語のテンプレートとナレッジカード**：[`templates/en/`](templates/en) に英語テンプレート 17 点、[`knowledge/en/`](knowledge/en) に英語のナレッジカードと英語学術文の症状カードがあります。
 - **変わらないもの**：agent が読むルール本体（`SKILL.md`、`references/`）は繁体字中国語の一系統だけで、鉄則、ハードストップ、記録を残す要件はどの言語でも同じです。skill 付属スクリプトの端末出力は中国語のままで、agent が英語に直して報告します。
@@ -321,7 +322,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 - **中国語優先、英語でも利用可、文理両対応**：中国語圏の研究場面（台湾の学術環境における引用と政策の文脈を含む）向けに設計し、2.6.0 から英語で呼び出して英語で出力できます。人文社会系のインタビュー・テキスト・政策研究にも、理工・計算系の実験と評価にも対応する手順があります。
 - **事前に固定し、ありのまま報告**：実験は判定ルールをロックしてから本番を走らせ、ロック後の変更は逸脱記録に残し、通らなかった結果もそのまま書きます。
 - **軽量な参照層**：`VERIFICATION.md` に実測の証拠をまとめ、`knowledge/` に venue、学術文、大規模言語モデル実験の早見カード、`templates/` に論文と口頭試問の骨組みを置きます。それぞれ `en/` に英語版があります。
-- **検証可能なバージョン契約**：`skills-manifest.json` が版番号、25 個の技術 ID、役割、ワークフローの順序を固定し、Desktop、ウェブサイト、書籍原稿の同期確認に使います。
+- **検証可能なバージョン契約**：`skills-manifest.json` が版番号、26 個の技術 ID、役割、ワークフローの順序を固定し、Desktop、ウェブサイト、書籍原稿の同期確認に使います。
 - **重い自動化フレームワークは作らない**：`_shared/` fragments、`manifest.yaml` の分割読み込み、長時間動くマルチ agent オーケストレータは導入しません。ある skill が本当に読めないほど長くなった場合に限り、少量の共有材料を外に出します。
 
 ## 💬 ディスカッションに参加
@@ -371,7 +372,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 - **Nam, Yoon, et al.（2026）**, *ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI*, [arXiv:2609.19644](https://arxiv.org/abs/2609.19644)（Google Cloud AI Research）：公開モデルで評価手順を較正すること、向上を汎用の技巧ではなく提案した設計に帰属させること、修正用と受け入れ用の審読を分けること、誠実性監査の層別。全自動の閉ループは Boya のヒューマン・イン・ザ・ループの原則と逆であり、採用しません
 - [**vivid-illustration-skill**](https://github.com/yjz211/vivid-illustration-skill)（yjz211）：図を選ぶ前にデータを見る、二つの描き方を先に比べる、統計のレイヤーにはデータの根拠を求める、最終幅で文字サイズを換算する、図の修正は最大三回、構成図は二案を出して著者が選ぶ、といった作図のやり方の着想。先方のライセンスは派生物を禁じているため、Boya は方法だけを借り、すべて独自に書いています
 - [**FriendsDontLetFriends**](https://github.com/cxli233/FriendsDontLetFriends)（Chenxin Li，MIT）：「こう描いてはいけない図と、代わりに使うべきもの」の点検の着想。Boya の図表テンプレート集のコード、デモデータ、プレビュー図はすべてオリジナルです
-- [**writing-guide**](https://github.com/zlab-princeton-internal/writing-guide) と [**figure-guide**](https://github.com/zlab-princeton-internal/figure-guide)（Zhuang Liu、Princeton）：LaTeX ソース公開前の整理チェック、およびベクター出力・周囲の余白の切り取り・図中の文字をキャプションより小さくしないといった作図ルールの着想。これらのリポジトリにはライセンスファイルがないため、Boya は考え方だけを借り、文章と実装はすべて独自に作成し、本文や例示図は複製していません
+- [**writing-guide**](https://github.com/zlab-princeton-internal/writing-guide) と [**figure-guide**](https://github.com/zlab-princeton-internal/figure-guide)（Zhuang Liu、Princeton）：LaTeX ソース公開前の整理チェック、ベクター出力や図中の文字をキャプションより小さくしないといった作図ルール、任意の ML 学会スタイルパック、発表後の広報の着想。これらのリポジトリにはライセンスファイルがないため、Boya は考え方だけを借り、文章と実装はすべて独自に作成し、本文や例示図は複製していません
 - [**彭思達の公開研究ノート**](https://pengsida.notion.site/c1a22465a0fa4b15a12985223916048e)：段落の書き方（主題文を先頭に、逆アウトライン）の着想。考え方だけを借り、ルールと文章は独自に書き直しています
 
 > 借りたのは考え方の方向と問題意識だけで、**プロンプト、構成、事例はすべて独自に作成**しています。内容の言い換えも、prompt の複写も、スクリーンショットの使用もありません。この節度も、このライブラリが守る学術的誠実さです。

@@ -32,7 +32,7 @@
 
 ## 作圖樣式
 
-Python 用 `scripts/plot_style.py`（`apply_style()`、`figsize(85)`、`method_colors([...])`），R 用 `scripts/theme_boya.R`（`theme_boya()`、`boya_colors()`）：以最終寬度作圖、嵌入 TrueType 字型、色盲友善配色、同一方法全文同色。寬度與字級以 venue 規定為準。
+Python 用 `scripts/plot_style.py`（`apply_style()`、`figsize(85)`、`method_colors([...])`），R 用 `scripts/theme_boya.R`（`theme_boya()`、`boya_colors()`）：以最終寬度作圖、嵌入 TrueType 字型、色盲友善配色、同一方法全文同色。寬度與字級以 venue 規定為準。刻度用 `nice_ticks()` 取整齊數字。作者指定 ML 會議風格包時改用 `apply_style(pack="ml-conference")`（淡虛線格線、刻度字與內文同級），其餘規則見 [knowledge/ml-conference-style.md](../../../knowledge/ml-conference-style.md)；配色不變。
 
 ## 自動檢查
 

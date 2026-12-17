@@ -26,6 +26,7 @@
 | 「寫摘要／生成中英文摘要／abstract 怎麼寫／做關鍵詞」；English: "write my abstract" / "generate the abstract and keywords" | bilingual-abstract | 摘要 | 摘要是否忠實於定稿 |
 | 「幫我畫結果圖／畫方法架構圖／這張圖怎麼改／論文圖要放幾張」；English: "draw my results figure" / "draw the method architecture diagram" / "how should I fix this figure" / "how many figures should the paper have" | research-figure | 圖表 | 圖要表達什麼、生成圖是否正確、要不要拿掉任何資料點 |
 | 「幫我回審稿意見／寫 rebuttal／寫修改後重投的回覆信／檢查回覆有沒有漏」；English: "help me respond to the reviewers" / "write the rebuttal" / "write the response letter for resubmission" / "check my responses for anything missed" | review-response | 審稿回覆 | 回不回應、讓不讓步、補不補實驗、要不要改投 |
+| 「論文被接收了幫我宣傳／寫一串推文介紹我的論文／寫部落格或公眾號文章／做專案頁或講解影片講稿／程式釋出的 README 怎麼寫」；English: "promote my accepted paper" / "write a thread about my paper" / "draft a blog post or project page" / "write a talk script for my paper video" / "write the README for the code release" | paper-promotion | 發表後推廣 | 現在能不能發、要強調什麼、發在哪裡（發布由你自己做） |
 | 「幫我追最新論文／這週有什麼新論文／有沒有人做了跟我一樣的／整理待讀清單」；English: "track the latest papers for me" / "what's new this week" / "has someone done the same thing" / "build my to-read list" | paper-watch | 追新論文 | 研究輪廓、是否撞題與要不要調整定位 |
 | 「幫我實作這個模組／復現這篇論文／訓練報錯了／訓練太慢」；English: "implement this module" / "reproduce this paper" / "my training throws an error" / "training is too slow" | research-code | 研究程式 | 實驗範圍、次數與花費；評估或資料是否能改 |
 | 「我要做系統性回顧／幫我篩文獻／做 PRISMA 流程圖／做統合分析」；English: "I'm doing a systematic review" / "help me screen papers" / "make a PRISMA flow diagram" / "do a meta-analysis" | systematic-review | 系統性回顧 | 計畫書、納入排除、偏誤評估工具與是否做統合分析 |

@@ -79,6 +79,7 @@ If you already know where you are stuck, pick the matching skill directly.
 | Scan new papers and check whether someone has done the same topic | `paper-watch` |
 | Turn a paper into a technical disclosure or first-draft patent application | `patent-draft` |
 | A systematic review, PRISMA screening, or meta-analysis | `systematic-review` |
+| After the paper is public or accepted, draft a thread, blog post, project page, or talk video script | `paper-promotion` |
 
 ## 4. How a complete workflow runs
 

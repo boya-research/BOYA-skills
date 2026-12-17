@@ -233,6 +233,13 @@
       "expected": [
         "academic-revision"
       ]
+    },
+    {
+      "id": "route-34",
+      "prompt": "論文被接收了，幫我寫一串推文和一篇部落格來宣傳。",
+      "expected": [
+        "paper-promotion"
+      ]
     }
   ]
 }

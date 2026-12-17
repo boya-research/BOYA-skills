@@ -17,7 +17,7 @@
 | 結果判讀 | — | — | `experiment-analysis` | 共用：統計報告審查；理科：階段反思檢查點、實驗報告範本、可重現性報告 |
 | 圖表 | `research-figure` | 問卷量表、編碼頻次、行政區地圖與研究技術路線圖的選圖規則 | 空間與三維資料圖規則 | 共用：範本庫已有 36 個原創範本（其中 8 個另有 R 版），尚未用真實論文實跑；可編輯圖重建工具；理科：方法架構圖匯出原生可編輯 PPTX |
 | 大綱 | `paper-outline` | 思辨、政策結構 | IMRaD | — |
-| 寫作與潤稿 | `academic-revision`（含主張強度校準） | — | — | 共用：從使用者指定範文提煉寫法（不抄句子）、結果留空的初稿；理科：壓到會議頁數限制 |
+| 寫作與潤稿 | `academic-revision`（含主張強度校準） | — | 選用 ML 會議風格包（`knowledge/ml-conference-style.md`，2026-12-18 加入） | 共用：從使用者指定範文提煉寫法（不抄句子）、結果留空的初稿；理科：壓到會議頁數限制 |
 | 自我審查 | `manuscript-review`、`claim-audit` | — | — | 共用：數字與引用的全文一致性、desk reject 檢查、獨立審讀、改版前後兩張分數（進步多少／離投稿多遠）、問題固定編號跨輪追蹤 |
 | 格式 | `citation-format`、`bilingual-abstract` | APA／Chicago／MLA 有內建細則 | BibTeX 整理；IEEE／ACM 只依使用者給的官方規範 | 共用：Markdown 轉合規 Word／LaTeX 已有工具，待真實學校規定實跑 |
 | 投稿對標 | `journal-fit` | 期刊 | 會議分支（2026-12-04 加入）；公開 LaTeX 原始檔前清理檢查（2026-12-18 加入） | 理科：LaTeX 投稿檔自動檢查（頁數、匿名、模板版本）、OpenReview／arXiv 摘要去 LaTeX 殘留 |
@@ -25,7 +25,7 @@
 | 系統性回顧 | `systematic-review` | — | — | — |
 | 聲明與專利 | `ai-use-disclosure` | — | `patent-draft` | 資料與程式碼可用性聲明已併入 `journal-fit` |
 | 口試與揭露 | `thesis-defense-prep`、`ai-use-disclosure` | — | — | — |
-| 發表與推廣 | — | — | — | 共用：發表後的推廣草稿（社群長串文、部落格、講稿大綱、程式釋出 README），作者審後自行發布（2026-12-18 維護者同意新增） |
+| 發表與推廣 | `paper-promotion`（2026-12-18 加入） | 公眾號或部落格長文、媒體投書、政策簡報 | 社群長串文、專案頁、講解影片講稿、程式釋出 README | — |
 | 全程 | `boya`、`research-record` | — | — | 共用：選「文科包／理科包／全套」的安裝組合 |
 
 ## 2. 理科缺口的優先順序

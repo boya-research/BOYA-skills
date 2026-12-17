@@ -233,6 +233,13 @@
       "expected": [
         "academic-revision"
       ]
+    },
+    {
+      "id": "route-en-34",
+      "prompt": "My paper got accepted. Write a thread and a blog post to promote it.",
+      "expected": [
+        "paper-promotion"
+      ]
     }
   ]
 }

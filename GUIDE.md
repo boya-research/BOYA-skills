@@ -115,6 +115,7 @@ boya, I'm new to research and don't know where to start. Take me through it.
 | 掃描新論文、檢查有沒有人做了一樣的題目 | `paper-watch` |
 | 把論文整理成技術交底書或專利申請初稿 | `patent-draft` |
 | 做系統性回顧、PRISMA 篩選或統合分析 | `systematic-review` |
+| 論文公開或接收後，寫推文、部落格、專案頁或講解影片講稿 | `paper-promotion` |
 
 若你要讓 agent 自己判斷，請它先讀 [ROUTER.md](ROUTER.md)。
 

@@ -9,6 +9,22 @@ spec.loader.exec_module(mod)
 
 
 class PlotStyleTests(unittest.TestCase):
+    def test_nice_ticks_and_pack(self):
+        self.assertEqual(mod.nice_ticks(30.3, 96.9), [40, 50, 60, 70, 80, 90])
+        self.assertEqual(mod.nice_ticks(0, 1), [0.0, 0.25, 0.5, 0.75, 1.0])
+        self.assertEqual(mod.nice_ticks(80.1, 84.9), [81, 82, 83, 84])
+        for lo, hi in [(0.0013, 0.0098), (-3.2, 7.7), (1, 1000)]:
+            ticks = mod.nice_ticks(lo, hi)
+            self.assertTrue(lo <= ticks[0] and ticks[-1] <= hi and len(ticks) >= 2)
+        with self.assertRaises(ValueError):
+            mod.nice_ticks(5, 5)
+        plain, pack = mod.style_params(), mod.style_params(pack="ml-conference")
+        self.assertNotIn("axes.grid", plain)
+        self.assertTrue(pack["axes.grid"])
+        self.assertEqual(pack["xtick.labelsize"], pack["font.size"])
+        with self.assertRaises(ValueError):
+            mod.style_params(pack="unknown")
+
     def test_helpers(self):
         self.assertAlmostEqual(mod.figsize(85.0)[0], 85 / 25.4)
         colors = mod.method_colors(["A", "Ours", "B"], ours="Ours")
