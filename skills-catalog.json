@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "boya",
-  "version": "2.7.0",
+  "version": "2.8.0",
   "skillCount": 26,
   "skills": [
     {

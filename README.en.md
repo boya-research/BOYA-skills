@@ -22,7 +22,7 @@ it does not make up literature, ghostwrite conclusions, pick the good-looking re
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-26-7e57c2?style=for-the-badge)](#-the-26-skills)
-[![version](https://img.shields.io/badge/version-2.7.0-7e57c2?style=for-the-badge)](MEMORY.md)
+[![version](https://img.shields.io/badge/version-2.8.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![English](https://img.shields.io/badge/English-Supported-e4002b?style=for-the-badge)](#-using-boya-in-english)
 
 </div>
@@ -325,6 +325,7 @@ If this repository has helped you, give it a star, so that more graduate student
 | `2.5.0` | A library of figure templates: 36 original templates (8 with an R version, with demo data and previews), profiling the data before choosing a figure, comparing two ways of drawing, converting font size at final width, and reconciling against the figure list (all Draft); added the borrowing assessment for Best-Paper-Writing-Skill |
 | `2.6.0` | English invocation: English trigger phrases for all 25 skills, a language rule in the shared preflight (reply in the language the user writes in); an English glossary of fixed labels, 17 English templates, English knowledge cards, and a card of symptoms in English academic writing; an English routing quiz and one English case per skill; all four READMEs aligned and an English user guide added (all Draft) |
 | `2.7.0` | No more Draft / Beta / Stable validation states: changes ship as new versions, and what has been run is recorded as it is in the validation log. Fit to the venue adds a clean-up check before publishing LaTeX source (hidden passages, author notes, old files, `.git`); the research-figure checker also flags whole-figure raster images, excess white space, and figure text much smaller than the caption |
+| `2.8.0` | Promotion after publication (drafts social media posts, blog posts, project pages, talk scripts, and code READMEs once the paper is public; checks the timing of disclosure first, never claims more than the paper, never posts for the author), bringing the set to 26 skills; an optional ML conference style pack (writing checks and figure style, suggestions only); claim auditing adds a paragraph-by-paragraph mode for long manuscripts |
 
 Every version gets a git tag, and the changelog is in [`MEMORY.md`](MEMORY.md#changelog).
 

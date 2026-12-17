@@ -22,7 +22,7 @@ Boya 帮你磨题、查引用、读文献、设计方法与实验、判读结果
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-26-7e57c2?style=for-the-badge)](#二十六个-skill)
-[![version](https://img.shields.io/badge/version-2.7.0-7e57c2?style=for-the-badge)](MEMORY.md)
+[![version](https://img.shields.io/badge/version-2.8.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![繁体中文](https://img.shields.io/badge/繁體中文-First-e4002b?style=for-the-badge)](#)
 
 </div>
@@ -384,6 +384,7 @@ Bug、公开问题与功能建议请使用 [GitHub Issues](https://github.com/Dy
 | `2.5.0` | 科研图表模板库：36 个原创图表模板（8 个另有 R 版，附示例数据与预览）、选图前先摸清资料、两种画法比较、最终宽度字级换算与图集清单对帐（皆 Draft）；新增 Best-Paper-Writing-Skill 借鉴评估 |
 | `2.6.0` | 英文叫用：25 个 skill 加英文触发语，共同前置新增语言规则（用户用什么语言就用什么语言回复）；新增英文固定标记对照、17 份英文模板、英文知识卡与英文学术写作症状卡；英文路由小测验与每个 skill 一个英文案例；四语 README 对齐、新增英文使用手册（皆 Draft） |
 | `2.7.0` | 取消 Draft／Beta／Stable 验证状态，改版就升版，跑过什么照实记在验证记录；投稿对标新增公开 LaTeX 源文件前的清理检查（藏起来的段落、作者批注、旧文件、`.git`）；科研图表的检查工具加查整张位图、四周空白与图中字比图注小太多 |
+| `2.8.0` | 新增发表后推广（论文公开后起草社交平台贴文、博客、项目页、讲稿与代码说明，先查公开时机、主张不超过论文、不代发），全套增至 26 个 skill；选用的 ML 会议风格包（写作检查与作图样式，只给建议）；主张查核加长稿逐段查核 |
 
 每个版本打 git tag，CHANGELOG 记在 [`MEMORY.md`](MEMORY.md#changelog)。
 
