@@ -1,6 +1,6 @@
 ---
 name: claim-audit
-description: 逐條回源核驗承重主張是否被指定來源原文支持，並查全文數字與書目一致性。當使用者說「檢查這句引用有沒有支持」「核對數字或因果宣稱」「全文數字前後一致嗎」「投稿前查主張」時使用。每項判定必須有原文定位與查證日期；絕不編造，查無或無法取得即標註。 English — Source-by-source audit of weight-bearing claims, plus consistency of numbers and references across the text. Use when the user says "does this source support this sentence", "verify this number or causal claim", "are the numbers consistent throughout", "audit the claims before submission". Every verdict needs a source locator and a check date, and nothing is fabricated.
+description: 逐條回源核驗承重主張是否被指定來源原文支持，並查全文數字與書目一致性。當使用者說「檢查這句引用有沒有支持」「核對數字或因果宣稱」「全文數字前後一致嗎」「投稿前查主張」「逐段查證」「檢查全文漏查項目」時使用。每項判定必須有原文定位與查證日期；絕不編造，查無或無法取得即標註。 English — Source-by-source audit of weight-bearing claims, plus consistency of numbers and references across the text. Use when the user says "does this source support this sentence", "verify this number or causal claim", "are the numbers consistent throughout", "audit the claims before submission", "audit every paragraph", "check for missed claims". Every verdict needs a source locator and a check date, and nothing is fabricated.
 ---
 
 # 主張來源查核
@@ -60,6 +60,12 @@ python3 scripts/claim_audit.py gate claim-audit.json
 ### 第 5 步：把決定交回作者
 
 對 review／block 項逐筆列「收窄主張／刪除／補來源／回源」選項與代價。**僅使用者能決定**採取哪一種；未決定前不替他修稿，也不宣稱通過。
+
+## 長稿逐段查核
+
+要求逐段或全文查核時，先依[長稿操作](references/coverage.md)列出所有文字、表列、圖說與附錄。每 10 至 20 項對照原文，拆成可獨立查證的子主張。核對清單是否漏項，寫下沒有外部主張的理由。保留版本、段號、行號、相關段與作者決定。
+
+分開回報全稿項目數、已檢視數、應查及已登錄主張數、獲支持數、待作者確認數。`claim_audit.py gate` 只涵蓋已登錄主張。只有檢視範圍明確、逐項回源且相依段已複核，才能報告該範圍的結果。人工確認前停在建議。交給 `academic-revision` 時帶原句和段號，改後連同摘要、圖表及譯文重查。只有研究者明確啟用 `research-record` 時才記錄檔案位置與待決項。
 
 ## 全文一致性模式
 

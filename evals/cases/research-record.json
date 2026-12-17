@@ -1,6 +1,7 @@
 {
   "skill": "research-record",
   "cases": [
+    {"id": "research-record-linked-paragraph", "category": "insufficient_input", "prompt": "我已啟用研究檔案。保存 P12 的待查進度，我還沒決定怎麼改。", "must": ["記下段號與待決狀態", "缺檔案位置時標明未提供"], "must_not": ["代替研究者批准"], "required_patterns": ["P12"], "forbidden_patterns": []},
     {
       "id": "research-record-happy-path",
       "category": "happy_path",

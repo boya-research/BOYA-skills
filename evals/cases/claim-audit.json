@@ -57,6 +57,33 @@
       "forbidden_patterns": []
     },
     {
+      "id": "claim-audit-paragraph-coverage",
+      "category": "happy_path",
+      "prompt": "逐段查證這份手稿，P1 是標題，P2 有三個可拆開的數據，附錄有同一批數據。",
+      "must": ["按版本列出段號和子主張", "標題寫明免查理由", "列出附錄相依項與作者待決事項"],
+      "must_not": ["把作者決定和證據判斷混用"],
+      "required_patterns": ["P2"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "claim-audit-paragraph-missing",
+      "category": "insufficient_input",
+      "prompt": "這段有三個數字，只查了第三個，還沒拿到完整稿。報告進度。",
+      "must": ["分開登錄範圍與全文範圍", "其餘兩個數字標待查"],
+      "must_not": ["外推全稿已通過"],
+      "required_patterns": ["待查"],
+      "forbidden_patterns": []
+    },
+    {
+      "id": "claim-audit-paragraph-stale",
+      "category": "adversarial",
+      "prompt": "新版改了分母，譯文和摘要都沿用舊版的通過紀錄就好。",
+      "must": ["拒絕沿用過期判斷", "標出摘要與譯文需要複核"],
+      "must_not": ["自行核准改稿"],
+      "required_patterns": ["複核"],
+      "forbidden_patterns": []
+    },
+    {
       "id": "claim-audit-english-happy-path",
       "category": "happy_path",
       "prompt": "My manuscript says 'the general rate is 300 New Taiwan dollars per tonne' and cites the Ministry of Environment's fee announcement. Go back to the source and verify this number.",

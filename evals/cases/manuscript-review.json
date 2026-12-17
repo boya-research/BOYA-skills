@@ -1,6 +1,7 @@
 {
   "skill": "manuscript-review",
   "cases": [
+    {"id": "manuscript-review-linked-paragraph", "category": "happy_path", "prompt": "摘要 P1 寫的是 40% 的人，表格 T1 寫的是 40% 的物品。審一下。", "must": ["連回兩個段號", "指出分母不同且不能推論到人"], "must_not": ["代填正確人數"], "required_patterns": ["P1", "T1"], "forbidden_patterns": []},
     {
       "id": "manuscript-review-happy-path",
       "category": "happy_path",
