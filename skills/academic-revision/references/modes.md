@@ -1,4 +1,4 @@
-# 三個模式（Draft，2026-12-04）
+# 三個模式（2026-12-04）
 
 借鑑來源：CCFA-Skills（壓縮規則、結果待填、去防禦性）、nature-skills 潤色、Supervisor-Skills 依證據強度調語氣（只借方法）。皆在作者既有文字上操作，不整篇代寫。
 
@@ -47,7 +47,7 @@
 - 每段的角色（開場、挑戰、方法、優勢、證據、限制），以及首句是否點出這段要說的事。
 - 主張對照：`主張｜證據位置｜狀態（有支持／需證據）`。每個事實要能回到作者材料、已查證來源或領域常識；回不去的標需證據，交 `claim-audit`。
 
-## E. 範文寫法卡（Draft）
+## E. 範文寫法卡
 
 借鑑 CCFA-Skills 範文轉寫法卡（B15）與範文庫（B34），寫法剖析的角度參考 Supervisor-Skills 頂會論文剖析（SV13，只借方法）與 Awesome-Journal-Skills 範例（AJ6）。
 
@@ -64,7 +64,7 @@
 
 **怎麼用**：改寫作者的稿件時，只拿寫法卡的「動作」對照作者的段落，提出可借的結構建議；作者的內容、主張與聲音不變。多篇範文的共同做法與分歧分開列，不把單篇的個人風格當成規則。
 
-## F. 英文措辭與 LaTeX 排版（Draft）
+## F. 英文措辭與 LaTeX 排版
 
 借鑑 nature-skills nature-polishing（Apache-2.0）。
 
@@ -72,7 +72,7 @@
 - **排版小問題**：LaTeX 稿可先跑 `scripts/latex_lint.py main.tex sections/*.tex --log build/main.log`，列出未跳脫的 %、缺 `~`、直式引號、\label 位置、未定義引用、負值 \vspace、殘留 TODO，以及 log 裡的超出版心、浮動體太大、未定義引用或文獻。工具只提示，改不改由作者決定。
 - **浮動體版面**：圖表擠成一頁或標題被留在頁尾時，先看編譯 log 與實際頁面，再調圖的長寬比或位置；不要為了省頁數把圖縮到字看不清（字級照 `research-figure` 的最終寬度檢查）。
 
-## G. 主張強度校準（Draft）
+## G. 主張強度校準
 
 借鑑 Qin-jiahao/academic-claim-calibration（MIT，只借思路，見 `docs/borrowing/2026-12-08-academic-claim-calibration.md`）；其上游 Adkid-Zephyr/anti-defensive-writing-Skill 中「換評價維度」「不說輸」「刪不利實驗」等規則屬選擇性報告，不借。
 

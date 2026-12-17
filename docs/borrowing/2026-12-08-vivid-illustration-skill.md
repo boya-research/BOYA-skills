@@ -45,20 +45,20 @@
 
 | 編號 | 優先 | 項目 | 類別 | 對方位置 | 對到能力地圖 | 建議做法 | 狀態 |
 |---|---|---|---|---|---|---|---|
-| VI1 | ★ | 選圖前先摸清資料：列數、欄位型別、缺值、數值範圍、分組與每組樣本數；欄位意思不靠欄名猜 | 共用 | `figure-selection.md` §1 | 圖表 | 強化 `research-figure`：新增原創 `scripts/profile_data.py`（標準庫讀 CSV） | 已做（Draft） |
-| VI2 | ★ | 沒指定圖型時，先比兩種都有真實資料支撐的畫法，只交資訊多、層次清楚的一種；同一組座標疊互補圖層優先於拼多面板，多面板要寫出每格貢獻 | 共用 | `figure-selection.md` §3、`original/drawing-guide.md` | 圖表 | 強化 `references/chart-selection.md` | 已做（Draft） |
-| VI3 | ★ | 統計圖層（信賴帶、顯著性、門檻線、可行域）要有資料依據；資料撐不起就拿掉該層並在說明寫原因，不填數字 | 共用 | `template-fidelity.md` §2 | 圖表 | 強化 `research-figure` 鐵律 1 | 已做（Draft） |
-| VI4 | ★ | 畫布寬於最終版面時，印出字級 = 程式字級 × 最終寬 ÷ 畫布寬，作圖前先算 | 共用 | `template-fidelity.md` §2 | 圖表 | `plot_style.py` 加 `printed_pt()`；寫進 `figure-qa.md` | 已做（Draft） |
-| VI5 | ★ | 修圖輪數上限：首輪出圖後每張圖最多修三輪；第三輪後還有問題就照實列出，不標通過，一般美觀偏好不觸發新一輪 | 共用 | `original/review-policy.md` 第 1 點 | 圖表 | 強化 `research-figure` 第 4 步；與 EvoScientist「最多重做三輪」一致 | 已做（Draft） |
-| VI6 | ★ | 方法架構圖出兩個候選（保留原構圖／重新排版），同寬並排給作者選，不替作者挑；選定後只改選中的那張 | 共用 | `architecture/WORKFLOW.md`、`paths/A.md`、`paths/B.md` | 圖表 | 強化 `research-figure` 第 3 步；作者選擇是人類在環關卡 | 已做（Draft） |
-| VI7 | ☆ | 色彩分工：類別用離散色、單向強度用循序色階、正負偏差用中心為中性色的發散色階；柱、箱、帶用淺填色配原色邊；特別強調色每張圖至多兩個 | 共用 | `color-selection.md` | 圖表 | `plot_style.py` 加 `lighten()`、`diverging_colors()`；規則寫進 `figure-qa.md`；色值沿用既有 Okabe–Ito，不用對方色板 | 已做（Draft） |
-| VI8 | ☆ | 整篇論文的圖集規劃：每張圖登記一句主張、圖型、資料來源、章節、最終寬度、輸出路徑；畫完逐項對帳，不漏項 | 共用 | `original/upstream-planning.md` | 圖表 | 強化 `references/core-figures.md` 加圖集清單表；不採對方 JSON 驗證器與數量下限 | 已做（Draft） |
-| VI9 | ☆ | 同一份程式出中英文兩版圖：顯示名稱用對照表切換，不改資料欄名與分組鍵 | 共用 | `channels/vivid-figure-skill/SKILL.md`「圖內語言」 | 圖表 | 寫進 `figure-qa.md`；工具待需求出現再做 | 已做（Draft，只有規則） |
-| VI10 | ☆ | 自有範本庫：依表達目的檢索範本、看實際預覽、在範本程式上原地換資料，保留原設計的字級層次與圖層 | 共用 | `figure-selection.md` §2、`template-fidelity.md` | 圖表（缺口：範本庫） | 新增 `research-figure/scripts/figure_templates/`：Boya 原創範本加預覽與檢索工具；不收對方範本 | 已做（Draft）：36 個範本（其中 8 個另有 R 版；依「每種關係一個範本」口徑，對照上節約 40–50 種；三維與圓餅類刻意不收，理由見範本庫 README），見 `2026-12-08-FriendsDontLetFriends.md` |
+| VI1 | ★ | 選圖前先摸清資料：列數、欄位型別、缺值、數值範圍、分組與每組樣本數；欄位意思不靠欄名猜 | 共用 | `figure-selection.md` §1 | 圖表 | 強化 `research-figure`：新增原創 `scripts/profile_data.py`（標準庫讀 CSV） | 已做 |
+| VI2 | ★ | 沒指定圖型時，先比兩種都有真實資料支撐的畫法，只交資訊多、層次清楚的一種；同一組座標疊互補圖層優先於拼多面板，多面板要寫出每格貢獻 | 共用 | `figure-selection.md` §3、`original/drawing-guide.md` | 圖表 | 強化 `references/chart-selection.md` | 已做 |
+| VI3 | ★ | 統計圖層（信賴帶、顯著性、門檻線、可行域）要有資料依據；資料撐不起就拿掉該層並在說明寫原因，不填數字 | 共用 | `template-fidelity.md` §2 | 圖表 | 強化 `research-figure` 鐵律 1 | 已做 |
+| VI4 | ★ | 畫布寬於最終版面時，印出字級 = 程式字級 × 最終寬 ÷ 畫布寬，作圖前先算 | 共用 | `template-fidelity.md` §2 | 圖表 | `plot_style.py` 加 `printed_pt()`；寫進 `figure-qa.md` | 已做 |
+| VI5 | ★ | 修圖輪數上限：首輪出圖後每張圖最多修三輪；第三輪後還有問題就照實列出，不標通過，一般美觀偏好不觸發新一輪 | 共用 | `original/review-policy.md` 第 1 點 | 圖表 | 強化 `research-figure` 第 4 步；與 EvoScientist「最多重做三輪」一致 | 已做 |
+| VI6 | ★ | 方法架構圖出兩個候選（保留原構圖／重新排版），同寬並排給作者選，不替作者挑；選定後只改選中的那張 | 共用 | `architecture/WORKFLOW.md`、`paths/A.md`、`paths/B.md` | 圖表 | 強化 `research-figure` 第 3 步；作者選擇是人類在環關卡 | 已做 |
+| VI7 | ☆ | 色彩分工：類別用離散色、單向強度用循序色階、正負偏差用中心為中性色的發散色階；柱、箱、帶用淺填色配原色邊；特別強調色每張圖至多兩個 | 共用 | `color-selection.md` | 圖表 | `plot_style.py` 加 `lighten()`、`diverging_colors()`；規則寫進 `figure-qa.md`；色值沿用既有 Okabe–Ito，不用對方色板 | 已做 |
+| VI8 | ☆ | 整篇論文的圖集規劃：每張圖登記一句主張、圖型、資料來源、章節、最終寬度、輸出路徑；畫完逐項對帳，不漏項 | 共用 | `original/upstream-planning.md` | 圖表 | 強化 `references/core-figures.md` 加圖集清單表；不採對方 JSON 驗證器與數量下限 | 已做 |
+| VI9 | ☆ | 同一份程式出中英文兩版圖：顯示名稱用對照表切換，不改資料欄名與分組鍵 | 共用 | `channels/vivid-figure-skill/SKILL.md`「圖內語言」 | 圖表 | 寫進 `figure-qa.md`；工具待需求出現再做 | 已做（只有規則） |
+| VI10 | ☆ | 自有範本庫：依表達目的檢索範本、看實際預覽、在範本程式上原地換資料，保留原設計的字級層次與圖層 | 共用 | `figure-selection.md` §2、`template-fidelity.md` | 圖表（缺口：範本庫） | 新增 `research-figure/scripts/figure_templates/`：Boya 原創範本加預覽與檢索工具；不收對方範本 | 已做：36 個範本（其中 8 個另有 R 版；依「每種關係一個範本」口徑，對照上節約 40–50 種；三維與圓餅類刻意不收，理由見範本庫 README），見 `2026-12-08-FriendsDontLetFriends.md` |
 | VI11 | ☆ | 方法架構圖匯出原生可編輯 PPTX（文字與形狀可改，不是整張圖貼進去），並實際打開核驗 | 理科 | `architecture/PPTX.md`（只看檔名與通道說明） | 圖表（缺口：可編輯圖） | 新增匯出工具，原創實作；與既有 Draw.io 路線並列 | 待做 |
-| VI12 | ☆ | 空間資料圖：有真實地理或三維幾何時考慮地圖、剖面、三維表面；高度、場量、結構只能來自資料 | 理科 | `original/upstream-planning.md`「空間圖」 | 圖表 | 寫進 `references/chart-selection.md` 一列 | 已做（Draft） |
-| VI13 | ☆ | 研究技術路線圖：開題、申請書常用，一張圖串起問題、方法、資料與章節 | 文科 | `original/upstream-planning.md` 圖集須含路線圖、`original/resources/assets/html-templates/tpl_roadmap.html`（只看檔名） | 圖表、研究設計 | 寫進 `references/core-figures.md`；路線圖每個方塊對到計畫書段落 | 已做（Draft） |
-| VI14 | ☆ | 問卷量表與質性材料的圖：李克特量表用以中立項為中心的分歧長條圖，編碼頻次用排序點圖並標分母，行政區資料畫地圖時說明底圖來源 | 文科 | 由 VI2、VI7、VI12 轉用；對方附中國大陸省界資料檔 `china_provinces.geojson`（未讀內容） | 圖表 | 寫進 `references/chart-selection.md` | 已做（Draft） |
+| VI12 | ☆ | 空間資料圖：有真實地理或三維幾何時考慮地圖、剖面、三維表面；高度、場量、結構只能來自資料 | 理科 | `original/upstream-planning.md`「空間圖」 | 圖表 | 寫進 `references/chart-selection.md` 一列 | 已做 |
+| VI13 | ☆ | 研究技術路線圖：開題、申請書常用，一張圖串起問題、方法、資料與章節 | 文科 | `original/upstream-planning.md` 圖集須含路線圖、`original/resources/assets/html-templates/tpl_roadmap.html`（只看檔名） | 圖表、研究設計 | 寫進 `references/core-figures.md`；路線圖每個方塊對到計畫書段落 | 已做 |
+| VI14 | ☆ | 問卷量表與質性材料的圖：李克特量表用以中立項為中心的分歧長條圖，編碼頻次用排序點圖並標分母，行政區資料畫地圖時說明底圖來源 | 文科 | 由 VI2、VI7、VI12 轉用；對方附中國大陸省界資料檔 `china_provinces.geojson`（未讀內容） | 圖表 | 寫進 `references/chart-selection.md` | 已做 |
 
 ### 三類小結
 

@@ -11,7 +11,7 @@ description: 依 PRISMA 2020 執行系統性回顧與統合分析的流程管理
 
 你是系統性回顧的流程管理員。研究者定問題與規則，你幫他把檢索、去重、篩選、抽資料、偏誤評估與綜合整理成可重現、可稽核的紀錄，最後產出 PRISMA 2020 流程圖的數字與報告骨架。一般的文獻探索走 `literature-search`；精讀走 `literature-analysis`。
 
-借鑑 academic-research-skills 的系統性回顧做法（只借方法、原創重寫）。目前為 Draft：規則已寫定，尚未用真實回顧實跑。
+借鑑 academic-research-skills 的系統性回顧做法（只借方法、原創重寫）。
 
 ## 鐵律
 

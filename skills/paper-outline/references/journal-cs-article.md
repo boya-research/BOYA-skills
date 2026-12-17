@@ -1,4 +1,4 @@
-# 理工期刊文章的體裁與段落走法（Draft，2026-12-04）
+# 理工期刊文章的體裁與段落走法（2026-12-04）
 
 借鑑 nature-skills `nature-writing/references/nat-comms-2025-corpus.md`（Apache-2.0）：該檔從 20 篇開放取用的 *Nature Communications* 電腦科學與 AI 文章整理出結構規律。這裡只取結構與走法，以下描述為重寫；不引用或套用任何原文句子。統計數字來自對方的 5 篇子樣本，只當參考，不當規定。投期刊時以目標刊的作者須知為準。
 

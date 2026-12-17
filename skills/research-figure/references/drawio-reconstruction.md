@@ -1,4 +1,4 @@
-# 把參考圖重建成可編輯的 Draw.io 檔（Draft，2026-12-04）
+# 把參考圖重建成可編輯的 Draw.io 檔（2026-12-04）
 
 流程改寫自 Supervisor-Skills 的 drawio-reconstruction（MIT），工具原樣收在 `scripts/drawio/`。適用研究者有一張圖（自己的舊圖、他人圖做為版面參考、投影片截圖）想變成可編輯的 `.drawio`。他人的圖要保留出處，能否公開使用由研究者確認授權。
 

@@ -1,6 +1,6 @@
 # English academic writing card
 
-> The English counterpart of [zh-academic-style.md](../zh-academic-style.md), drawn from the symptom checklist of [academic-revision](../../skills/academic-revision/SKILL.md) for quick reference while drafting. Revision still goes through academic-revision; this card is only a lookup. Draft (2026-12-13).
+> The English counterpart of [zh-academic-style.md](../zh-academic-style.md), drawn from the symptom checklist of [academic-revision](../../skills/academic-revision/SKILL.md) for quick reference while drafting. Revision still goes through academic-revision; this card is only a lookup. Added 2026-12-13.
 > The symptoms describe weaknesses in the prose. They are not evidence of who or what wrote a text: people write these sentences too.
 
 ## Stock phrasing vs. academic English (side by side)

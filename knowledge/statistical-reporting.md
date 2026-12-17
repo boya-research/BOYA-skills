@@ -1,6 +1,6 @@
 # 統計報告檢查卡
 
-> 給 `manuscript-review`、`experiment-analysis` 共用。Draft（2026-12-04）。借鑑來源：nature-skills 統計審查、academic-research-skills 統計報告標準（只借方法）、EvoScientist 資料分析規則。只檢查稿件怎麼報，不替作者重跑分析；數字只從作者的結果檔算。
+> 給 `manuscript-review`、`experiment-analysis` 共用。2026-12-04 加入。借鑑來源：nature-skills 統計審查、academic-research-skills 統計報告標準（只借方法）、EvoScientist 資料分析規則。只檢查稿件怎麼報，不替作者重跑分析；數字只從作者的結果檔算。
 
 1. **實驗單位與重複**：統計的單位是什麼（受試者、樣本、執行次數、資料集）；重複次數多少；技術重複與獨立重複分開。
 2. **集中與離散**：平均或中位數搭配標準差、標準誤或四分位距，寫清楚是哪一種。

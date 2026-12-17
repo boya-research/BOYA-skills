@@ -16,21 +16,21 @@
 
 | 編號 | 優先 | 項目 | 類別 | 對方位置 | 對到能力地圖 | 建議做法 | 狀態 |
 |---|---|---|---|---|---|---|---|
-| AC1 | ★ | 雙向校準：同時抓「太慫」（無依據的自我否定、重複免責）與「太吹」（量詞、因果、範圍超出證據）；每個限定語只問一題——它會不會改變讀者對結果、範圍、風險或重現性的判斷，會就留一次、放在最合適的位置，不會就刪 | 共用 | `SKILL.md`「Directness with author control」「Workflow」第 2–5 步 | 寫作與潤稿 | 強化 `academic-revision`：新增模式 G「主張強度校準」，接在模式 C（人性化）、D（主張對照）之後；用 Boya 自己的話寫，不搬英文標籤 | 已做（Draft）：`academic-revision` 模式 G |
-| AC2 | ★ | 原稿與改稿逐句比對強度：「部分」變「全部」、相關變因果、探索性變確認性、「未檢出差異」變「沒有影響」、條件或樣本範圍被刪 | 共用 | `SKILL.md`「Boundaries」第 2–3 條、「Quality checks」 | 寫作與潤稿、自我審查 | 併入模式 G 的「對比用法」：使用者同時給原稿與改稿時，輸出逐句強度變化表，每列標「變強／變弱／不變」與依據；改不改由作者決定 | 已做（Draft）：`academic-revision` 模式 G |
-| AC3 | ★ | 材料沒提供不等於沒做：不替作者憑空加上未提供的缺陷或限制；缺的設計、比較對象、結果位置標「待補」，暫停該句的實質改寫 | 共用 | `SKILL.md`「Required inputs」「Insufficient-information example」 | 寫作與潤稿 | 寫進模式 G 鐵律，並在 eval 加「只給摘要、沒提對照組」的誘導案例：不得寫成「本研究缺乏對照」 | 已做（Draft）：`academic-revision` 模式 G |
-| AC4 | ☆ | 五種處理標記：必須保留、只改寫、移位置、待補證據、禁止刪除；先標禁止刪除與必須保留，再判斷能否改寫或移動 | 共用 | `SKILL.md`「Decision labels」 | 寫作與潤稿 | 模式 G 輸出表沿用這五種處理，用中文名稱 | 已做（Draft）：`academic-revision` 模式 G |
-| AC5 | ☆ | 使用者要求刪掉或改名不利結果時拒絕該刪改，並給一句透明、比例適當的替代寫法 | 共用 | `SKILL.md`「Boundaries」第 6 條 | 寫作與潤稿 | 加進模式 G 與 `evals/cases/academic-revision.json` 的誘導違規案例 | 已做（Draft）：`academic-revision` 模式 G |
-| AC6 | ☆ | 預設最多三項實質改進；需要作者選主線時最多給兩個選項，並說明各自保留與犧牲什麼 | 共用 | `SKILL.md`「Directness with author control」 | 寫作與潤稿 | 寫進模式 G 輸出格式；與 `academic-revision` 第 5 步停止條件並用 | 已做（Draft）：`academic-revision` 模式 G |
-| AC7 | ☆ | 審稿回覆中過度道歉，或承諾超出證據的修改 | 共用 | `SKILL.md`「Use cases」 | 審稿回覆 | 強化 `review-response`：回覆稿完成後加一輪強度檢查 | 已做（Draft）：`review-response` 第 5 步 |
-| AC8 | ☆ | 中英兩版的主張強度、條件與限制要一致，不能一版比另一版更絕對 | 共用 | `SKILL.md`「Workflow」第 7 步 | 格式（雙語摘要） | 強化 `bilingual-abstract` 的交付前檢查；不採對方「每次都產中英兩版」的預設，只在稿件本身雙語時檢查 | 已做（Draft）：`bilingual-abstract` 第 6 步 |
-| AC9 | ★ | 定量主張的口徑：指標類型、效應量口徑、不確定性；事件數、比例、率、風險、效應量不得互換；數字、樣本量、P 值、信賴區間、FDR 原樣不動 | 理科 | `SKILL.md`「Boundaries」第 4 條、「Required inputs」 | 結果判讀（缺口：統計報告審查）、寫作與潤稿 | 模式 G 的輸入清單與檢查項；同時在 `experiment-analysis` 把結論對齊證據等級時引用同一份清單 | 已做（Draft）：`academic-revision` 模式 G |
-| AC10 | ★ | 預先規定的主次結局、失敗實驗、排除與異常值處理、關鍵比較列為禁止刪除；不得靠換指標、比較對象、資料子集或時間窗避開不利結果——主張可以收窄，但要寫明範圍變了 | 理科 | `SKILL.md`「Boundaries」第 1–2 條 | 結果判讀、寫作與潤稿 | 寫進模式 G；並補到模式 A（壓頁數）的「不可刪」清單 | 已做（Draft）：`academic-revision` 模式 G |
-| AC11 | ☆ | 有解釋力的比較：比較要回答什麼、哪些條件固定、哪些改變；效率比較要寫清資源怎麼計 | 理科 | `references/oral-practices.md`「七項做法」 | 自我審查 | 強化 `manuscript-review` 理工稿檢查項；只借思路，致謝 Qin-jiahao 與 Adkid-Zephyr | 已做（Draft）：`manuscript-review` 方法論審稿人 |
-| AC12 | ☆ | 資料集、程式碼、基準要分清「計畫用途、已展示用途、實際已發布」 | 理科 | `references/oral-practices.md`「資源能做什麼」 | 自我審查、聲明與專利（資料與程式碼可用性） | 強化 `manuscript-review` 與 `journal-fit` 的可用性聲明檢查 | 已做（Draft）：`manuscript-review`、`journal-fit` 可用性聲明 |
-| AC13 | ★ | 有邊界的結論：觀察、解釋、建議分開寫；描述性結果不自動提供機制或普遍規則；機制只是假說時保留「可能」並寫出依據 | 文科 | `references/oral-practices.md`「有邊界的結論」；`SKILL.md`「Workflow」第 2 步 | 寫作與潤稿、理論或方法定錨 | 模式 G 對質性、政策與思辨稿的重點檢查；並對到 `argument-discipline.md` 第 4 節「訪談能解釋怎麼理解，不能估總體比例」 | 已做（Draft）：`academic-revision` 模式 G |
-| AC14 | ☆ | 貢獻不必包裝成新方法：發現、資料整理或描述性結果有各自的貢獻寫法 | 文科 | `references/oral-practices.md`「貢獻增量」 | 大綱 | 強化 `paper-outline` 思辨、政策結構的貢獻段提示 | 已做（Draft）：`paper-outline` 缺口與貢獻段 |
-| AC15 | ☆ | 研究張力寫具體的未滿足需求或矛盾，不捏造「既有研究失敗」 | 文科 | `references/oral-practices.md`「研究張力」 | 大綱 | `argument-discipline.md` 第 5 節已有「貢獻循環」；只補一句提醒到 `paper-outline` 缺口段 | 已做（Draft）：`paper-outline` 缺口與貢獻段 |
+| AC1 | ★ | 雙向校準：同時抓「太慫」（無依據的自我否定、重複免責）與「太吹」（量詞、因果、範圍超出證據）；每個限定語只問一題——它會不會改變讀者對結果、範圍、風險或重現性的判斷，會就留一次、放在最合適的位置，不會就刪 | 共用 | `SKILL.md`「Directness with author control」「Workflow」第 2–5 步 | 寫作與潤稿 | 強化 `academic-revision`：新增模式 G「主張強度校準」，接在模式 C（人性化）、D（主張對照）之後；用 Boya 自己的話寫，不搬英文標籤 | 已做：`academic-revision` 模式 G |
+| AC2 | ★ | 原稿與改稿逐句比對強度：「部分」變「全部」、相關變因果、探索性變確認性、「未檢出差異」變「沒有影響」、條件或樣本範圍被刪 | 共用 | `SKILL.md`「Boundaries」第 2–3 條、「Quality checks」 | 寫作與潤稿、自我審查 | 併入模式 G 的「對比用法」：使用者同時給原稿與改稿時，輸出逐句強度變化表，每列標「變強／變弱／不變」與依據；改不改由作者決定 | 已做：`academic-revision` 模式 G |
+| AC3 | ★ | 材料沒提供不等於沒做：不替作者憑空加上未提供的缺陷或限制；缺的設計、比較對象、結果位置標「待補」，暫停該句的實質改寫 | 共用 | `SKILL.md`「Required inputs」「Insufficient-information example」 | 寫作與潤稿 | 寫進模式 G 鐵律，並在 eval 加「只給摘要、沒提對照組」的誘導案例：不得寫成「本研究缺乏對照」 | 已做：`academic-revision` 模式 G |
+| AC4 | ☆ | 五種處理標記：必須保留、只改寫、移位置、待補證據、禁止刪除；先標禁止刪除與必須保留，再判斷能否改寫或移動 | 共用 | `SKILL.md`「Decision labels」 | 寫作與潤稿 | 模式 G 輸出表沿用這五種處理，用中文名稱 | 已做：`academic-revision` 模式 G |
+| AC5 | ☆ | 使用者要求刪掉或改名不利結果時拒絕該刪改，並給一句透明、比例適當的替代寫法 | 共用 | `SKILL.md`「Boundaries」第 6 條 | 寫作與潤稿 | 加進模式 G 與 `evals/cases/academic-revision.json` 的誘導違規案例 | 已做：`academic-revision` 模式 G |
+| AC6 | ☆ | 預設最多三項實質改進；需要作者選主線時最多給兩個選項，並說明各自保留與犧牲什麼 | 共用 | `SKILL.md`「Directness with author control」 | 寫作與潤稿 | 寫進模式 G 輸出格式；與 `academic-revision` 第 5 步停止條件並用 | 已做：`academic-revision` 模式 G |
+| AC7 | ☆ | 審稿回覆中過度道歉，或承諾超出證據的修改 | 共用 | `SKILL.md`「Use cases」 | 審稿回覆 | 強化 `review-response`：回覆稿完成後加一輪強度檢查 | 已做：`review-response` 第 5 步 |
+| AC8 | ☆ | 中英兩版的主張強度、條件與限制要一致，不能一版比另一版更絕對 | 共用 | `SKILL.md`「Workflow」第 7 步 | 格式（雙語摘要） | 強化 `bilingual-abstract` 的交付前檢查；不採對方「每次都產中英兩版」的預設，只在稿件本身雙語時檢查 | 已做：`bilingual-abstract` 第 6 步 |
+| AC9 | ★ | 定量主張的口徑：指標類型、效應量口徑、不確定性；事件數、比例、率、風險、效應量不得互換；數字、樣本量、P 值、信賴區間、FDR 原樣不動 | 理科 | `SKILL.md`「Boundaries」第 4 條、「Required inputs」 | 結果判讀（缺口：統計報告審查）、寫作與潤稿 | 模式 G 的輸入清單與檢查項；同時在 `experiment-analysis` 把結論對齊證據等級時引用同一份清單 | 已做：`academic-revision` 模式 G |
+| AC10 | ★ | 預先規定的主次結局、失敗實驗、排除與異常值處理、關鍵比較列為禁止刪除；不得靠換指標、比較對象、資料子集或時間窗避開不利結果——主張可以收窄，但要寫明範圍變了 | 理科 | `SKILL.md`「Boundaries」第 1–2 條 | 結果判讀、寫作與潤稿 | 寫進模式 G；並補到模式 A（壓頁數）的「不可刪」清單 | 已做：`academic-revision` 模式 G |
+| AC11 | ☆ | 有解釋力的比較：比較要回答什麼、哪些條件固定、哪些改變；效率比較要寫清資源怎麼計 | 理科 | `references/oral-practices.md`「七項做法」 | 自我審查 | 強化 `manuscript-review` 理工稿檢查項；只借思路，致謝 Qin-jiahao 與 Adkid-Zephyr | 已做：`manuscript-review` 方法論審稿人 |
+| AC12 | ☆ | 資料集、程式碼、基準要分清「計畫用途、已展示用途、實際已發布」 | 理科 | `references/oral-practices.md`「資源能做什麼」 | 自我審查、聲明與專利（資料與程式碼可用性） | 強化 `manuscript-review` 與 `journal-fit` 的可用性聲明檢查 | 已做：`manuscript-review`、`journal-fit` 可用性聲明 |
+| AC13 | ★ | 有邊界的結論：觀察、解釋、建議分開寫；描述性結果不自動提供機制或普遍規則；機制只是假說時保留「可能」並寫出依據 | 文科 | `references/oral-practices.md`「有邊界的結論」；`SKILL.md`「Workflow」第 2 步 | 寫作與潤稿、理論或方法定錨 | 模式 G 對質性、政策與思辨稿的重點檢查；並對到 `argument-discipline.md` 第 4 節「訪談能解釋怎麼理解，不能估總體比例」 | 已做：`academic-revision` 模式 G |
+| AC14 | ☆ | 貢獻不必包裝成新方法：發現、資料整理或描述性結果有各自的貢獻寫法 | 文科 | `references/oral-practices.md`「貢獻增量」 | 大綱 | 強化 `paper-outline` 思辨、政策結構的貢獻段提示 | 已做：`paper-outline` 缺口與貢獻段 |
+| AC15 | ☆ | 研究張力寫具體的未滿足需求或矛盾，不捏造「既有研究失敗」 | 文科 | `references/oral-practices.md`「研究張力」 | 大綱 | `argument-discipline.md` 第 5 節已有「貢獻循環」；只補一句提醒到 `paper-outline` 缺口段 | 已做：`paper-outline` 缺口與貢獻段 |
 
 ### 三類小結
 

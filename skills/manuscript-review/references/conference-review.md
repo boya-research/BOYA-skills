@@ -1,4 +1,4 @@
-# 會議稿審查（Draft，2026-12-04）
+# 會議稿審查（2026-12-04）
 
 借鑑來源：CCFA-Skills desk checks、RPWS 投稿前自審五面向、Supervisor-Skills 投稿前審查（只借方法）、nature-skills 技術問題分類。適用 CCF-A 等理工會議稿，也可用於要求類似的理工期刊。
 

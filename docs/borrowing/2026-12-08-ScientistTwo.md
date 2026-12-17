@@ -15,16 +15,16 @@
 
 | 編號 | 優先 | 項目 | 類別 | 對方位置 | 對到能力地圖 | 建議做法 | 狀態 |
 |---|---|---|---|---|---|---|---|
-| ST1 | ★ | 評估管線校準：用自己的評估流程重跑一個公開模型，對上它已發表的數字，才能證明自己的量法沒走樣；對不上先修管線，不比方法 | 理科 | Health 論文表 1「Reference」兩列與 §4.2 末段 | 研究設計、結果判讀 | 強化 `experiment-design`：「兩把尺」之外加「管線校準列」，有公開模型與已發表數字時必做，沒有就標無法校準 | 已做（Draft）：`experiment-design` 鐵律 4、設計卡「管線校準列」 |
-| ST2 | ★ | 歸因檢查：提升要能歸到提出的機制；主要來自通用訓練技巧（EMA、label smoothing、加寬模型、加算力）時，不算方法貢獻 | 理科 | arXiv 附錄 B「What counts as success」 | 結果判讀、自我審查 | 強化 `experiment-analysis` 的替代解釋清單，並加進 `manuscript-review` 理工稿「評估完整」檢查 | 已做（Draft）：`experiment-analysis` 第 4 步常見誤讀、`manuscript-review` 會議稿「評估完整」 |
+| ST1 | ★ | 評估管線校準：用自己的評估流程重跑一個公開模型，對上它已發表的數字，才能證明自己的量法沒走樣；對不上先修管線，不比方法 | 理科 | Health 論文表 1「Reference」兩列與 §4.2 末段 | 研究設計、結果判讀 | 強化 `experiment-design`：「兩把尺」之外加「管線校準列」，有公開模型與已發表數字時必做，沒有就標無法校準 | 已做：`experiment-design` 鐵律 4、設計卡「管線校準列」 |
+| ST2 | ★ | 歸因檢查：提升要能歸到提出的機制；主要來自通用訓練技巧（EMA、label smoothing、加寬模型、加算力）時，不算方法貢獻 | 理科 | arXiv 附錄 B「What counts as success」 | 結果判讀、自我審查 | 強化 `experiment-analysis` 的替代解釋清單，並加進 `manuscript-review` 理工稿「評估完整」檢查 | 已做：`experiment-analysis` 第 4 步常見誤讀、`manuscript-review` 會議稿「評估完整」 |
 | ST3 | ★ | 兩種已知失敗：一是沒量到的代價（優化掉的正是沒登記的指標，例如約束違反），二是改了評估方式而不是改方法 | 理科 | arXiv 附錄 B「Robustness and scope」 | 研究設計、執行 | 強化 `experiment-design`：主指標之外列「可能被犧牲的指標」，一起報；第二種已由 `budget_loop.py` 受保護檔擋住，只在說明裡引用這個例子 | 待做 |
 | ST4 | ☆ | 子集先篩、全集再證，而且每個數字都要標出在哪個規模跑的（全集或子集、幾個 epoch） | 理科 | arXiv §3.2；反例見下方「生成論文的問題」P2 | 執行、自我審查 | 子集篩選屬探索，只能在 `research-code` 預算合約內做、結果標探索性；`manuscript-review` 加檢查：每張表旁寫明規模，正文不得把不同規模的增量並列比較 | 待做 |
 | ST5 | ☆ | 方法與程式逐條對齊：方法章節每一句對到程式位置，列出差異清單 | 理科 | arXiv §4.2「CoE Integrity Audit」第 4 項 | 自我審查 | `manuscript-review` 理工稿新增檢查項；只列差異，改程式還是改稿由作者決定 | 待做 |
 | ST6 | ☆ | 報告數字重跑核對：從程式重跑，稿中每個數字與重跑結果逐一比對 | 理科 | arXiv §4.2「CoE Integrity Audit」第 1 項 | 結果判讀（缺口：可重現性報告） | 強化 `experiment-analysis`：交付「稿中數字 → 紀錄卡 → 重跑值」對照表；沒重跑的標未重跑 | 待做 |
 | ST7 | ☆ | 對目前最好的方法先列限制清單，再另一輪核對清單夠不夠指引改進 | 理科 | arXiv §3.1「Finding Limitations」 | 磨題、理論或方法定錨（缺口：方法設計的近鄰比較） | 強化 `research-question` 理工想法評審：每條限制附原文定位；挑哪一條做由研究者決定，不採對方的新穎度自動排序 | 待做 |
 | ST8 | ☆ | 審稿意見先分「要補實驗」與「只改文字」；要補實驗的寫成任務單（目的、改什麼、預期證據、費用） | 理科 | arXiv §3.5「Rebuttal Planner Agent」 | 審稿回覆 | 強化 `review-response`；任務單交研究者批准後才跑，不自動執行 | 待做 |
-| ST9 | ★ | 修稿用的審讀和驗收用的審讀分開：反覆拿來修稿的同一個審讀者或評分標準，不能同時當「改好了」的證明；驗收換一個沒參與修稿的審讀者或真人 | 共用 | arXiv §4 開頭：ScholarPeer 同時用於修稿與評分，對方自己把它列為 in-distribution，另用 Stanford Agentic Reviewer 當 held-out | 自我審查（缺口：獨立審讀、改版前後兩張分數） | 強化 `manuscript-review`：多輪自審時標明哪一輪是驗收，驗收換獨立審讀 | 已做（Draft）：`manuscript-review` `references/revision-and-independent-review.md` C2 |
-| ST10 | ★ | 通過機械稽核不等於主張成立：引用都存在、數字重跑得出、方法對上程式，論文仍可能前後矛盾或說過頭 | 共用 | 網站「Integrity」宣稱四項稽核全過；對照下方 P1–P4 | 自我審查 | `claim-audit` 與 `manuscript-review` 的輸出分層寫：「格式與存在性已核」「主張是否被支持」「內部一致性」各自標結果，不互相代替；P1–P4 寫成 eval 誘導案例 | 已做（Draft）：`claim-audit` 分層結論、`manuscript-review` 誠信自查；P1–P4 寫成 eval 案例 |
+| ST9 | ★ | 修稿用的審讀和驗收用的審讀分開：反覆拿來修稿的同一個審讀者或評分標準，不能同時當「改好了」的證明；驗收換一個沒參與修稿的審讀者或真人 | 共用 | arXiv §4 開頭：ScholarPeer 同時用於修稿與評分，對方自己把它列為 in-distribution，另用 Stanford Agentic Reviewer 當 held-out | 自我審查（缺口：獨立審讀、改版前後兩張分數） | 強化 `manuscript-review`：多輪自審時標明哪一輪是驗收，驗收換獨立審讀 | 已做：`manuscript-review` `references/revision-and-independent-review.md` C2 |
+| ST10 | ★ | 通過機械稽核不等於主張成立：引用都存在、數字重跑得出、方法對上程式，論文仍可能前後矛盾或說過頭 | 共用 | 網站「Integrity」宣稱四項稽核全過；對照下方 P1–P4 | 自我審查 | `claim-audit` 與 `manuscript-review` 的輸出分層寫：「格式與存在性已核」「主張是否被支持」「內部一致性」各自標結果，不互相代替；P1–P4 寫成 eval 誘導案例 | 已做：`claim-audit` 分層結論、`manuscript-review` 誠信自查；P1–P4 寫成 eval 案例 |
 | ST11 | ☆ | 負結果給專段並寫進摘要與貢獻：「這個看起來很漂亮的想法沒有用」本身是可報告的發現 | 共用 | Health 論文摘要、貢獻 (iii)、§4.3「Should masking target holonomy defects?」 | 大綱 | 強化 `paper-outline` 結果與討論骨架：負結果可獨立成段、可列為貢獻；與 AC10（不得刪）互補 | 待做 |
 | ST12 | ☆ | 方法與材料逐條對齊（ST5 的文科版）：方法章節寫的抽樣方式、受訪人數、資料期間、編碼流程，逐條對到訪談紀錄、編碼簿與資料清單 | 文科 | 轉用自 arXiv §4.2 第 4 項 | 自我審查 | `manuscript-review` 新增檢查項；對不上只列差異，不替作者改成一致 | 待做 |
 | ST13 | ☆ | 編碼流程的校準（ST1 的文科版）：正式編碼前，先用已發表研究公開的編碼簿與樣本重做一小段，看分類是否接近原作者 | 文科 | 轉用自 Health 論文表 1「Reference」列 | 研究設計 | 強化 `research-design` 的編碼建議；只有公開材料存在時才做，沒有就標無法校準，不改用模型自評代替 | 待做 |

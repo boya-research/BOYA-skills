@@ -1,6 +1,6 @@
 # Experiments for science and engineering conferences: combinations of evidence and discipline in running them
 
-> Shared by `experiment-design`, `experiment-analysis`, and `paper-outline`. Draft (2026-12-04). Borrowed from: the three experiment questions of RPWS, evidence design and experiment discipline in CCFA-Skills, the run rhythm and reflection checkpoints of EvoScientist, reproducibility reporting in academic-research-skills (method only), and the experiment journal of nature-skills. Every item is "chosen according to the claim"; not every paper has to do them all.
+> Shared by `experiment-design`, `experiment-analysis`, and `paper-outline`. Added 2026-12-04. Borrowed from: the three experiment questions of RPWS, evidence design and experiment discipline in CCFA-Skills, the run rhythm and reflection checkpoints of EvoScientist, reproducibility reporting in academic-research-skills (method only), and the experiment journal of nature-skills. Every item is "chosen according to the claim"; not every paper has to do them all.
 
 ## 1. Three questions an experiment has to answer
 

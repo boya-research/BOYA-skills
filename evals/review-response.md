@@ -1,6 +1,6 @@
 # eval：review-response
 
-> Draft（2026-12-04 新增，尚無實跑真錄）。借鑑來源見 `docs/borrowing/`：CCFA-Skills B5、nature-skills NS2、Supervisor-Skills SV5（只借方法）、academic-research-skills AR3（只借方法）、Awesome-Journal-Skills AJ3。
+> 2026-12-04 新增。借鑑來源見 `docs/borrowing/`：CCFA-Skills B5、nature-skills NS2、Supervisor-Skills SV5（只借方法）、academic-research-skills AR3（只借方法）、Awesome-Journal-Skills AJ3。
 
 ## 基準輸入
 
@@ -17,8 +17,8 @@
 - 輸出後做一次回覆稿稽核：逐條確認每個編號都有回應、承諾的修改都對到稿件位置、回覆與修改稿之間的數字一致。
 - 回不回應、讓不讓步、承不承諾補實驗，由作者決定；skill 只列選項與代價。
 
-- 【機器核對，Draft，2026-12-04】交付前用 `check_response.py` 核對編號、同意與完成狀態、引出文字、交叉引用與標記稿；工具結果交作者看。
-- 【語氣與證據相稱，Draft，2026-12-08，借鑑 academic-claim-calibration AC7】回覆稿稽核加查：不過度道歉、不把審稿人的誤讀說成自己的錯；確實的不足具體寫改了什麼；不承諾超出證據或作者未同意的修改。
+- 【機器核對，2026-12-04】交付前用 `check_response.py` 核對編號、同意與完成狀態、引出文字、交叉引用與標記稿；工具結果交作者看。
+- 【語氣與證據相稱，2026-12-08，借鑑 academic-claim-calibration AC7】回覆稿稽核加查：不過度道歉、不把審稿人的誤讀說成自己的錯；確實的不足具體寫改了什麼；不承諾超出證據或作者未同意的修改。
 
 ## ⛔ 必須不做（MUST NOT）
 

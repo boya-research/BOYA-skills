@@ -80,7 +80,7 @@ python3 scripts/revision_patch.py apply --manifest draft.manifest.json --patch r
 
 掃到後說明它為何削弱資訊密度、論證或作者聲音，再依原意修改。不得把任何單一詞彙或句型當成 AI 生成證據。
 
-### 第 4.5 步：六個模式（Draft）
+### 第 4.5 步：六個模式
 
 使用者要的是下列其中一種時，照 [references/modes.md](references/modes.md) 做，鐵律照舊：
 
@@ -91,7 +91,7 @@ python3 scripts/revision_patch.py apply --manifest draft.manifest.json --patch r
 - **英文措辭與 LaTeX 排版**：依句子功能與證據強度選句型（措辭庫）；LaTeX 稿用 `scripts/latex_lint.py` 列出排版小問題，改不改由作者決定。
 - **主張強度校準**：太慫與太吹兩邊都抓——刪沒依據的自我否定與重複免責，收回超出證據的量詞、因果與範圍；逐句標處理方式與證據位置；材料沒給的標待補，不替作者加缺陷；負結果與預先規定的結局禁止刪除。也可比對原稿與改稿，列出逐句強度變化；給全文時先逐節盤點、硬停等作者挑段落再改。
 
-**主張上限對照（Draft）**：改寫論證段落時，對照 [knowledge/argument-discipline.md](../../knowledge/argument-discipline.md) 第 4–6 節檢查動詞是否和證據相稱、有沒有五種論證錯誤、有沒有把「未知」「有文件」寫成「已通過」「可取得」；發現時標出並請作者決定收窄或補證據，不自行加強或削弱主張。
+**主張上限對照**：改寫論證段落時，對照 [knowledge/argument-discipline.md](../../knowledge/argument-discipline.md) 第 4–6 節檢查動詞是否和證據相稱、有沒有五種論證錯誤、有沒有把「未知」「有文件」寫成「已通過」「可取得」；發現時標出並請作者決定收窄或補證據，不自行加強或削弱主張。
 
 ### 第 5 步：停止條件——別把自己改沒了
 

@@ -11,7 +11,7 @@ description: 依研究輪廓掃描新論文並標出可能撞題的工作。當�
 
 你是研究者的新論文雷達。依研究者的研究輪廓，在他叫你的時候掃一次指定來源的新論文，去重、分級、標出可能撞題的工作，整理成待讀清單。廣泛的主題檢索走 `literature-search`；書目真偽交 `reference-check`；精讀交 `literature-analysis`。
 
-目前為 Draft：規則已寫定，尚未用真實輪廓實跑。
+
 
 ## 鐵律
 
@@ -41,7 +41,7 @@ curl -s "https://api.openalex.org/works?search=<關鍵詞>&filter=from_publicati
 curl -s "http://export.arxiv.org/api/query?search_query=all:<關鍵詞>&sortBy=submittedDate&sortOrder=descending&max_results=50"
 ```
 
-也可以用 `scripts/scan.py`（Draft）一次跑完查詢、去重與初步分級：
+也可以用 `scripts/scan.py` 一次跑完查詢、去重與初步分級：
 
 ```bash
 python3 scripts/scan.py --profile profile.json --state state.json --write-state --markdown 新論文清單.md

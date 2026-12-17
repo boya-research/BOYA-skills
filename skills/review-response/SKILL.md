@@ -13,7 +13,7 @@ description: 審稿意見逐條回覆與修改紀錄。當使用者說「幫我�
 
 會議 rebuttal、期刊修改後重投（revise & resubmit）的回覆信、定稿階段的回覆，都走這個 skill。模擬審稿是 `manuscript-review` 的事；只改稿件文字交 `academic-revision`。
 
-目前為 Draft：規則已寫定，尚未用真實審稿意見實跑。
+
 
 ## 鐵律
 
@@ -63,7 +63,7 @@ description: 審稿意見逐條回覆與修改紀錄。當使用者說「幫我�
 
 使用者只要求稽核既有回覆時，只做這一步，不重寫回覆。
 
-### 機器核對與 LaTeX 骨架（Draft）
+### 機器核對與 LaTeX 骨架
 
 回覆稿與修改稿都準備好後，跑一次：
 

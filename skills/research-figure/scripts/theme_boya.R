@@ -1,4 +1,4 @@
-# 論文圖的 ggplot2 樣式（Draft）。與 plot_style.py 同一套原則：以最終寬度作圖、嵌入字型、色盲友善配色、同方法同色。
+# 論文圖的 ggplot2 樣式。與 plot_style.py 同一套原則：以最終寬度作圖、嵌入字型、色盲友善配色、同方法同色。
 # 用法：
 #   source("theme_boya.R")
 #   p <- ggplot(df, aes(x, y, colour = method)) + geom_line() + theme_boya() + scale_colour_manual(values = boya_colors(levels(df$method)))

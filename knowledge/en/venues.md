@@ -1,6 +1,6 @@
 # Venue tiering method card
 
-> This is a method for judging for yourself whether a venue is reach, safe, or backup for your paper. The curated tables of journal facts and tiering sources are kept in one place only, [knowledge/venues.md](../venues.md), so that sourced facts with check dates are not duplicated in two languages. Section 4 below explains how to read that file from English. Draft (2026-12-13).
+> This is a method for judging for yourself whether a venue is reach, safe, or backup for your paper. The curated tables of journal facts and tiering sources are kept in one place only, [knowledge/venues.md](../venues.md), so that sourced facts with check dates are not duplicated in two languages. Section 4 below explains how to read that file from English. Added 2026-12-13.
 > Whether check dates are stale: `python3 scripts/check-staleness.py` (default 180 days, report only).
 > **Integrity rule: never offer a journal name, impact factor, or ranking that is invented or recalled from memory. Every entry needs a source and a check date; past the validity window it is marked "Due for recheck" and confirmed on the official site before anything rests on it; what cannot be found is left as "To be supplied" and is never made up by AI or filled in from memory.**
 

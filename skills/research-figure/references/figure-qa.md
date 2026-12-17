@@ -20,6 +20,9 @@
 - [ ] 軸標籤有單位；刻度不擁擠。
 - [ ] 同一方法全文同色；配色在色盲模擬下仍可分辨，必要時加形狀或線型。
 - [ ] 畫布寬於最終寬度時，已用「程式字級 × 最終寬 ÷ 畫布寬」算過印出字級（`plot_style.printed_pt()`），線寬同比例縮。
+- [ ] 圖中字（刻度、圖例、軸標籤）以圖說字級為基準：可略大，不明顯更小。
+- [ ] 數據圖與示意圖是向量 PDF，不是 PNG 轉包的 PDF；HTML 畫的圖用瀏覽器直接列印成 PDF。照片、樣本影像等本來就是點陣的不在此限，但解析度要夠。
+- [ ] 四周沒有多餘空白，圖用滿欄寬（matplotlib 存檔加 `bbox_inches='tight'`，其他來源可用 `pdfcrop`）。
 
 ## 色彩分工
 
@@ -27,19 +30,19 @@
 - 柱、箱、小提琴、區間帶用淡填色配原色邊（`lighten()`），前後景分得出來。
 - 特別強調或參考線的顏色每張圖至多兩個；不用繪圖套件預設色或隨手挑的刺眼色。
 
-## 作圖樣式（Draft）
+## 作圖樣式
 
 Python 用 `scripts/plot_style.py`（`apply_style()`、`figsize(85)`、`method_colors([...])`），R 用 `scripts/theme_boya.R`（`theme_boya()`、`boya_colors()`）：以最終寬度作圖、嵌入 TrueType 字型、色盲友善配色、同一方法全文同色。寬度與字級以 venue 規定為準。
 
-## 自動檢查（Draft）
+## 自動檢查
 
 成品 PDF 可先跑 `scripts/audit_figure.py`（需 PyMuPDF：`pip install pymupdf`）：
 
 ```bash
-python3 scripts/audit_figure.py fig.pdf --final-width-mm 85 --min-font-pt 6
+python3 scripts/audit_figure.py fig.pdf --final-width-mm 85 --min-font-pt 6 --caption-pt 8
 ```
 
-它從 PDF 讀幾何，Python 或 R 畫的圖都能查：文字互相重疊、超出頁面、縮到最終寬度後字太小、字型未嵌入列為「必改」；貼近頁緣、Type 3 字型列為「請看一眼」。工具不看內容，資料是否正確、比較是否公平仍照上面清單人工核對。
+它從 PDF 讀幾何，Python 或 R 畫的圖都能查：文字互相重疊、超出頁面、縮到最終寬度後字太小、字型未嵌入、整張圖主要是點陣圖、圖中字低於圖說字級的 75%（給 `--caption-pt` 才查）列為「必改」；貼近頁緣、Type 3 字型、局部嵌入點陣圖、四周空白偏多列為「請看一眼」。照片或樣本影像圖加 `--photo`，整張點陣圖降為「請看一眼」。工具不看內容，資料是否正確、比較是否公平仍照上面清單人工核對。
 
 修圖輪數：問題一次列齊再集中修；首輪出圖後每張最多修三輪，每輪修完重看整張圖。第三輪後仍有問題，交付現有結果並列出未解決項，不標通過。
 

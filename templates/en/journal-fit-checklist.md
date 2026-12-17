@@ -11,7 +11,7 @@
 - Disciplinary method: ☐ Quantitative ☐ Qualitative ☐ Humanistic argument / policy
 - Main source of the author guidelines (URL / reference): ______
 
-### Conference (Draft)
+### Conference
 
 - Conference name and edition year: ______
 - Track and paper type (long / short): ______

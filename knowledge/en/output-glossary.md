@@ -1,12 +1,12 @@
 # Output glossary: fixed labels in English
 
-> Shared by every Boya skill. The rule files (`SKILL.md`, `references/`) are written in Traditional Chinese; when the user writes in English, reply in English and use the labels below so that output stays consistent across skills. Source of each Chinese label: the skill named in the section heading. Added 2026-12-13 (Draft: verified by the English routing quiz and sample cases recorded in `VERIFICATION.md`, not yet by a full English manuscript run).
+> Shared by every Boya skill. The rule files (`SKILL.md`, `references/`) are written in Traditional Chinese; when the user writes in English, reply in English and use the labels below so that output stays consistent across skills. Source of each Chinese label: the skill named in the section heading. Added 2026-12-13 (tested with the English routing quiz and sample cases recorded in `VERIFICATION.md`, not yet by a full English manuscript run).
 
 ## What never gets translated
 
 - Skill IDs and file names (`reference-check`, `templates/en/preregistration.md`).
 - Machine-readable keys and codes: `boya_checkpoint`, `GATE`, `source_id`, `locator`, `checked_at`, `pointer`, `confirmed_by`, `pending`, `confirmed`, `unknowns`, `supported`, `partial`, `distorted`, `unsupported`, `inaccessible`, `not_checked`, `not_applicable`, `pass`, `review`, `block`, `must-fix`, `should-fix`, `full_text`, `abstract`, `metadata`, comment numbers such as `R1-C1`.
-- Validation states: Draft, Beta, Stable. Severity levels: CRITICAL, MAJOR, MINOR.
+- Severity levels: CRITICAL, MAJOR, MINOR.
 - Fixed markers that skills print as they are: `GATE`, `As of`, `boya_checkpoint`.
 
 ## Format stays the same

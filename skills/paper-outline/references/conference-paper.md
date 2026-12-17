@@ -1,4 +1,4 @@
-# 會議論文結構（Draft，2026-12-04）
+# 會議論文結構（2026-12-04）
 
 借鑑來源：RPWS（整理自彭思達公開筆記）、Supervisor-Skills 技術論文與 benchmark 論文骨架（只借方法）、nature-skills 論文架構、CCFA-Skills 故事線。適用 CCF-A 等理工會議與類似的理工期刊。所有內容來自作者的材料；骨架由作者拍板。
 

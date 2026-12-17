@@ -1,6 +1,6 @@
 # 理工會議實驗：證據組合與執行紀律
 
-> 給 `experiment-design`、`experiment-analysis` 與 `paper-outline` 共用。Draft（2026-12-04）。借鑑來源：RPWS 實驗三問、CCFA-Skills 證據設計與實驗紀律、EvoScientist 實驗執行節奏與反思檢查點、academic-research-skills 可重現性報告（只借方法）、nature-skills 實驗日誌。所有項目都是「依主張挑選」，不是每篇都要做滿。
+> 給 `experiment-design`、`experiment-analysis` 與 `paper-outline` 共用。2026-12-04 加入。借鑑來源：RPWS 實驗三問、CCFA-Skills 證據設計與實驗紀律、EvoScientist 實驗執行節奏與反思檢查點、academic-research-skills 可重現性報告（只借方法）、nature-skills 實驗日誌。所有項目都是「依主張挑選」，不是每篇都要做滿。
 
 ## 1. 實驗要回答的三個問題
 

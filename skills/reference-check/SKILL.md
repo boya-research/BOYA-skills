@@ -131,7 +131,7 @@ curl -s "https://api.semanticscholar.org/graph/v1/paper/search?query=<標題>&li
 - 專書：各大學圖書館聯合目錄、WorldCat
 - 大陸文獻：CNKI（中國知網）、萬方
 
-## 逐欄交叉核對與書目誠信訊號（Draft）
+## 逐欄交叉核對與書目誠信訊號
 
 借鑑 nature-skills 多源交叉核對、academic-research-skills 書目誠信訊號（只借方法）。存在性查完後，逐欄比對作者、標題、年份、卷、期、頁碼與 DOI，至少兩個來源（如 Crossref 與 OpenAlex）互相對照，並特別留意：
 

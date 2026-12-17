@@ -88,7 +88,7 @@ flowchart TD
 
 ## 📦 二十五個 skill
 
-> **一個入口＋二十四個專用 skill＝二十五個**。使用者只需先呼叫 `boya`，它會自動接力；熟練使用者仍可直接呼叫任何專用 skill。1.0 的真實案例證據保留，2.0 新增主張查核、選用研究檔案、批准後局部修訂與逐題新手定位；原有 17 個列為 Beta，待顯式模型矩陣通過後恢復 Stable；2.2.0 新增的實驗設計與結果判讀兩個 skill 已有一篇公開體檢案例，仍列 Draft。2026-12-04 新增的科研圖表、審稿回覆、研究程式、追新論文、系統性回顧、專利初稿六個 skill 為 Draft，尚待真實材料實跑。
+> **一個入口＋二十四個專用 skill＝二十五個**。使用者只需先呼叫 `boya`，它會自動接力；熟練使用者仍可直接呼叫任何專用 skill。1.0 的真實案例證據保留，2.0 新增主張查核、選用研究檔案、批准後局部修訂與逐題新手定位；每個 skill 實際跑過哪些材料，照實記在 [`VERIFICATION.md`](VERIFICATION.md)。
 
 ### 核心 · 一階段一個
 
@@ -100,20 +100,20 @@ flowchart TD
 | [`literature-analysis`](skills/literature-analysis) | 文獻精讀與矩陣：單篇四欄筆記（主張／證據／方法／可挑戰處）、跨篇對照矩陣、綜述對話地圖 | 讀文獻 |
 | [`theoretical-framework`](skills/theoretical-framework) | 理論框架定錨：從文獻地圖攤候選框架（解釋什麼／理論代價／庫存支撐）、推薦分層（主框架→中介機制→實證抓手→落點）、硬 GATE 讓你拍板主框架；另有輔助框架嵌入與逆向體檢兩模式。 | 框架 |
 | [`research-design`](skills/research-design) | 研究設計：方法地圖、起草訪談大綱／問卷＋人工校準、角色扮演預訪談、編碼建議（詮釋留你）、統計謬誤核驗 | 設計 |
-| [`experiment-design`](skills/experiment-design) | 實驗設計與預註冊（Draft）：把要證明的一句話攤成「結果偏哪邊各說什麼」、核對比的是不是同一件事、固定其他條件、配基線與上限、調與驗分開、自動評分配人工對照、先試跑量費用再鎖定 | 實驗設計 |
-| [`experiment-analysis`](skills/experiment-analysis) | 實驗紀錄與結果判讀（Draft）：每次正式執行一張紀錄卡、鎖定後的改動寫偏離紀錄、照預註冊判定假設、每句結論標確認性／有對照未預註冊／探索性／描述性；不利結果照報 | 實驗判讀 |
-| [`paper-outline`](skills/paper-outline) | 論文骨架：選結構模式（IMRaD／綜述／思辨／政策）、長出大綱、段落論證鏈 claim–evidence–warrant（專補推理橋）；依作者材料一次起草一節，每句對到材料、缺的標待核（Draft） | 大綱 |
-| [`academic-revision`](skills/academic-revision) | 學術潤稿：依舊文校準作者聲音、修改既有段落、診斷套話與空洞結構；選用 sidecar hash 與批准清單保證「只改這幾段」；主張強度校準（不慫也不吹，Draft） | 初稿 |
+| [`experiment-design`](skills/experiment-design) | 實驗設計與預註冊：把要證明的一句話攤成「結果偏哪邊各說什麼」、核對比的是不是同一件事、固定其他條件、配基線與上限、調與驗分開、自動評分配人工對照、先試跑量費用再鎖定 | 實驗設計 |
+| [`experiment-analysis`](skills/experiment-analysis) | 實驗紀錄與結果判讀：每次正式執行一張紀錄卡、鎖定後的改動寫偏離紀錄、照預註冊判定假設、每句結論標確認性／有對照未預註冊／探索性／描述性；不利結果照報 | 實驗判讀 |
+| [`paper-outline`](skills/paper-outline) | 論文骨架：選結構模式（IMRaD／綜述／思辨／政策）、長出大綱、段落論證鏈 claim–evidence–warrant（專補推理橋）；依作者材料一次起草一節，每句對到材料、缺的標待核 | 大綱 |
+| [`academic-revision`](skills/academic-revision) | 學術潤稿：依舊文校準作者聲音、修改既有段落、診斷套話與空洞結構；選用 sidecar hash 與批准清單保證「只改這幾段」；主張強度校準（不慫也不吹） | 初稿 |
 | [`manuscript-review`](skills/manuscript-review) | 自我審查（**模擬審查**）：一桌審稿人（方法論／領域／魔鬼代言人／主編）輪審＋誠信自查＋意見分級（必改／可辯／誤讀） | 自審 |
 | [`claim-audit`](skills/claim-audit) | 主張來源查核：優先回源核對數字、因果、比較、趨勢與核心論據；定位原文、留 verdict 與 pass/review/block，不把 DOI 存在當成內容支持 | 主張查核 |
 | [`thesis-defense-prep`](skills/thesis-defense-prep) | 口試準備：論文 → 簡報骨架、分層出難題（澄清／方法／理論／貢獻／陷阱）、答詢策略（含英文） | 口試 |
-| [`journal-fit`](skills/journal-fit) | 投稿對標：用定稿對上目標期刊的真實作者須知或會議當屆投稿頁（會議分支 Draft），列出 must-fix／should-fix／待補查證；不編 venue 規範與 CCF 等級、不代決定投哪裡 | 投稿 |
-| [`research-figure`](skills/research-figure) | 科研圖表（Draft）：依真實資料用可重跑程式畫論文圖，規劃動機例子、方法總覽、主要結果三類核心圖；交付前檢查重疊、對齊、字級；方法示意圖可用圖像模型生成但須作者逐項核對，數據圖絕不用圖像模型畫 | 圖表 |
-| [`review-response`](skills/review-response) | 審稿回覆（Draft）：每條意見固定編號，對到回應策略與稿件位置，寫會議 rebuttal 或期刊回覆信，最後逐條稽核有沒有漏；不編結果、只承諾作者同意且做得到的修改 | 審稿回覆 |
-| [`research-code`](skills/research-code) | 研究程式與訓練（Draft）：先讀既有專案、重用基線，把方法每個模組對到程式；除錯照重現、根因、最小修補、驗證；先量瓶頸再優化；不改評估與資料切分，沒跑就說沒跑 | 研究程式 |
-| [`paper-watch`](skills/paper-watch) | 追新論文（Draft）：依研究輪廓在叫到時掃描新論文，去重、分高中低相關、標出可能撞題；不自動排程，候選全來自真實查詢 | 追新論文 |
-| [`patent-draft`](skills/patent-draft) | 論文轉專利初稿（Draft）：先提醒公開時點，再把論文整理成技術交底書、權利要求書與說明書初稿；只用作者材料，不給法律意見，交專利代理人審改 | 專利 |
-| [`systematic-review`](skills/systematic-review) | 系統性回顧（Draft）：依 PRISMA 2020 先鎖計畫書，兩個獨立篩選者加研究者裁決，排除用固定代碼，種子研究查漏篩，流程圖數字由紀錄檔算出 | 系統性回顧 |
+| [`journal-fit`](skills/journal-fit) | 投稿對標：用定稿對上目標期刊的真實作者須知或會議當屆投稿頁（含會議分支），列出 must-fix／should-fix／待補查證；不編 venue 規範與 CCF 等級、不代決定投哪裡 | 投稿 |
+| [`research-figure`](skills/research-figure) | 科研圖表：依真實資料用可重跑程式畫論文圖，規劃動機例子、方法總覽、主要結果三類核心圖；交付前檢查重疊、對齊、字級；方法示意圖可用圖像模型生成但須作者逐項核對，數據圖絕不用圖像模型畫 | 圖表 |
+| [`review-response`](skills/review-response) | 審稿回覆：每條意見固定編號，對到回應策略與稿件位置，寫會議 rebuttal 或期刊回覆信，最後逐條稽核有沒有漏；不編結果、只承諾作者同意且做得到的修改 | 審稿回覆 |
+| [`research-code`](skills/research-code) | 研究程式與訓練：先讀既有專案、重用基線，把方法每個模組對到程式；除錯照重現、根因、最小修補、驗證；先量瓶頸再優化；不改評估與資料切分，沒跑就說沒跑 | 研究程式 |
+| [`paper-watch`](skills/paper-watch) | 追新論文：依研究輪廓在叫到時掃描新論文，去重、分高中低相關、標出可能撞題；不自動排程，候選全來自真實查詢 | 追新論文 |
+| [`patent-draft`](skills/patent-draft) | 論文轉專利初稿：先提醒公開時點，再把論文整理成技術交底書、權利要求書與說明書初稿；只用作者材料，不給法律意見，交專利代理人審改 | 專利 |
+| [`systematic-review`](skills/systematic-review) | 系統性回顧：依 PRISMA 2020 先鎖計畫書，兩個獨立篩選者加研究者裁決，排除用固定代碼，種子研究查漏篩，流程圖數字由紀錄檔算出 | 系統性回顧 |
 | [`ai-use-disclosure`](skills/ai-use-disclosure) | AI 使用揭露：盤點使用 → 抄襲／代寫／輔助三分法 → 按目標機構格式生成誠實具體聲明 → 留痕自證 | 揭露 |
 
 ### 收尾 · 定稿階段
@@ -236,7 +236,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 
 ## 🌐 用英文叫用
 
-2.6.0 起，英文使用者不必懂中文就能用整套 Boya（Draft：實測範圍見 [`VERIFICATION.md`](VERIFICATION.md) 2026-12-13 一列）。
+2.6.0 起，英文使用者不必懂中文就能用整套 Boya（實測範圍見 [`VERIFICATION.md`](VERIFICATION.md) 2026-12-13 一列）。
 
 - **用英文叫得動**：25 個 skill 的說明都加了英文觸發語，例如 "check my references"、"review my paper"、"take me through my research"；`ROUTER.md` 同步列出。
 - **用英文回覆**：共同前置新增語言規則，使用者用什麼語言問，就用什麼語言答；必改／可辯／誤讀、已核實／待補這類固定標記，照 [`knowledge/en/output-glossary.md`](knowledge/en/output-glossary.md) 的英文寫法。
@@ -247,9 +247,9 @@ cp -r BOYA-skills/skills/* .claude/skills/
 
 ## 🔬 實測案例
 
-每個 skill 都拿**真實研究材料**跑過、把暴露的坑寫回規則——多數用在作者自己那本碩士論文上，是一條工作流全鏈的真實示範。
+1.0 的工作流都拿**真實研究材料**跑過、把暴露的坑寫回規則——多數用在作者自己那本碩士論文上，是一條工作流全鏈的真實示範。
 
-驗證狀態採三層：`Draft`、`Beta`、`Stable`。1.0 工作流的真實案例與 evidence ledger 全部保留；2.0 因技術 ID、觸發描述、自動接力協定與四項新能力均有變更，原有 17 個 skill 暫列 **Beta**，新增的 2 個實驗 skill 列 **Draft**。結構化案例與手動模型 runner 已就位，通過硬門／誠信 3/3 與其他 MUST ≥90% 後才恢復 Stable。詳見 [`VERIFICATION.md`](VERIFICATION.md)。
+Boya 不替 skill 標 Draft／Beta／Stable，改版就升版（2026-12-18 起）。之後新增的 skill 與功能跑過哪些材料、哪些還沒跑，照實記在 [`VERIFICATION.md`](VERIFICATION.md)。
 
 | # | 案例 | 一句話戰果 |
 |---|---|---|
@@ -333,6 +333,7 @@ Bug、公開問題與功能建議請使用 [GitHub Issues](https://github.com/Dy
 - **Nam, Yoon, et al.（2026）**, *ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI*, [arXiv:2609.19644](https://arxiv.org/abs/2609.19644)（Google Cloud AI Research）—— 用公開模型校準評估流程、提升要歸到提出的設計而非通用技巧、修稿用與驗收用的審讀分開、完整性稽核分層的做法；其全自動閉環流程與 Boya 的人類在環原則相反，不採用
 - [**vivid-illustration-skill**](https://github.com/yjz211/vivid-illustration-skill)（yjz211）—— 選圖前先看資料、先比兩種畫法、統計圖層要有資料依據、以最終寬度換算字級、修圖最多三輪、架構圖出兩個候選交作者選等繪圖做法的理念啟發；對方授權禁止衍生作品，Boya 只借方法、原創撰寫，未複製、翻譯或改寫其文字、程式、範本、色板與素材
 - [**FriendsDontLetFriends**](https://github.com/cxli233/FriendsDontLetFriends)（Chenxin Li，MIT）—— 「哪些圖不要這樣畫、該改用什麼」的選圖檢查（平均差不要只用長條、小樣本不畫小提琴、單向資料不用發散色階、熱圖要重排並查極端值、少用圓餅圖）的理念啟發；Boya 圖表範本庫的程式、示範資料與預覽圖皆為原創
+- [**writing-guide**](https://github.com/zlab-princeton-internal/writing-guide) 與 [**figure-guide**](https://github.com/zlab-princeton-internal/figure-guide)（Zhuang Liu，Princeton）—— 公開 LaTeX 原始檔前的清理檢查，以及向量圖、裁掉四周空白、圖中字不小於圖說等畫圖規則的理念啟發；對方無授權檔，Boya 只借思路、原創撰寫與實作，未複製其文字與範例圖
 - [**彭思達公開研究筆記**](https://pengsida.notion.site/c1a22465a0fa4b15a12985223916048e) —— 論文段落寫作方法（主題句前置、反向大綱）的理念啟發；僅借鑑方法理念，規則與行文原創重寫
 
 > 僅借鑑理念方向與問題意識，**提示語、結構、案例全部原創自製**——零內容轉述、不抄 prompt、不用截圖。這份分寸，也是本庫堅持的學術誠信。

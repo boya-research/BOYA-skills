@@ -1,24 +1,20 @@
 # VERIFICATION　博雅驗證證據鏈
 
-> 每個 skill 都拿真實研究材料跑過、把暴露的坑寫回規則。本表是過去實測的留痕證據；未來回歸斷言見 [evals/](evals/)。
+> 本檔照實記錄每次實際跑過的材料與核對，把暴露的坑寫回規則；未來回歸斷言見 [evals/](evals/)。
 > 資料源：[examples/](examples/) 與 git 歷史，不新增實測、只彙總已發生的。
 
 ## 驗證狀態
 
-| 狀態 | 意義 | 進入條件 |
-|---|---|---|
-| Stable | 已穩定 | 已用真實材料完整跑過，暴露的坑已寫回 `SKILL.md`，且有 example 或 eval 可回看 |
-| Beta | 可用但仍在磨 | 已有實測或局部案例，但邊界條件、地區語境或資料類型仍需要更多回歸 |
-| Draft | 草稿 | 只有設計或少量試跑，尚未形成可依賴的實測證據鏈 |
+2026-12-18 維護者決定：不再替 skill 或功能標 Draft／Beta／Stable，升版也不需要先有實跑真錄；改版就照版本策略升版。本檔只做一件事：照實記錄跑過什麼、結果如何、還缺什麼。下文歷史紀錄裡出現的 Draft／Beta／Stable 是當時的標記，保留原樣。
 
-Boya 1.0 的 15 個工作流均有真實材料與 evidence ledger，該歷史證據繼續有效。Boya 2.0 更換 14 個技術 ID、精簡觸發描述並重寫單入口接力協定；Boya 2.1 再新增 `claim-audit`、`research-record`、批准後局部修訂與逐題新手定位，因此目前 17 個 skill 暫列 **Beta**。結構化案例已建立；維護者顯式執行模型矩陣後，硬門與誠信規則須 3/3 通過、其他 MUST 須達 90%，才恢復 Stable。
+各 skill 目前跑過的範圍（細節見下方紀錄）：
 
-- **journal-fit**：1.0 已用中英文兩類作者須知實跑；2.0 新增 source_id 硬規，待模型矩陣確認後恢復 Stable。
-- **theoretical-framework**：1.0 已有國際關係、混合方法、人文思辨與政策分析案例；2.0 僅改名與精簡觸發，待回歸。
-- **literature-search**：1.0 已跑通中文題全鏈與 venue 證據；2.0 新增確定性查詢腳本，待回歸。
-- **claim-audit**：已以環境部／氣候變遷署碳費頁面跑通 supported／unsupported／block 與局部修訂接力；待跨學科、長稿與模型矩陣回歸。
-- **research-record**：已跑通材料、未知、pending／confirmed 決策與 checkpoint 全鏈；待跨對話真實恢復與模型矩陣回歸。
-- **experiment-design**、**experiment-analysis**（2026-12-02 新增，**Draft**）：規則取自作者本人一項尚未發表的計算實驗的設計、預註冊鎖定、偏離紀錄與第一次確認性計算經過；研究細節不放進公開倉庫。2.2.0 以一篇已發表的 Nature 開放取用論文做公開體檢案例（[examples/2026-12-02-experiment-review-robin.md](examples/2026-12-02-experiment-review-robin.md)），只跑到「體檢既有設計」與結論分級；從零設計、鎖定與正式執行紀錄尚未以公開材料實跑，也沒有跑過模型矩陣，因此維持 Draft。
+- **journal-fit**：1.0 已用中英文兩類作者須知實跑；2.0 新增的 source_id 硬規尚未跑模型矩陣；會議分支與公開原始檔清理尚未用作者真實投稿跑過。
+- **theoretical-framework**：1.0 已有國際關係、混合方法、人文思辨與政策分析案例；2.0 僅改名與精簡觸發。
+- **literature-search**：1.0 已跑通中文題全鏈與 venue 證據；2.0 新增確定性查詢腳本。
+- **claim-audit**：已以環境部／氣候變遷署碳費頁面跑通 supported／unsupported／block 與局部修訂接力；跨學科與模型矩陣尚未跑。
+- **research-record**：已跑通材料、未知、pending／confirmed 決策與 checkpoint 全鏈；跨對話真實恢復尚未跑。
+- **experiment-design**、**experiment-analysis**（2026-12-02 新增）：規則取自作者本人一項尚未發表的計算實驗；2.2.0 以一篇已發表的 Nature 開放取用論文做公開體檢案例（[examples/2026-12-02-experiment-review-robin.md](examples/2026-12-02-experiment-review-robin.md)），只跑到「體檢既有設計」與結論分級；從零設計、鎖定與正式執行紀錄尚未以公開材料實跑。
 
 ## Boya 2.0 驗證入口
 
@@ -514,6 +510,14 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 - check: 靜態契約、結構化案例、離線單元測試（CI 沒有 matplotlib／R 時跳過實際繪圖測試）；本機另以 matplotlib 3.11 與 R 4.5／ggplot2 4.0 實際畫出全部示範圖，36 張 Python 圖與 8 張 R 圖跑 `audit_figure.py` 無「必改」，並逐張目視；另用一份未公開研究的真實結果試接 4 個範本（未進倉庫）。未跑模型 skill。
 - result: 不確定——Draft。範本能正確出圖，但尚未在作者真實論文中完整使用。
 - next: 作者用真實論文資料畫圖時留下實跑紀錄（`examples/`），再評估升級；地圖以外的空間圖、R 版其餘範本視需求補。
+
+### 2026-12-18 · journal-fit 公開原始檔清理、research-figure 圖檔檢查擴充
+
+- claim: `journal-fit` 新增 `check_source_release.py`，上傳 arXiv 或公開 LaTeX 原始檔前列出註解、隱藏段、作者批註巨集、TODO、沒用到的檔、舊版與回覆檔、`.git`、編譯產物與缺 `.bbl`（唯讀、不刪檔）；`research-figure` 的 `audit_figure.py` 加點陣圖、四周空白、圖中字對圖說字級三項檢查。借鑑 zlab writing-guide WG12、figure-guide FG2–FG4（無授權檔，只借思路）。
+- source: [writing-guide 登記](docs/borrowing/2026-12-18-writing-guide.md)、[figure-guide 登記](docs/borrowing/2026-12-18-figure-guide.md)、`tests/test_check_source_release.py`、`tests/test_audit_figure.py`、兩個 skill 的 eval 與新案例（`journal-fit-source-release`、`research-figure-raster-pdf`）。
+- check: 離線單元測試；本機另從 arXiv 下載 6 篇論文原始檔實跑清理檢查，取其中 40 個 PDF 圖與 matplotlib 3.11 自製圖實跑圖檔檢查（PyMuPDF），逐張開圖核對被標出的圖。實跑抓到的誤報（上色的升降巨集、overpic 載入的圖、arXiv 設定檔、色條與小圖示）已修正並補測試。模型矩陣未跑。
+- result: 不確定。工具可用；6 篇真實原始檔都已清理過，清理檢查的「必改」項只有自製測試覆蓋；不證明模型照 skill 執行的品質。
+- next: 有作者真實、尚未清理的投稿專案時再實跑並留 `examples/` 紀錄（不是升版前提）；尚未發版。
 
 ### 2026-12-13 · 全部 25 個 skill · 英文叫用（2.6.0）
 

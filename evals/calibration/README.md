@@ -1,4 +1,4 @@
-# 審稿校準（Draft，2026-12-04）
+# 審稿校準（2026-12-04）
 
 借鑑 academic-research-skills 的審稿校準（AR7，只借方法）：用結果已知的論文檢查 `manuscript-review` 的判斷準不準。只用於維護與 eval 設計，不在一般審稿時執行。
 

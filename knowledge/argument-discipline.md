@@ -1,6 +1,6 @@
 # 選題與論證紀律：易混概念、證據地圖、主張上限
 
-> 給 `research-question`、`research-design`、`theoretical-framework`、`academic-revision` 共用。Draft（2026-12-04）。改寫自 nature-skills 的 `nature-social-science`（Apache-2.0，提交 `6a259d6`），原文以社會科學為對象；這裡的做法文科、社科與理科都適用。研究問題、證據路線與主張的最終判斷由研究者決定。
+> 給 `research-question`、`research-design`、`theoretical-framework`、`academic-revision` 共用。2026-12-04 加入。改寫自 nature-skills 的 `nature-social-science`（Apache-2.0，提交 `6a259d6`），原文以社會科學為對象；這裡的做法文科、社科與理科都適用。研究問題、證據路線與主張的最終判斷由研究者決定。
 
 ## 1. 從哪裡進來
 

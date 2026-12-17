@@ -53,7 +53,7 @@ Boya 不適合用來做這些事：
 - 進入下一階段前，要交出什麼產出物。
 - 哪些判斷不能交給 AI。
 
-### 用英文叫用（2.6.0 起，Draft）
+### 用英文叫用（2.6.0 起）
 
 每個 skill 都有英文觸發語，使用者用英文提問時會用英文回覆，固定標記照 [knowledge/en/output-glossary.md](knowledge/en/output-glossary.md)。英文範本在 `templates/en/`，英文知識卡在 `knowledge/en/`。規則主檔仍是繁體中文一份，鐵律與硬停不因語言改變。英文使用者請看 [GUIDE.en.md](GUIDE.en.md)。例如：
 
@@ -186,9 +186,9 @@ manuscript-review
 
 一般研究者不必先讀 `evals/` 才能使用 Boya；但如果你想 fork 這套 skill，請先讀對應 eval。
 
-## 6. Boya 2.0 驗證狀態
+## 6. 驗證紀錄
 
-1.0 工作流的真實案例與 evidence ledger 全部保留。2.0 更換技術 ID、觸發描述與自動接力協定，並新增主張查核、研究檔案、批准後局部修訂與逐題新手定位，因此 17 個 skill 暫列 Beta；結構化案例與手動模型 runner 已就位。2.2.0 新增的 `experiment-design`、`experiment-analysis` 已有一篇公開體檢案例，仍列 Draft。
+Boya 不替 skill 標 Draft／Beta／Stable 等驗證狀態，改版就升版（2026-12-18 起）。每個 skill 實際跑過哪些材料與核對，照實記在 [VERIFICATION.md](VERIFICATION.md)；1.0 工作流的真實案例與 evidence ledger 全部保留。
 
 其中 `journal-fit` 仍有三條特別重要的限制：
 
@@ -196,7 +196,7 @@ manuscript-review
 - 目標刊規範必須來自你提供或實際取得的原始來源；查不到就標「待補」。
 - 它只指出差距，不替你決定投不投，也不代寫修改稿。
 
-維護者顯式跑模型矩陣後，硬門與誠信規則須 3/3 通過，其他 MUST 行為須達 90%，才恢復全套 Stable。CI 只跑靜態契約、案例結構與離線工具測試，不自動消耗模型額度。
+模型矩陣由維護者顯式執行，用來找回歸問題，不當作升版門檻。CI 只跑靜態契約、案例結構與離線工具測試，不自動消耗模型額度。
 
 ## 7. 誠信紅線
 
@@ -219,7 +219,7 @@ Boya 的底線很簡單：AI 是副駕駛，不是機長。
 
 凡是查不到、沒有來源、你自己也不確定的內容，都應該標「待補」或「需人工確認」。
 
-### AI 輔助研究：工具怎麼選（Draft，2026-12-04）
+### AI 輔助研究：工具怎麼選（2026-12-04）
 
 借鑑 Supervisor-Skills 的 AI 輔助研究行為規則（只借方法）。Boya 不推薦特定商業產品；依工作類型選工具，並記得所有 AI 產出都要你本人核對：
 
@@ -297,7 +297,7 @@ Boya 的底線很簡單：AI 是副駕駛，不是機長。
 - [AGENTS.md](AGENTS.md)：倉庫定位、版本策略、版權模式。
 - [CONVENTIONS.md](CONVENTIONS.md)：skill 寫作公約。
 - [RULES.md](RULES.md)：誠信鐵律。
-- [VERIFICATION.md](VERIFICATION.md)：驗證狀態與 evidence ledger。
+- [VERIFICATION.md](VERIFICATION.md)：驗證紀錄與 evidence ledger。
 - [evals/README.md](evals/README.md)：回歸斷言格式。
 
 新增 skill 的基本節奏：
@@ -306,6 +306,6 @@ Boya 的底線很簡單：AI 是副駕駛，不是機長。
 2. 再寫 `skills/<skill>/SKILL.md`。
 3. 若需要可填空骨架，新增 `templates/<name>.md`。
 4. 接入 `ROUTER.md`。
-5. 未實測前只能標 Draft；拿真實材料跑過、把坑寫回規則後，才考慮升 Beta 或 Stable。
+5. 改完就照版本策略升版；不需要先實跑，也不標 Draft／Beta／Stable。實際跑過哪些核對，照實記在 VERIFICATION.md。
 
 用真實材料跑完後想改 skill，先用 [templates/skill-lesson-proposal.md](templates/skill-lesson-proposal.md) 寫經驗回寫提案，維護者批准後才動 `SKILL.md`（見 [CONVENTIONS.md](CONVENTIONS.md) §11）。

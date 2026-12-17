@@ -1,4 +1,4 @@
-# 圖表範本庫（Draft）
+# 圖表範本庫
 
 Boya 原創的 36 個繪圖範本（MIT）。每個範本是一支可以直接跑的 Python 程式，開頭有一段「依作者資料改這裡」，接作者的真實 CSV 就能出圖。只需要 `matplotlib`（`pip install matplotlib`）；不用 pandas、seaborn。其中 8 個另有 R 版（`r/`，只需要 `ggplot2`），畫法與資料格式和 Python 版相同。
 

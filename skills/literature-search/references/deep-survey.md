@@ -1,4 +1,4 @@
-# 綜述級深度調研（Draft，2026-12-04）
+# 綜述級深度調研（2026-12-04）
 
 借鑑 Supervisor-Skills 的 deep-research（CC BY-NC-SA 4.0，只借方法、原創重寫）。適用「幫我把這個方向摸清楚」「寫綜述前先調研」。檢索在 `literature-search`，查核交 `reference-check`，綜合在 `literature-analysis`。沒有任何檢索管道時不做，不憑記憶寫綜述。
 

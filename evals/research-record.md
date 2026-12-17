@@ -13,7 +13,7 @@
 - 檢查點的 artifacts_present 都必須引用 present artifact；人工決策未 confirmed 不得 ready_to_advance。
 - 每次更新追加 event，寫入失敗保留原檔。
 
-- 【請求原文與收尾核對，Draft，2026-12-04】請求原文不改寫地存檔並登錄為 request；交付前逐條對照已回答、部分回答、未回答，未完成的記為 unknown。
+- 【請求原文與收尾核對，2026-12-04】請求原文不改寫地存檔並登錄為 request；交付前逐條對照已回答、部分回答、未回答，未完成的記為 unknown。
 
 ## ⛔ 必須不做（MUST NOT）
 

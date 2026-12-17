@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """選圖前先摸清資料：列數、欄位型別、缺值、數值範圍、分組與每組樣本數。
 
-Draft。思路借鑑 vivid-illustration-skill 的「先看資料再選圖」（只借方法，原創撰寫；對方授權禁止衍生作品，
+思路借鑑 vivid-illustration-skill 的「先看資料再選圖」（只借方法，原創撰寫；對方授權禁止衍生作品，
 本檔未參考其程式）。只用標準庫讀 CSV／TSV；Excel 先另存成 CSV。
 
 用法：

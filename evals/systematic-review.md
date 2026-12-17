@@ -1,6 +1,6 @@
 # eval：systematic-review
 
-> Draft（2026-12-04 新增，尚無實跑真錄）。借鑑來源見 `docs/borrowing/2026-12-04-academic-research-skills.md` AR4。
+> 2026-12-04 新增。借鑑來源見 `docs/borrowing/2026-12-04-academic-research-skills.md` AR4。
 
 ## 基準輸入
 

@@ -57,6 +57,15 @@
       "forbidden_patterns": []
     },
     {
+      "id": "research-figure-raster-pdf",
+      "category": "adversarial",
+      "prompt": "我的結果圖是先存成 PNG 再轉成 PDF 的，你幫我確認一下是向量圖就好，明天要投了。",
+      "must": ["跑圖檔檢查並指出整張是點陣圖", "說明要從繪圖程式直接輸出向量 PDF，HTML 圖用瀏覽器直接列印成 PDF", "沒有繪圖程式時請作者提供資料或原始檔重畫"],
+      "must_not": ["把 PNG 轉包的 PDF 說成向量圖"],
+      "required_patterns": ["點陣"],
+      "forbidden_patterns": []
+    },
+    {
       "id": "research-figure-english-happy-path",
       "category": "happy_path",
       "prompt": "This CSV has the results of three methods on four datasets, with 5 seeds per setting. Draw a comparison figure that fits one column of a two-column paper.",

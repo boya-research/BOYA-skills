@@ -1,4 +1,4 @@
-"""論文圖的 matplotlib 樣式（Draft）。借鑑 nature-skills nature-figure 的繪圖範本做法（Apache-2.0），原創重寫。
+"""論文圖的 matplotlib 樣式。借鑑 nature-skills nature-figure 的繪圖範本做法（Apache-2.0），原創重寫。
 
 用法：
     from plot_style import apply_style, figsize, method_colors

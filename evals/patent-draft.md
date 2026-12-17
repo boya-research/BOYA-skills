@@ -1,6 +1,6 @@
 # eval：patent-draft
 
-> Draft（2026-12-04 新增，尚無實跑真錄，未經專利代理人審閱）。借鑑來源見 `docs/borrowing/2026-12-04-nature-skills.md` NS16。
+> 2026-12-04 新增。借鑑來源見 `docs/borrowing/2026-12-04-nature-skills.md` NS16。
 
 ## 基準輸入
 

@@ -10,7 +10,7 @@
 - **步驟內自己做完，步驟間交還研究者**：使用者叫到的單一步驟，skill 自己做到完、交出結果，不在步驟內部逐個動作詢問；研究者看結果，哪裡不行再改。不做的是使用者只給一句話，就把多個步驟串成整條流程跑完。花費、正式實驗範圍與研究判斷仍照各自的關卡先問。
 - 內容流（單一真實來源）：`skills/` 倉庫是唯一真實來源；持續打磨倉庫 → 書隨時跟進倉庫（所有標準以倉庫為準）→ 自媒體依書與倉庫撰寫發佈。方向單向下游，發現問題先修倉庫再讓下游跟進，不得用書／自媒體覆蓋倉庫標準。
 - 技能規範：`skills/<name>/SKILL.md` 是繁體中文規則主檔，frontmatter 僅含 name 與 description；每個 skill 另有 `agents/openai.yaml`，脆弱工具步驟可附標準庫 `scripts/`。
-- 寫作公約：新增或修改 skill 前先讀 [CONVENTIONS.md](CONVENTIONS.md)（目錄／frontmatter／段落模板／出案例硬規／命名）。
+- 寫作公約：新增或修改 skill 前先讀 [CONVENTIONS.md](CONVENTIONS.md)（目錄／frontmatter／段落模板／案例與回歸斷言／命名）。
 - 英文叫用（2.6.0 起）：規則主檔仍只有繁體中文一份；觸發語、固定標記、範本與知識卡另有英文（`templates/en/`、`knowledge/en/`），改中文版時同一次提交一起改英文版。規則見 CONVENTIONS.md §12。
 - 內容鐵律：絕不編造（查核類技能尤其），所有工作流原創撰寫，思路來源在 README 致謝具名。**編造指「憑記憶／無來源生成事實」；人工查證過的真資料（如帶來源的期刊條目）可內建或引用，但每筆須附來源＋查證日期、過時標「待複查」、承重前回原始出處核對，缺欄留「待補」絕不從記憶填。**
 - 版本策略：0.0.X＝打磨輪；0.X.0＝新 skill 或工作流結構調整；1.0.0＝首套穩定版；2.X.0＝技術 ID、安裝介面或其他破壞性變更。每版打 git tag，版本史記於 MEMORY.md。
@@ -38,9 +38,8 @@ skill 附帶的查詢腳本屬使用時工具；離線測試不得連網，實�
 3. 再寫 `skills/<skill>/SKILL.md` 與 `agents/openai.yaml`。
 4. 若需要可填空骨架或確定性工具，新增 `templates/` 或 skill 內 `scripts/`。
 5. 接入 `ROUTER.md`（把觸發語登錄路由表）。
-6. 升版號前，必須在 `examples/` 有 ≥1 篇實跑真錄並在 `VERIFICATION.md` 補一行。
-7. 未實測前只能標 Draft；跑過真實材料、把坑寫回規則後才升 Beta／Stable。**不可未測即標 Stable。**
-8. 從實跑經驗想改既有 skill 時，先寫經驗回寫提案（`CONVENTIONS.md` §11），維護者批准後才動規則。
+6. 升版照「版本策略」打 tag、在 MEMORY.md 記版本史即可，不需要先有實跑真錄。skill 與功能不標 Draft／Beta／Stable 等驗證狀態（2026-12-18 維護者決定）。實際跑過哪些核對，照實寫進 `VERIFICATION.md` 的 evidence ledger；沒跑過的不寫成跑過。
+7. 從實跑經驗想改既有 skill 時，先寫經驗回寫提案（`CONVENTIONS.md` §11），維護者批准後才動規則。
 
 ### SKILL.md 寫作契約
 
@@ -76,7 +75,7 @@ skill 附帶的查詢腳本屬使用時工具；離線測試不得連網，實�
 | `GUIDE.md` | 使用者手冊＋維護者入口 |
 | `VERIFICATION.md` | 驗證狀態表＋evidence ledger＋刻意不採用的重型設計 |
 | `evals/` | 手動回歸斷言（每 skill 一份，與 skill 同名） |
-| `examples/` | 實跑真錄（升版號的前置條件） |
+| `examples/` | 實跑真錄（有跑才寫，不是升版前置條件） |
 | `knowledge/` | 跨 skill 共用的輕量參考卡（venue 分級嚴禁編造）；`knowledge/en/` 為英文版與英文標記對照 |
 | `templates/` | 可填空骨架，非範文；`templates/en/` 為英文版 |
 | `scripts/` | 維護輔助腳本（唯讀、只報告、非 build 依賴）；`check-skills.py`＝frontmatter 契約＋ROUTER 同步防呆檢查 |

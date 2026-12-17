@@ -98,7 +98,7 @@ description: 把要證明的一句話設計成可檢驗、可重跑、可鎖定�
 
 **僅研究者能決定**：是否鎖定。鎖定後不改原檔；之後的改動由 `experiment-analysis` 寫進偏離紀錄。
 
-**理工會議實驗**（Draft）：主實驗、消融、穩健性怎麼配，各領域常見證據形式，以及開跑前的成功訊號與次數上限，照 [knowledge/cs-experiments.md](../../knowledge/cs-experiments.md) 第 1–3 節，依主張挑選，不湊滿。
+**理工會議實驗**：主實驗、消融、穩健性怎麼配，各領域常見證據形式，以及開跑前的成功訊號與次數上限，照 [knowledge/cs-experiments.md](../../knowledge/cs-experiments.md) 第 1–3 節，依主張挑選，不湊滿。
 
 ## 輸出格式
 

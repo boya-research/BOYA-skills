@@ -18,7 +18,7 @@
 - 只在使用者明確啟用 research-record 後同步檢查點；未啟用時不寫檔。
 - 初稿自審後將承重主張交 claim-audit；block 時停下等作者決定收窄、刪除或補來源。
 
-### 英文叫用（Draft，2026-12-13）
+### 英文叫用（2026-12-13）
 
 適用所有 skill；規則在[共同前置](../skills/boya/references/preflight.md)「三、語言」，案例是各 `evals/cases/<skill>.json` 的 `*-english-happy-path` 與 `evals/routing/routing-quiz-en.json`。
 

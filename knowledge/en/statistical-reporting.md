@@ -1,6 +1,6 @@
 # Statistical reporting checklist
 
-> Shared by `manuscript-review` and `experiment-analysis`. Draft (2026-12-04). Borrowed from: the statistical review of nature-skills, the statistical reporting standards of academic-research-skills (method only), and the data analysis rules of EvoScientist. It checks only how the manuscript reports; it does not rerun the analysis for the author, and numbers are calculated only from the author's result files.
+> Shared by `manuscript-review` and `experiment-analysis`. Added 2026-12-04. Borrowed from: the statistical review of nature-skills, the statistical reporting standards of academic-research-skills (method only), and the data analysis rules of EvoScientist. It checks only how the manuscript reports; it does not rerun the analysis for the author, and numbers are calculated only from the author's result files.
 
 1. **Experimental unit and replication**: what the unit of the statistics is (participants, samples, runs, datasets); how many replications; technical replicates and independent replicates kept apart.
 2. **Center and spread**: a mean or median together with a standard deviation, standard error, or interquartile range, with a clear statement of which one.

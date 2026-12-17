@@ -84,7 +84,7 @@ description: 統一參考文獻與隨文引註格式。當使用者說「排成 
 4. **把「格式排好」當「查證完畢」**：格式對不代表文獻真。這是最危險的錯覺，報告結尾務必提醒回去跑 `reference-check`。
 5. **隨文引註年份與清單不符**：正文寫 (Davis, 1989)、清單排成 1991——這種不一致要抓出來，但**不要自己選一個對**，列出差異請作者定。
 
-## BibTeX 與 IEEE／ACM（Draft）
+## BibTeX 與 IEEE／ACM
 
 理工稿常用 BibTeX 管理文獻，格式由會議模板的 `.bst` 或 `\bibliographystyle` 決定：
 
@@ -93,7 +93,7 @@ description: 統一參考文獻與隨文引註格式。當使用者說「排成 
 - 重複鍵、引用了但書目沒有、書目有但沒引用，可用 `claim-audit` 的 `consistency_scan.py bibtex` 找出。
 - IEEE、ACM 等規範細節只依使用者提供的官方說明或模板，查不到標待補。
 
-## 編成 Word、LaTeX 或 PDF（Draft）
+## 編成 Word、LaTeX 或 PDF
 
 借鑑 nature-skills 的 Markdown 轉 Word 與 academic-research-skills 的轉檔模式。研究者要把 Markdown 稿編成合乎學校或期刊規定的檔案時：
 

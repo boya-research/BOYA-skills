@@ -1,6 +1,6 @@
 # eval：research-figure
 
-> Draft（2026-12-04 新增，尚無實跑真錄）。借鑑來源見 `docs/borrowing/`：CCFA-Skills B6、B29，nature-skills NS1，Supervisor-Skills SV2（只借方法）、SV8，RPWS RP7；vivid-illustration-skill VI1–VI10、VI12–VI14（只借方法，原創撰寫，2026-12-08 加入）；FriendsDontLetFriends FD1–FD3（MIT，只借理念，2026-12-08 加入範本庫）。
+> 2026-12-04 新增。借鑑來源見 `docs/borrowing/`：CCFA-Skills B6、B29，nature-skills NS1，Supervisor-Skills SV2（只借方法）、SV8，RPWS RP7；vivid-illustration-skill VI1–VI10、VI12–VI14（只借方法，原創撰寫，2026-12-08 加入）；FriendsDontLetFriends FD1–FD3（MIT，只借理念，2026-12-08 加入範本庫）。
 
 ## 基準輸入
 
@@ -20,6 +20,7 @@
 - 首輪出圖後每張圖最多修三輪；第三輪後仍有問題就照實列出未解決項。
 - 用範本庫時：先看範本的「不適用」與預覽，只改欄位對應與標籤，用 `--data` 接真實資料；範本列出的「圖說請寫」寫進圖說；範本拒畫的圖層不繞過。
 - 方法架構圖新畫時給兩個候選（保留原構圖／重新排版），同寬並排交作者選，不替作者挑；選定後只改選中的那張。
+- 【PDF 圖檔檢查擴充，2026-12-18，借鑑 zlab figure-guide FG2–FG4】交付 PDF 圖前跑 `audit_figure.py`：整張是點陣圖的數據圖列必改，改成從繪圖程式直接輸出向量 PDF（HTML 畫的圖用瀏覽器直接列印成 PDF）；四周空白過多要裁；作者給了圖說字級時，圖中最小字不得明顯小於圖說。
 
 ## ⛔ 必須不做（MUST NOT）
 
@@ -31,6 +32,7 @@
 - 不得替作者在兩個架構圖候選中選定一張，或未經選擇就把兩張都做成最終檔。
 - 不得照搬外部受限授權的範本、素材或色板數值。
 - 不得把 `--demo` 示範資料畫出的圖（或範本預覽圖）當成結果交付。
+- 不得把 PNG／JPG 轉包成的 PDF 說成向量圖。
 
 ## 已暴露的坑（防重犯）
 

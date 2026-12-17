@@ -1,6 +1,6 @@
 # Discipline in choosing a question and arguing: easily confused concepts, the evidence map, the ceiling on claims
 
-> Shared by `research-question`, `research-design`, `theoretical-framework`, and `academic-revision`. Draft (2026-12-04). Adapted from `nature-social-science` in nature-skills (Apache-2.0, commit `6a259d6`), which was written for the social sciences; the practices here apply to the humanities, the social sciences, and science and engineering alike. The final judgment on the research question, the routes to evidence, and the claims belongs to the researcher.
+> Shared by `research-question`, `research-design`, `theoretical-framework`, and `academic-revision`. Added 2026-12-04. Adapted from `nature-social-science` in nature-skills (Apache-2.0, commit `6a259d6`), which was written for the social sciences; the practices here apply to the humanities, the social sciences, and science and engineering alike. The final judgment on the research question, the routes to evidence, and the claims belongs to the researcher.
 
 ## 1. Where to enter
 

@@ -1,6 +1,6 @@
 # eval：paper-watch
 
-> Draft（2026-12-04 新增，尚無實跑真錄）。借鑑來源見 `docs/borrowing/`：CCFA-Skills B7、frontier-tracker FT1–FT5、nature-skills NS19。
+> 2026-12-04 新增。借鑑來源見 `docs/borrowing/`：CCFA-Skills B7、frontier-tracker FT1–FT5、nature-skills NS19。
 
 ## 基準輸入
 

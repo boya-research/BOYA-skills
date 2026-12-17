@@ -147,9 +147,9 @@ Knowledge cards are light reference cards that remind you what to check and how 
 
 `evals/` holds regression assertions for maintainers and advanced users. Ordinary researchers do not need to read them to use Boya. Every skill has one English case (`<skill>-english-happy-path`), and there is an English routing quiz in `evals/routing/routing-quiz-en.json`.
 
-## 6. Validation status
+## 6. Validation records
 
-Validation uses Draft, Beta, and Stable; see [VERIFICATION.md](VERIFICATION.md) (in Chinese). The original 17 skills are Beta, and skills and features added from 2.2.0 onward are Draft. English invocation (2.6.0) is Draft: it has been tested with an English routing quiz and one English case per skill, and has not yet been run on a full English manuscript.
+From 2026-12-18, Boya no longer labels skills as Draft, Beta, or Stable; changes ship as new versions. What each skill has actually been run on is recorded in [VERIFICATION.md](VERIFICATION.md) (in Chinese). English invocation (2.6.0) has been tested with an English routing quiz and one English case per skill, and has not yet been run on a full English manuscript.
 
 For `journal-fit`, three limits matter especially:
 
