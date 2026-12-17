@@ -22,7 +22,7 @@ Boya 幫你磨題、查引用、讀文獻、設計方法與實驗、判讀結果
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-25-7e57c2?style=for-the-badge)](#二十五個-skill)
-[![version](https://img.shields.io/badge/version-2.6.0-7e57c2?style=for-the-badge)](MEMORY.md)
+[![version](https://img.shields.io/badge/version-2.7.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![繁體中文](https://img.shields.io/badge/繁體中文-First-e4002b?style=for-the-badge)](#)
 
 </div>
@@ -311,6 +311,7 @@ Bug、公開問題與功能建議請使用 [GitHub Issues](https://github.com/Dy
 | `2.4.0` | 主張強度校準：學術潤稿可雙向檢查說太弱與說過頭、比對原稿與改稿、全文逐節盤點；審稿回覆、雙語摘要、自我審查、投稿對標與大綱補相應規則；實驗設計管線校準、結果歸因檢查、修稿與驗收分開、查核分層結論（皆 Draft） |
 | `2.5.0` | 科研圖表範本庫：36 個原創圖表範本（8 個另有 R 版，附示範資料與預覽）、選圖前先摸清資料、兩種畫法比較、最終寬度字級換算與圖集清單對帳（皆 Draft）；新增 Best-Paper-Writing-Skill 借鑑評估 |
 | `2.6.0` | 英文叫用：25 個 skill 加英文觸發語，共同前置新增語言規則（使用者用什麼語言就用什麼語言回覆）；新增英文固定標記對照、17 份英文範本、英文知識卡與英文學術寫作症狀卡；英文路由小測驗與每個 skill 一個英文案例；四語 README 對齊、新增英文使用手冊（皆 Draft） |
+| `2.7.0` | 取消 Draft／Beta／Stable 驗證狀態，改版就升版，跑過什麼照實記在驗證紀錄；投稿對標新增公開 LaTeX 原始檔前清理檢查（藏起來的段落、作者批註、舊檔、`.git`）；科研圖表的檢查工具加查整張點陣圖、四周空白與圖中字比圖說小太多 |
 
 每個版本打 git tag，CHANGELOG 記在 [`MEMORY.md`](MEMORY.md#changelog)。
 

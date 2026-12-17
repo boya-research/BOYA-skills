@@ -22,7 +22,7 @@ Boya 帮你磨题、查引用、读文献、设计方法与实验、判读结果
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-25-7e57c2?style=for-the-badge)](#二十五个-skill)
-[![version](https://img.shields.io/badge/version-2.6.0-7e57c2?style=for-the-badge)](MEMORY.md)
+[![version](https://img.shields.io/badge/version-2.7.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![繁体中文](https://img.shields.io/badge/繁體中文-First-e4002b?style=for-the-badge)](#)
 
 </div>
@@ -88,7 +88,7 @@ flowchart TD
 
 ## 📦 二十五个 skill
 
-> **一个入口＋二十四个专用 skill＝二十五个**。用户只需先呼叫 `boya`，它会自动接力；熟练用户仍可直接呼叫任何专用 skill。1.0 的真实案例证据保留，2.0 新增主张查核、选用研究文件、批准后局部修订与逐题新手定位；原有 17 个列为 Beta，待显式模型矩阵通过后恢复 Stable；2.2.0 新增的实验设计与结果判读两个 skill 已有一篇公开体检案例，仍列 Draft。2026-12-04 新增的科研图表、审稿回复、研究代码、追新论文、系统性回顾、专利初稿六个 skill 为 Draft，尚待真实材料实跑。
+> **一个入口＋二十四个专用 skill＝二十五个**。用户只需先呼叫 `boya`，它会自动接力；熟练用户仍可直接呼叫任何专用 skill。1.0 的真实案例证据保留，2.0 新增主张查核、选用研究文件、批准后局部修订与逐题新手定位；每个 skill 实际跑过哪些材料，照实记在 [`VERIFICATION.md`](VERIFICATION.md)。
 
 ### 核心 · 一阶段一个
 
@@ -100,20 +100,20 @@ flowchart TD
 | [`literature-analysis`](skills/literature-analysis) | 文献精读与矩阵：单篇四栏笔记（主张／证据／方法／可挑战处）、跨篇对照矩阵、综述对话地图 | 读文献 |
 | [`theoretical-framework`](skills/theoretical-framework) | 理论框架定锚：从文献地图摊候选框架（解释什么／理论代价／库存支撑）、推荐分层（主框架→中介机制→实证抓手→落点）、硬 GATE 让你拍板主框架；另有辅助框架嵌入与逆向体检两模式。 | 框架 |
 | [`research-design`](skills/research-design) | 研究设计：方法地图、起草访谈大纲／问卷＋人工校准、角色扮演预访谈、编码建议（诠释留你）、统计谬误核验 | 设计 |
-| [`experiment-design`](skills/experiment-design) | 实验设计与预注册（Draft）：把要证明的一句话摊成「结果偏哪边各说什么」、核对比的是不是同一件事、固定其他条件、配基线与上限、调与验分开、自动评分配人工对照、先试跑量费用再锁定 | 实验设计 |
-| [`experiment-analysis`](skills/experiment-analysis) | 实验记录与结果判读（Draft）：每次正式执行一张记录卡、锁定后的改动写偏离记录、照预注册判定假设、每句结论标确认性／有对照未预注册／探索性／描述性；不利结果照报 | 实验判读 |
-| [`paper-outline`](skills/paper-outline) | 论文骨架：选结构模式（IMRaD／综述／思辨／政策）、长出大纲、段落论证链 claim–evidence–warrant（专补推理桥）；依作者材料一次起草一节，每句对到材料、缺的标待核（Draft） | 大纲 |
-| [`academic-revision`](skills/academic-revision) | 学术润稿：依旧文校准作者声音、修改既有段落、诊断套话与空洞结构；选用 sidecar hash 与批准清单保证「只改这几段」；主张强度校准（不怂也不吹，Draft） | 初稿 |
+| [`experiment-design`](skills/experiment-design) | 实验设计与预注册：把要证明的一句话摊成「结果偏哪边各说什么」、核对比的是不是同一件事、固定其他条件、配基线与上限、调与验分开、自动评分配人工对照、先试跑量费用再锁定 | 实验设计 |
+| [`experiment-analysis`](skills/experiment-analysis) | 实验记录与结果判读：每次正式执行一张记录卡、锁定后的改动写偏离记录、照预注册判定假设、每句结论标确认性／有对照未预注册／探索性／描述性；不利结果照报 | 实验判读 |
+| [`paper-outline`](skills/paper-outline) | 论文骨架：选结构模式（IMRaD／综述／思辨／政策）、长出大纲、段落论证链 claim–evidence–warrant（专补推理桥）；依作者材料一次起草一节，每句对到材料、缺的标待核 | 大纲 |
+| [`academic-revision`](skills/academic-revision) | 学术润稿：依旧文校准作者声音、修改既有段落、诊断套话与空洞结构；选用 sidecar hash 与批准清单保证「只改这几段」；主张强度校准（不怂也不吹） | 初稿 |
 | [`manuscript-review`](skills/manuscript-review) | 自我审查（**模拟审查**）：一桌审稿人（方法论／领域／魔鬼代言人／主编）轮审＋诚信自查＋意见分级（必改／可辩／误读） | 自审 |
 | [`claim-audit`](skills/claim-audit) | 主张来源查核：优先回源核对数字、因果、比较、趋势与核心论据；定位原文、留 verdict 与 pass/review/block，不把 DOI 存在当成内容支持 | 主张查核 |
 | [`thesis-defense-prep`](skills/thesis-defense-prep) | 答辩准备：论文 → 简报骨架、分层出难题（澄清／方法／理论／贡献／陷阱）、答询策略（含英文） | 答辩 |
-| [`journal-fit`](skills/journal-fit) | 投稿对标：用定稿对上目标期刊的真实作者须知或会议当届投稿页（会议分支 Draft），列出 must-fix／should-fix／待补查证；不编 venue 规范与 CCF 等级、不代决定投哪里 | 投稿 |
-| [`research-figure`](skills/research-figure) | 科研图表（Draft）：依真实数据用可重跑程序画论文图，规划动机例子、方法总览、主要结果三类核心图；交付前检查重叠、对齐、字级；方法示意图可用图像模型生成但须作者逐项核对，数据图绝不用图像模型画 | 图表 |
-| [`review-response`](skills/review-response) | 审稿回复（Draft）：每条意见固定编号，对到回应策略与稿件位置，写会议 rebuttal 或期刊回复信，最后逐条稽核有没有漏；不编结果、只承诺作者同意且做得到的修改 | 审稿回复 |
-| [`research-code`](skills/research-code) | 研究代码与训练（Draft）：先读既有项目、重用基线，把方法每个模组对到程序；除错照重现、根因、最小修补、验证；先量瓶颈再优化；不改评估与数据切分，没跑就说没跑 | 研究代码 |
-| [`paper-watch`](skills/paper-watch) | 追新论文（Draft）：依研究轮廓在叫到时扫描新论文，去重、分高中低相关、标出可能撞题；不自动排程，候选全来自真实查询 | 追新论文 |
-| [`patent-draft`](skills/patent-draft) | 论文转专利初稿（Draft）：先提醒公开时点，再把论文整理成技术交底书、权利要求书与说明书初稿；只用作者材料，不给法律意见，交专利代理人审改 | 专利 |
-| [`systematic-review`](skills/systematic-review) | 系统性回顾（Draft）：依 PRISMA 2020 先锁计画书，两个独立筛选者加研究者裁决，排除用固定代码，种子研究查漏筛，流程图数字由记录档算出 | 系统性回顾 |
+| [`journal-fit`](skills/journal-fit) | 投稿对标：用定稿对上目标期刊的真实作者须知或会议当届投稿页（含会议分支），列出 must-fix／should-fix／待补查证；不编 venue 规范与 CCF 等级、不代决定投哪里 | 投稿 |
+| [`research-figure`](skills/research-figure) | 科研图表：依真实数据用可重跑程序画论文图，规划动机例子、方法总览、主要结果三类核心图；交付前检查重叠、对齐、字级；方法示意图可用图像模型生成但须作者逐项核对，数据图绝不用图像模型画 | 图表 |
+| [`review-response`](skills/review-response) | 审稿回复：每条意见固定编号，对到回应策略与稿件位置，写会议 rebuttal 或期刊回复信，最后逐条稽核有没有漏；不编结果、只承诺作者同意且做得到的修改 | 审稿回复 |
+| [`research-code`](skills/research-code) | 研究代码与训练：先读既有项目、重用基线，把方法每个模组对到程序；除错照重现、根因、最小修补、验证；先量瓶颈再优化；不改评估与数据切分，没跑就说没跑 | 研究代码 |
+| [`paper-watch`](skills/paper-watch) | 追新论文：依研究轮廓在叫到时扫描新论文，去重、分高中低相关、标出可能撞题；不自动排程，候选全来自真实查询 | 追新论文 |
+| [`patent-draft`](skills/patent-draft) | 论文转专利初稿：先提醒公开时点，再把论文整理成技术交底书、权利要求书与说明书初稿；只用作者材料，不给法律意见，交专利代理人审改 | 专利 |
+| [`systematic-review`](skills/systematic-review) | 系统性回顾：依 PRISMA 2020 先锁计画书，两个独立筛选者加研究者裁决，排除用固定代码，种子研究查漏筛，流程图数字由记录档算出 | 系统性回顾 |
 | [`ai-use-disclosure`](skills/ai-use-disclosure) | AI 使用揭露：盘点使用 → 抄袭／代写／辅助三分法 → 按目标机构格式生成诚实具体声明 → 留痕自证 | 揭露 |
 
 ### 收尾 · 定稿阶段
@@ -236,7 +236,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 
 ## 🌐 用英文叫用
 
-2.6.0 起，英文用户不必懂中文就能用整套 Boya（Draft：实测范围见 [`VERIFICATION.md`](VERIFICATION.md) 2026-12-13 一列）。
+2.6.0 起，英文用户不必懂中文就能用整套 Boya（实测范围见 [`VERIFICATION.md`](VERIFICATION.md) 2026-12-13 一列）。
 
 - **用英文叫得动**：25 个 skill 的说明都加了英文触发语，例如 "check my references"、"review my paper"、"take me through my research"；`ROUTER.md` 同步列出。
 - **用英文回复**：共同前置新增语言规则，用户用什么语言问，就用什么语言答；必改／可辩／误读、已核实／待补这类固定标记，照 [`knowledge/en/output-glossary.md`](knowledge/en/output-glossary.md) 的英文写法。
@@ -318,9 +318,9 @@ cp -r BOYA-skills/skills/* .claude/skills/
 
 ## 🔬 实测案例
 
-每个 skill 都拿**真实研究材料**跑过、把暴露的坑写回规则——多数用在作者自己那本硕士学位论文上，是一条工作流全链的真实示范。
+1.0 的工作流都拿**真实研究材料**跑过、把暴露的坑写回规则——多数用在作者自己那本硕士学位论文上，是一条工作流全链的真实示范。
 
-验证状态采三层：`Draft`、`Beta`、`Stable`。1.0 工作流的真实案例与 evidence ledger 全部保留；2.0 因技术 ID、触发描述、自动接力协定与四项新能力均有变更，原有 17 个 skill 暂列 **Beta**，新增的 2 个实验 skill 列 **Draft**。结构化案例与手动模型 runner 已就位，通过硬门／诚信 3/3 与其他 MUST ≥90% 后才恢复 Stable。详见 [`VERIFICATION.md`](VERIFICATION.md)。
+Boya 不替 skill 标 Draft／Beta／Stable，改版就升版（2026-12-18 起）。之后新增的 skill 与功能跑过哪些材料、哪些还没跑，照实记在 [`VERIFICATION.md`](VERIFICATION.md)。
 
 | # | 案例 | 一句话战果 |
 |---|---|---|
@@ -382,6 +382,7 @@ Bug、公开问题与功能建议请使用 [GitHub Issues](https://github.com/Dy
 | `2.4.0` | 主张强度校准：学术润稿可双向检查说太弱与说过头、比对原稿与改稿、全文逐节盘点；审稿回复、双语摘要、自我审查、投稿对标与大纲补相应规则；实验设计管线校准、结果归因检查、修稿与验收分开、查核分层结论（皆 Draft） |
 | `2.5.0` | 科研图表模板库：36 个原创图表模板（8 个另有 R 版，附示例数据与预览）、选图前先摸清资料、两种画法比较、最终宽度字级换算与图集清单对帐（皆 Draft）；新增 Best-Paper-Writing-Skill 借鉴评估 |
 | `2.6.0` | 英文叫用：25 个 skill 加英文触发语，共同前置新增语言规则（用户用什么语言就用什么语言回复）；新增英文固定标记对照、17 份英文模板、英文知识卡与英文学术写作症状卡；英文路由小测验与每个 skill 一个英文案例；四语 README 对齐、新增英文使用手册（皆 Draft） |
+| `2.7.0` | 取消 Draft／Beta／Stable 验证状态，改版就升版，跑过什么照实记在验证记录；投稿对标新增公开 LaTeX 源文件前的清理检查（藏起来的段落、作者批注、旧文件、`.git`）；科研图表的检查工具加查整张位图、四周空白与图中字比图注小太多 |
 
 每个版本打 git tag，CHANGELOG 记在 [`MEMORY.md`](MEMORY.md#changelog)。
 
@@ -404,6 +405,7 @@ Bug、公开问题与功能建议请使用 [GitHub Issues](https://github.com/Dy
 - **Nam, Yoon, et al.（2026）**, *ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI*, [arXiv:2609.19644](https://arxiv.org/abs/2609.19644)（Google Cloud AI Research）—— 用公开模型校准评估流程、提升要归到提出的设计而非通用技巧、修稿用与验收用的审读分开、完整性稽核分层的做法；其全自动闭环流程与 Boya 的人类在环原则相反，不采用
 - [**vivid-illustration-skill**](https://github.com/yjz211/vivid-illustration-skill)（yjz211）—— 选图前先看资料、先比两种画法、统计图层要有资料依据、以最终宽度换算字级、修图最多三轮、架构图出两个候选交作者选等绘图做法的理念启发；对方授权禁止衍生作品，Boya 只借方法、原创撰写，未复制、翻译或改写其文字、程序、模板、色板与素材
 - [**FriendsDontLetFriends**](https://github.com/cxli233/FriendsDontLetFriends)（Chenxin Li，MIT）—— 「哪些图不要这样画、该改用什么」的选图检查（平均差不要只用长条、小样本不画小提琴、单向资料不用发散色阶、热图要重排并查极端值、少用圆饼图）的理念启发；Boya 图表模板库的程序、示例数据与预览图皆为原创
+- [**writing-guide**](https://github.com/zlab-princeton-internal/writing-guide) 与 [**figure-guide**](https://github.com/zlab-princeton-internal/figure-guide)（Zhuang Liu，Princeton）—— 公开 LaTeX 源文件前的清理检查，以及矢量图、裁掉四周空白、图中字不小于图注等画图规则的理念启发；对方无授权文件，Boya 只借思路、原创撰写与实现，未复制其文字与示例图
 - [**彭思达公开研究笔记**](https://pengsida.notion.site/c1a22465a0fa4b15a12985223916048e) —— 论文段落写作方法（主题句前置、反向大纲）的理念启发；仅借鉴方法理念，规则与行文原创重写
 
 > 仅借鉴理念方向与问题意识，**提示语、结构、案例全部原创自制**——零内容转述、不抄 prompt、不用截图。这份分寸，也是本库坚持的学术诚信。

@@ -22,7 +22,7 @@ Boya はテーマの絞り込み、引用確認、文献読解、方法と実験
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-25-7e57c2?style=for-the-badge)](#-25-個の-skill)
-[![version](https://img.shields.io/badge/version-2.6.0-7e57c2?style=for-the-badge)](MEMORY.md)
+[![version](https://img.shields.io/badge/version-2.7.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![日本語](https://img.shields.io/badge/日本語-Aligned-e4002b?style=for-the-badge)](#)
 
 </div>
@@ -88,7 +88,7 @@ flowchart TD
 
 ## 📦 25 個の skill
 
-> **入口 1 つ＋専用 skill 24 個＝25 個**。まず `boya` を呼ぶだけで自動的に引き継がれます。慣れた利用者は専用 skill を直接呼ぶこともできます。1.0 の実例による証拠は保持しています。2.0 で主張の照合、任意の研究ファイル、承認後の部分修正、一問ずつの初心者案内を追加し、元の 17 個は明示的なモデルマトリクスが通るまで Beta としています。2.2.0 以降に追加した skill と機能（実験設計と結果判読、図表、査読回答、研究コード、新着論文の追跡、システマティックレビュー、特許草稿、主張の強さの較正、英語での呼び出し）は Draft です。詳細は [`VERIFICATION.md`](VERIFICATION.md)。
+> **入口 1 つ＋専用 skill 24 個＝25 個**。まず `boya` を呼ぶだけで自動的に引き継がれます。慣れた利用者は専用 skill を直接呼ぶこともできます。1.0 の実例による証拠は保持しています。2.0 で主張の照合、任意の研究ファイル、承認後の部分修正、一問ずつの初心者案内を追加し、各 skill が実際にどの材料で実行されたかは、ありのまま [`VERIFICATION.md`](VERIFICATION.md) に記録しています。
 
 ### コア · 一段階に一つ
 
@@ -100,20 +100,20 @@ flowchart TD
 | [`literature-analysis`](skills/literature-analysis) | 精読とマトリクス：1 本ごとの四欄ノート（主張／証拠／方法／反論可能点）、複数論文の比較マトリクス、レビューのための対話マップ | 文献読解 |
 | [`theoretical-framework`](skills/theoretical-framework) | 理論枠組みの確定：文献地図から候補枠組みを並べ（何を説明するか／理論的コスト／手元の裏付け）、階層を推奨（主枠組み→媒介メカニズム→実証の手がかり→着地点）、主枠組みはハード GATE であなたが決める | 枠組み |
 | [`research-design`](skills/research-design) | 研究設計：方法マップ、インタビューガイド・質問紙の起草と人による調整、ロールプレイによる予備インタビュー、コーディング案（解釈はあなた）、統計上の誤りの確認 | 設計 |
-| [`experiment-design`](skills/experiment-design) | 実験設計と事前登録（Draft）：証明したい一文を「結果がどちらに傾いたら何と言うか」に展開し、同じものを比べているかを確認し、他の条件を固定し、ベースラインと上限を置き、調整と検証を分け、自動採点に人手の対照を付け、試走で費用を測ってからロックする | 実験設計 |
-| [`experiment-analysis`](skills/experiment-analysis) | 実験記録と結果判読（Draft）：本番実行ごとに記録カード 1 枚、ロック後の変更は逸脱記録に、事前登録に照らして仮説を判定、結論ごとに確認的／対照あり未登録／探索的／記述的を付す。不利な結果もそのまま報告 | 実験判読 |
-| [`paper-outline`](skills/paper-outline) | 論文の骨組み：構成（IMRaD／レビュー／理論的議論／政策）を選び、アウトラインを育て、段落ごとの claim–evidence–warrant の連鎖を作る。著者の材料から一度に一節だけ起草でき、各文を材料に対応させ、不足は明示（Draft） | アウトライン |
-| [`academic-revision`](skills/academic-revision) | 学術的な推敲：過去の文章から著者の声を較正し、既存の段落を直し、決まり文句や空疎な構造を診断。任意で sidecar ハッシュと承認リストにより「この段落だけ直す」を保証。主張の強さの双方向較正（Draft） | 初稿 |
+| [`experiment-design`](skills/experiment-design) | 実験設計と事前登録：証明したい一文を「結果がどちらに傾いたら何と言うか」に展開し、同じものを比べているかを確認し、他の条件を固定し、ベースラインと上限を置き、調整と検証を分け、自動採点に人手の対照を付け、試走で費用を測ってからロックする | 実験設計 |
+| [`experiment-analysis`](skills/experiment-analysis) | 実験記録と結果判読：本番実行ごとに記録カード 1 枚、ロック後の変更は逸脱記録に、事前登録に照らして仮説を判定、結論ごとに確認的／対照あり未登録／探索的／記述的を付す。不利な結果もそのまま報告 | 実験判読 |
+| [`paper-outline`](skills/paper-outline) | 論文の骨組み：構成（IMRaD／レビュー／理論的議論／政策）を選び、アウトラインを育て、段落ごとの claim–evidence–warrant の連鎖を作る。著者の材料から一度に一節だけ起草でき、各文を材料に対応させ、不足は明示 | アウトライン |
+| [`academic-revision`](skills/academic-revision) | 学術的な推敲：過去の文章から著者の声を較正し、既存の段落を直し、決まり文句や空疎な構造を診断。任意で sidecar ハッシュと承認リストにより「この段落だけ直す」を保証。主張の強さの双方向較正 | 初稿 |
 | [`manuscript-review`](skills/manuscript-review) | 自己レビュー（**模擬査読**）：査読者のテーブル（方法論／分野／悪魔の代弁者／編集長）が順に審査し、誠実性の自己点検と意見の等級付け（必修／議論可／誤読）を行う | 自己レビュー |
 | [`claim-audit`](skills/claim-audit) | 主張と出典の照合：数値、因果、比較、傾向、中核となる論拠を優先して原典に戻る。原文の位置を特定し、verdict と pass/review/block を残す。DOI の存在を内容の支持とは見なさない | 主張照合 |
 | [`thesis-defense-prep`](skills/thesis-defense-prep) | 口頭試問の準備：論文 → スライドの骨組み、層別の難問（確認／方法／理論／貢献／落とし穴）、応答の戦略 | 口頭試問 |
-| [`journal-fit`](skills/journal-fit) | 投稿先との照合：最終稿を目標誌の実際の執筆要領、または学会の当該回の投稿ページと照合し（学会の分岐は Draft）、must-fix／should-fix／要確認を列挙。venue の規定や CCF ランクを作らず、投稿先も代わりに決めない | 投稿 |
-| [`research-figure`](skills/research-figure) | 研究図表（Draft）：実データから再実行可能なコードで論文の図を描き、動機の例・手法の概観・主要結果の三種の中核図を計画。納品前に重なり・整列・文字サイズを点検。手法の模式図は画像モデルで生成してよいが著者が一項目ずつ確認し、データの図は画像モデルで描かない | 図表 |
-| [`review-response`](skills/review-response) | 査読への回答（Draft）：コメントごとに固定番号を付け、回答方針と原稿の位置に対応させ、学会の rebuttal や雑誌の回答書を書き、最後に漏れを一件ずつ点検。結果は作らず、著者が同意し実行できる修正だけを約束する | 査読回答 |
-| [`research-code`](skills/research-code) | 研究コードと学習（Draft）：既存プロジェクトを先に読みベースラインを再利用し、手法の各モジュールをコードに対応させる。デバッグは再現・根本原因・最小の修正・検証の順。最適化の前にボトルネックを測る。評価とデータ分割は変えず、実行していないものは実行していないと言う | 研究コード |
-| [`paper-watch`](skills/paper-watch) | 新着論文の追跡（Draft）：呼ばれたときに研究プロファイルに沿って新着論文を走査し、重複を除き、関連度で分け、テーマが重なりそうなものに印を付ける。自動スケジュールはせず、候補はすべて実際の検索から | 新着論文 |
-| [`patent-draft`](skills/patent-draft) | 論文から特許草稿へ（Draft）：公開の時期を先に注意喚起し、論文を中国の発明特許向けの技術開示書、請求項と明細書の初稿に整理。著者の材料だけを使い、法的助言はせず、弁理士の審査に回す | 特許 |
-| [`systematic-review`](skills/systematic-review) | システマティックレビュー（Draft）：PRISMA 2020 に沿ってプロトコルを先にロックし、独立した二名のスクリーニングと研究者の裁定、固定の除外コード、シード研究による漏れの確認、フロー図の数値は記録ファイルから算出 | システマティックレビュー |
+| [`journal-fit`](skills/journal-fit) | 投稿先との照合：最終稿を目標誌の実際の執筆要領、または学会の当該回の投稿ページと照合し（学会の分岐を含む）、must-fix／should-fix／要確認を列挙。venue の規定や CCF ランクを作らず、投稿先も代わりに決めない | 投稿 |
+| [`research-figure`](skills/research-figure) | 研究図表：実データから再実行可能なコードで論文の図を描き、動機の例・手法の概観・主要結果の三種の中核図を計画。納品前に重なり・整列・文字サイズを点検。手法の模式図は画像モデルで生成してよいが著者が一項目ずつ確認し、データの図は画像モデルで描かない | 図表 |
+| [`review-response`](skills/review-response) | 査読への回答：コメントごとに固定番号を付け、回答方針と原稿の位置に対応させ、学会の rebuttal や雑誌の回答書を書き、最後に漏れを一件ずつ点検。結果は作らず、著者が同意し実行できる修正だけを約束する | 査読回答 |
+| [`research-code`](skills/research-code) | 研究コードと学習：既存プロジェクトを先に読みベースラインを再利用し、手法の各モジュールをコードに対応させる。デバッグは再現・根本原因・最小の修正・検証の順。最適化の前にボトルネックを測る。評価とデータ分割は変えず、実行していないものは実行していないと言う | 研究コード |
+| [`paper-watch`](skills/paper-watch) | 新着論文の追跡：呼ばれたときに研究プロファイルに沿って新着論文を走査し、重複を除き、関連度で分け、テーマが重なりそうなものに印を付ける。自動スケジュールはせず、候補はすべて実際の検索から | 新着論文 |
+| [`patent-draft`](skills/patent-draft) | 論文から特許草稿へ：公開の時期を先に注意喚起し、論文を中国の発明特許向けの技術開示書、請求項と明細書の初稿に整理。著者の材料だけを使い、法的助言はせず、弁理士の審査に回す | 特許 |
+| [`systematic-review`](skills/systematic-review) | システマティックレビュー：PRISMA 2020 に沿ってプロトコルを先にロックし、独立した二名のスクリーニングと研究者の裁定、固定の除外コード、シード研究による漏れの確認、フロー図の数値は記録ファイルから算出 | システマティックレビュー |
 | [`ai-use-disclosure`](skills/ai-use-disclosure) | AI 利用の開示：利用の棚卸し → 剽窃／代筆／補助の三分類 → 対象機関の様式に沿った正直で具体的な声明 → 自分の証拠となる記録 | 開示 |
 
 ### 仕上げ · 最終稿の段階
@@ -236,7 +236,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 
 ## 🌐 英語で使う
 
-2.6.0 から、英語の利用者は中国語が分からなくても Boya 一式を使えます（Draft：検証した範囲は [`VERIFICATION.md`](VERIFICATION.md) の 2026-12-13 の行）。
+2.6.0 から、英語の利用者は中国語が分からなくても Boya 一式を使えます（検証した範囲は [`VERIFICATION.md`](VERIFICATION.md) の 2026-12-13 の行）。
 
 - **英語で呼び出せる**：25 個の skill の説明に英語のトリガーフレーズ（例："check my references"、"review my paper"、"take me through my research"）を加え、`ROUTER.md` にも列挙しました。
 - **英語で回答する**：共通の前置きに言語ルールを追加しました。利用者が書いた言語で回答します。Must fix／Debatable／Misreading や Verified／To be supplied などの固定ラベルは [`knowledge/en/output-glossary.md`](knowledge/en/output-glossary.md) の英語表記に従います。
@@ -284,9 +284,9 @@ cp -r BOYA-skills/skills/* .claude/skills/
 
 ## 🔬 実測事例
 
-すべての skill は**実際の研究材料**で実行し、露呈した落とし穴をルールに書き戻しています。多くは著者自身の修士論文に使ったもので、ワークフロー全体の実例になっています。事例の本文は中国語です。
+1.0 のワークフローはすべて**実際の研究材料**で実行し、露呈した落とし穴をルールに書き戻しています。多くは著者自身の修士論文に使ったもので、ワークフロー全体の実例になっています。事例の本文は中国語です。
 
-検証状態は `Draft`、`Beta`、`Stable` の三段階です。1.0 のワークフローの実例と evidence ledger はすべて保持しています。2.0 で技術 ID、トリガーの説明、自動引き継ぎの手順と四つの新機能が変わったため、元の 17 個の skill は当面 **Beta**、その後に追加したものは **Draft** です。構造化した事例と手動のモデルランナーは用意済みで、ハードゲートと誠実性が 3/3、その他の MUST が 90% 以上になってから Stable に戻します。詳細は [`VERIFICATION.md`](VERIFICATION.md)。
+2026-12-18 から、Boya は skill に Draft／Beta／Stable の状態を付けず、改訂したらそのままバージョンを上げます。それ以降に追加した skill と機能が何で実行済みか、何が未実行かは、ありのまま [`VERIFICATION.md`](VERIFICATION.md) に記録しています。
 
 | # | 事例 | 一言でいうと |
 |---|---|---|
@@ -348,6 +348,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 | `2.4.0` | 主張の強さの較正：学術的な推敲が弱すぎる主張と強すぎる主張の双方を点検し、原稿と改稿を比較し、全文を節ごとに棚卸し。査読回答、要旨、自己レビュー、投稿先照合、アウトラインに対応するルールを追加。実験設計のパイプライン較正、結果の帰属の点検、修正用と受け入れ用の審読の分離、照合の層別の結論（いずれも Draft） |
 | `2.5.0` | 研究図表テンプレート集：オリジナルの図表テンプレート 36 点（8 点は R 版あり、デモデータとプレビュー付き）、図を選ぶ前のデータ把握、二つの描き方の比較、最終幅での文字サイズ換算、図の一覧との突き合わせ（いずれも Draft）。Best-Paper-Writing-Skill の借用評価を追加 |
 | `2.6.0` | 英語での呼び出し：25 個の skill に英語のトリガーフレーズを追加し、共通の前置きに言語ルール（利用者の言語で回答）を追加。英語の固定ラベル対照表、英語テンプレート 17 点、英語のナレッジカードと英語学術文の症状カード。英語のルーティング小テストと skill ごとの英語事例 1 件。四言語の README を揃え、英語の利用ガイドを追加（いずれも Draft） |
+| `2.7.0` | Draft／Beta／Stable の検証状態を廃止し、改訂したらそのままバージョンを上げ、実行した内容は検証記録にありのまま記録。投稿先との照合に、LaTeX ソース公開前の整理チェック（隠した段落、著者メモ、古いファイル、`.git`）を追加。研究図表のチェックツールに、図全体のラスター画像、周囲の余白過多、図中の文字がキャプションよりかなり小さい場合の検出を追加 |
 
 各バージョンに git tag を付け、CHANGELOG は [`MEMORY.md`](MEMORY.md#changelog) に記録します。
 
@@ -370,6 +371,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 - **Nam, Yoon, et al.（2026）**, *ScientistTwo: Pioneering the Human Knowledge Frontier with Autonomous AI*, [arXiv:2609.19644](https://arxiv.org/abs/2609.19644)（Google Cloud AI Research）：公開モデルで評価手順を較正すること、向上を汎用の技巧ではなく提案した設計に帰属させること、修正用と受け入れ用の審読を分けること、誠実性監査の層別。全自動の閉ループは Boya のヒューマン・イン・ザ・ループの原則と逆であり、採用しません
 - [**vivid-illustration-skill**](https://github.com/yjz211/vivid-illustration-skill)（yjz211）：図を選ぶ前にデータを見る、二つの描き方を先に比べる、統計のレイヤーにはデータの根拠を求める、最終幅で文字サイズを換算する、図の修正は最大三回、構成図は二案を出して著者が選ぶ、といった作図のやり方の着想。先方のライセンスは派生物を禁じているため、Boya は方法だけを借り、すべて独自に書いています
 - [**FriendsDontLetFriends**](https://github.com/cxli233/FriendsDontLetFriends)（Chenxin Li，MIT）：「こう描いてはいけない図と、代わりに使うべきもの」の点検の着想。Boya の図表テンプレート集のコード、デモデータ、プレビュー図はすべてオリジナルです
+- [**writing-guide**](https://github.com/zlab-princeton-internal/writing-guide) と [**figure-guide**](https://github.com/zlab-princeton-internal/figure-guide)（Zhuang Liu、Princeton）：LaTeX ソース公開前の整理チェック、およびベクター出力・周囲の余白の切り取り・図中の文字をキャプションより小さくしないといった作図ルールの着想。これらのリポジトリにはライセンスファイルがないため、Boya は考え方だけを借り、文章と実装はすべて独自に作成し、本文や例示図は複製していません
 - [**彭思達の公開研究ノート**](https://pengsida.notion.site/c1a22465a0fa4b15a12985223916048e)：段落の書き方（主題文を先頭に、逆アウトライン）の着想。考え方だけを借り、ルールと文章は独自に書き直しています
 
 > 借りたのは考え方の方向と問題意識だけで、**プロンプト、構成、事例はすべて独自に作成**しています。内容の言い換えも、prompt の複写も、スクリーンショットの使用もありません。この節度も、このライブラリが守る学術的誠実さです。
