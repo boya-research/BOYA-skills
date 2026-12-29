@@ -79,3 +79,4 @@ Boya 是文理兼修的技能庫。某一類技能目前較少，代表那邊還
 | 2026-12-09 | gulucaptain/Best-Paper-Writing-Skill（CC BY 4.0，範文摘句版權屬原作者；只借思路） | [2026-12-09-Best-Paper-Writing-Skill.md](2026-12-09-Best-Paper-Writing-Skill.md) |
 | 2026-12-18 | zlab-princeton-internal/writing-guide（無授權檔；只借思路） | [2026-12-18-writing-guide.md](2026-12-18-writing-guide.md) |
 | 2026-12-18 | zlab-princeton-internal/figure-guide（無授權檔，範例圖截自他人論文；只借思路） | [2026-12-18-figure-guide.md](2026-12-18-figure-guide.md) |
+| 2026-12-29 | Anthropic Claude Science（商業產品，只讀官方介紹、未實際使用；只借思路） | [2026-12-29-Claude-Science.md](2026-12-29-Claude-Science.md) |

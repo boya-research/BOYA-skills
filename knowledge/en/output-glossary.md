@@ -119,6 +119,19 @@ The five marks are defined once, in `CONVENTIONS.md` §9. This table only gives 
 | 差距清單 | Gap list |
 | 來源表 | Source table |
 
+## Pre-delivery check and output record (`claim-audit`, `research-figure`)
+
+| Chinese | English |
+|---|---|
+| 有錯 | Error found |
+| 無法確認 | Cannot confirm |
+| 核對無誤 | Checked, no error found |
+| 沒有查 | Not checked |
+| 成果紀錄 | Output record |
+| 執行時記錄 | Recorded with the run |
+| 事後補記 | Recorded afterward |
+| 未變／已變／找不到 | Unchanged / Changed / Missing |
+
 ## `theoretical-framework`, `research-question`, `research-design`
 
 | Chinese | English |

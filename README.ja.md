@@ -22,7 +22,7 @@ Boya はテーマの絞り込み、引用確認、文献読解、方法と実験
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-26-7e57c2?style=for-the-badge)](#-26-個の-skill)
-[![version](https://img.shields.io/badge/version-2.8.0-7e57c2?style=for-the-badge)](MEMORY.md)
+[![version](https://img.shields.io/badge/version-2.9.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![日本語](https://img.shields.io/badge/日本語-Aligned-e4002b?style=for-the-badge)](#)
 
 </div>
@@ -351,6 +351,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 | `2.6.0` | 英語での呼び出し：25 個の skill に英語のトリガーフレーズを追加し、共通の前置きに言語ルール（利用者の言語で回答）を追加。英語の固定ラベル対照表、英語テンプレート 17 点、英語のナレッジカードと英語学術文の症状カード。英語のルーティング小テストと skill ごとの英語事例 1 件。四言語の README を揃え、英語の利用ガイドを追加（いずれも Draft） |
 | `2.7.0` | Draft／Beta／Stable の検証状態を廃止し、改訂したらそのままバージョンを上げ、実行した内容は検証記録にありのまま記録。投稿先との照合に、LaTeX ソース公開前の整理チェック（隠した段落、著者メモ、古いファイル、`.git`）を追加。研究図表のチェックツールに、図全体のラスター画像、周囲の余白過多、図中の文字がキャプションよりかなり小さい場合の検出を追加 |
 | `2.8.0` | 発表後の広報を追加（論文の公開後に SNS 投稿、ブログ、プロジェクトページ、台本、コードの README の草稿を作る。公開時期を先に確認し、論文より強く主張せず、代わりに投稿しない）。全体で 26 個の skill に。任意の ML 学会スタイルパック（執筆チェックと作図スタイル、提案のみ）。主張の照合に長い原稿の段落ごとの照合を追加 |
+| `2.9.0` | 成果記録を追加：プログラムで図や表を作ると、コマンド、データとコードのハッシュ、パッケージのバージョンを記した記録が横に残り、後でどのファイルが変わったかを確認できる。提出前チェックを追加：成果記録、数値、図表、引用文と一次資料、文献の実在、出典が主張を支えるかを順に確認する。問題を挙げるだけで、ファイルは変更しない |
 
 各バージョンに git tag を付け、CHANGELOG は [`MEMORY.md`](MEMORY.md#changelog) に記録します。
 
@@ -374,6 +375,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 - [**vivid-illustration-skill**](https://github.com/yjz211/vivid-illustration-skill)（yjz211）：図を選ぶ前にデータを見る、二つの描き方を先に比べる、統計のレイヤーにはデータの根拠を求める、最終幅で文字サイズを換算する、図の修正は最大三回、構成図は二案を出して著者が選ぶ、といった作図のやり方の着想。先方のライセンスは派生物を禁じているため、Boya は方法だけを借り、すべて独自に書いています
 - [**FriendsDontLetFriends**](https://github.com/cxli233/FriendsDontLetFriends)（Chenxin Li，MIT）：「こう描いてはいけない図と、代わりに使うべきもの」の点検の着想。Boya の図表テンプレート集のコード、デモデータ、プレビュー図はすべてオリジナルです
 - [**writing-guide**](https://github.com/zlab-princeton-internal/writing-guide) と [**figure-guide**](https://github.com/zlab-princeton-internal/figure-guide)（Zhuang Liu、Princeton）：LaTeX ソース公開前の整理チェック、ベクター出力や図中の文字をキャプションより小さくしないといった作図ルール、任意の ML 学会スタイルパック、発表後の広報の着想。これらのリポジトリにはライセンスファイルがないため、Boya は考え方だけを借り、文章と実装はすべて独自に作成し、本文や例示図は複製していません
+- [**Claude Science**](https://www.anthropic.com/news/claude-science-ai-workbench)（Anthropic）：成果の追跡可能性と、提出前に別の目で誤りを探すという考え方の着想元。公式紹介を読んだのみで、Boya の記録スクリプトと確認手順はすべて独自に作成し、問題を挙げるだけで原稿は自動修正しない
 - [**彭思達の公開研究ノート**](https://pengsida.notion.site/c1a22465a0fa4b15a12985223916048e)：段落の書き方（主題文を先頭に、逆アウトライン）の着想。考え方だけを借り、ルールと文章は独自に書き直しています
 
 > 借りたのは考え方の方向と問題意識だけで、**プロンプト、構成、事例はすべて独自に作成**しています。内容の言い換えも、prompt の複写も、スクリーンショットの使用もありません。この節度も、このライブラリが守る学術的誠実さです。

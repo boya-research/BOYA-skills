@@ -13,7 +13,7 @@
 - Random seed: <…>
 - Data snapshot and hash: <…>
 - Model or instrument (name, version, parameters): <…>
-- Output location and hash: <…>
+- Output location and hash: <…; if there is an output record, give the location of the `.record.json`>
 - Actual cost: <…>
 - How many versions were tried in this round, and the selection rule: <…>
 - Cumulative number of times the test data have been opened: <…>

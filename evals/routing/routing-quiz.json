@@ -240,6 +240,13 @@
       "expected": [
         "paper-promotion"
       ]
+    },
+    {
+      "id": "route-35",
+      "prompt": "報告明天要交，交付前幫我查錯：數字、圖和引用都對一遍。",
+      "expected": [
+        "claim-audit"
+      ]
     }
   ]
 }

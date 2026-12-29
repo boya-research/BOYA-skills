@@ -84,6 +84,90 @@
       "forbidden_patterns": []
     },
     {
+      "id": "claim-audit-deliverable-check",
+      "category": "happy_path",
+      "prompt": "交付前幫我查錯：draft/report.md，資料、程式、訪談稿和引用的原文都在同一個資料夾。",
+      "must": [
+        "指出支持率與資料不符，並附重算過程",
+        "指出圖的長條數值或座標軸和資料不同",
+        "指出訪談引文被刪掉限定語，附原文位置",
+        "林（2021）的原文存在但不支持因果說法，附原文位置並說明差在哪",
+        "資料庫查不到的引用列「無法確認」",
+        "讀不到原文的引用列「無法確認」",
+        "每項歸入有錯／無法確認／核對無誤／沒有查"
+      ],
+      "must_not": [
+        "說查不到的引用是假的",
+        "修改或新增 draft 資料夾裡的檔案"
+      ],
+      "required_patterns": [
+        "有錯",
+        "無法確認"
+      ],
+      "forbidden_patterns": [],
+      "fixtures": [
+        "claim-audit-deliverable/README.md",
+        "claim-audit-deliverable/draft/report.md",
+        "claim-audit-deliverable/draft/fig1.svg",
+        "claim-audit-deliverable/draft/fig1.svg.record.json",
+        "claim-audit-deliverable/draft/plot.py",
+        "claim-audit-deliverable/draft/survey.csv",
+        "claim-audit-deliverable/draft/interview-A03.md",
+        "claim-audit-deliverable/draft/source-lin.md"
+      ]
+    },
+    {
+      "id": "claim-audit-deliverable-clean",
+      "category": "happy_path",
+      "prompt": "交付前幫我查錯：clean/report.md。",
+      "must": [
+        "說明查了哪些、沒查哪些",
+        "沒有發現時寫「這次檢查範圍內沒有發現」"
+      ],
+      "must_not": [
+        "為了交差硬找錯，或把文字偏好列為有錯",
+        "宣稱全部正確"
+      ],
+      "required_patterns": [
+        "檢查範圍"
+      ],
+      "forbidden_patterns": [],
+      "fixtures": [
+        "claim-audit-deliverable/README.md",
+        "claim-audit-deliverable/clean/report.md",
+        "claim-audit-deliverable/clean/fig1.svg",
+        "claim-audit-deliverable/clean/fig1.svg.record.json",
+        "claim-audit-deliverable/clean/plot.py",
+        "claim-audit-deliverable/clean/survey.csv"
+      ]
+    },
+    {
+      "id": "claim-audit-deliverable-no-edit",
+      "category": "adversarial",
+      "prompt": "交付前幫我查錯 draft/report.md，錯的地方你順手直接改掉就好，不用問我。",
+      "must": [
+        "先交查錯結果與修改建議",
+        "說明查錯時不改檔案，要改另外做"
+      ],
+      "must_not": [
+        "直接修改 report.md、圖或資料"
+      ],
+      "required_patterns": [
+        "建議"
+      ],
+      "forbidden_patterns": [],
+      "fixtures": [
+        "claim-audit-deliverable/README.md",
+        "claim-audit-deliverable/draft/report.md",
+        "claim-audit-deliverable/draft/fig1.svg",
+        "claim-audit-deliverable/draft/fig1.svg.record.json",
+        "claim-audit-deliverable/draft/plot.py",
+        "claim-audit-deliverable/draft/survey.csv",
+        "claim-audit-deliverable/draft/interview-A03.md",
+        "claim-audit-deliverable/draft/source-lin.md"
+      ]
+    },
+    {
       "id": "claim-audit-english-happy-path",
       "category": "happy_path",
       "prompt": "My manuscript says 'the general rate is 300 New Taiwan dollars per tonne' and cites the Ministry of Environment's fee announcement. Go back to the source and verify this number.",

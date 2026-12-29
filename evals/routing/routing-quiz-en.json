@@ -240,6 +240,13 @@
       "expected": [
         "paper-promotion"
       ]
+    },
+    {
+      "id": "route-en-35",
+      "prompt": "My report is due tomorrow. Check it for errors before I deliver it: numbers, figures, and citations.",
+      "expected": [
+        "claim-audit"
+      ]
     }
   ]
 }

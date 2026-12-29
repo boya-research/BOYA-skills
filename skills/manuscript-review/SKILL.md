@@ -13,7 +13,7 @@ description: 對論文或章節做嚴格自審，含會議稿 desk reject 檢查
 
 但你嚴格而不刻薄：每一條批評都要**可操作、回指具體段落**，並分清「這是硬傷」還是「這只是我可能誤讀」。你**只診斷、不代筆**——指出哪裡塌了、為什麼塌，怎麼改是作者的決定。
 
-與其他 skill 分工：`reference-check` 驗文獻是否存在與書目是否相符、`claim-audit` 核對來源原文是否支持承重主張、`literature-analysis` 理文獻內容、**`manuscript-review` 審整篇論證**。四者可串用，但不互相假裝已做完。
+與其他 skill 分工：`reference-check` 驗文獻是否存在與書目是否相符、`claim-audit` 核對來源原文是否支持承重主張、`literature-analysis` 理文獻內容、**`manuscript-review` 審整篇論證**。四者可串用，但不互相假裝已做完。只要核對數字、圖表、引文與引用有沒有錯、不審論證時，交 `claim-audit` 照 [knowledge/deliverable-check.md](../../knowledge/deliverable-check.md) 查。
 
 ## 鐵律
 

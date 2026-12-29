@@ -1,6 +1,6 @@
 ---
 name: claim-audit
-description: 逐條回源核驗承重主張是否被指定來源原文支持，並查全文數字與書目一致性。當使用者說「檢查這句引用有沒有支持」「核對數字或因果宣稱」「全文數字前後一致嗎」「投稿前查主張」「逐段查證」「檢查全文漏查項目」時使用。每項判定必須有原文定位與查證日期；絕不編造，查無或無法取得即標註。 English — Source-by-source audit of weight-bearing claims, plus consistency of numbers and references across the text. Use when the user says "does this source support this sentence", "verify this number or causal claim", "are the numbers consistent throughout", "audit the claims before submission", "audit every paragraph", "check for missed claims". Every verdict needs a source locator and a check date, and nothing is fabricated.
+description: 逐條回源核驗承重主張是否被指定來源原文支持，並查全文數字與書目一致性。當使用者說「檢查這句引用有沒有支持」「核對數字或因果宣稱」「全文數字前後一致嗎」「投稿前查主張」「逐段查證」「檢查全文漏查項目」「交付前幫我查錯」時使用。每項判定必須有原文定位與查證日期；絕不編造，查無或無法取得即標註。 English — Source-by-source audit of weight-bearing claims, plus consistency of numbers and references across the text. Use when the user says "does this source support this sentence", "verify this number or causal claim", "are the numbers consistent throughout", "audit the claims before submission", "audit every paragraph", "check for missed claims", "check this for errors before I deliver it". Every verdict needs a source locator and a check date, and nothing is fabricated.
 ---
 
 # 主張來源查核
@@ -75,6 +75,12 @@ python3 scripts/claim_audit.py gate claim-audit.json
 2. **對照申報結果。** 作者提供結果檔時：`python3 scripts/consistency_scan.py compare --results results.csv draft.tex`。輸出的「找不到」只是待查線索（可能是四捨五入、換算或來自別的檔案），逐筆回原始結果確認後才判定。
 3. **檢查書目。** `python3 scripts/consistency_scan.py bibtex refs.bib --tex main.tex`：重複鍵、缺作者／標題／年份、重複 DOI 或標題、引用了但書目沒有、書目有但沒引用。書目真偽仍交 `reference-check`。
 4. **判定。** 每筆標「一致」「不一致」「無法比較（條件、分母或單位不同）」「待查」。以哪一處數字為準、要不要改，由作者決定。
+
+## 交付前查錯模式
+
+使用者說「交付前幫我查錯」，或要把報告、圖表、引用一次查完時，照 [knowledge/deliverable-check.md](../../knowledge/deliverable-check.md) 執行：成果紀錄 → 數字 → 圖表 → 引文與原始材料 → 引用是否存在（用 `reference-check`）→ 來源是否支持主張（本 skill 主流程）。結果分「有錯／無法確認／核對無誤／沒有查」，報告照該卡的格式。
+
+這個模式不動研究資料夾裡的任何檔案：`claim_audit.py` 的 `--output` 與其他工作檔都指到系統暫存資料夾。使用者要求順手改好時，先交清單，改稿另做。
 
 ## 輸出格式
 

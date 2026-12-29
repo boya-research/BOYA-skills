@@ -52,7 +52,7 @@ description: 在既有研究程式專案中實作方法、重現基線、除錯�
 
 ### 第 6 步：交接
 
-交付改動的檔案清單、執行指令、參數、種子、版本、輸出路徑與目前狀態；正式實驗的紀錄與判讀交 `experiment-analysis`。實驗節奏（先跑基線、一次只改一個變數、失敗也算次數）照 [knowledge/cs-experiments.md](../../knowledge/cs-experiments.md)。
+交付改動的檔案清單、執行指令、參數、種子、版本、輸出路徑與目前狀態；產出論文要用的表、圖或數據檔時，用 [output_record.py](../research-figure/scripts/output_record.py) 的 `run` 執行，附上 `.record.json`（用法見 `research-figure` 第 5 步）；密碼與金鑰從環境變數讀，不寫進指令。正式實驗的紀錄與判讀交 `experiment-analysis`。實驗節奏（先跑基線、一次只改一個變數、失敗也算次數）照 [knowledge/cs-experiments.md](../../knowledge/cs-experiments.md)。
 
 ### 第 7 步（選用）：有預算的探索迭代
 

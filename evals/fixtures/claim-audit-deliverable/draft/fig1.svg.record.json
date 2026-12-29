@@ -1,0 +1,40 @@
+{
+  "schema": "boya-output-record/v1",
+  "recorded": "執行時記錄",
+  "created_at": "2026-12-29T06:29:24Z",
+  "root_from_record": ".",
+  "output": {
+    "path": "fig1.svg",
+    "sha256": "838aa2fbd3e220afb9752e5ebb21ca5ffdcdff3d296f666a6216bd296f965e18"
+  },
+  "started_at": "2026-12-29T06:29:24Z",
+  "finished_at": "2026-12-29T06:29:24Z",
+  "command": [
+    "python3",
+    "plot.py",
+    "survey.csv",
+    "fig1.svg"
+  ],
+  "cwd": ".",
+  "scripts": [
+    {
+      "path": "plot.py",
+      "sha256": "7d8eab145a227bdd53a8f44e8afd11ef951695f6e3b2d0083e8be4fb37f44f25"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "survey.csv",
+      "sha256": "4db158adac6f65a23cfd4ea0cedb41b8ce0c9736f7c2f99070293457a9b90c15"
+    }
+  ],
+  "environment": {
+    "python": "3.11.2",
+    "packages": {},
+    "session_info": "未記錄"
+  },
+  "filters": "無",
+  "statistics": "支持人數除以該區受訪人數，分母含無意見",
+  "seed": "無",
+  "warnings": []
+}

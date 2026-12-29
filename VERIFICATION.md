@@ -354,6 +354,14 @@ Boya 維持文理研究者都可讀、可手動介入的技能庫，不把每個
 
 > 評估 `EvoScientist/EvoScientist`（Apache-2.0，2026-12-01 main `01eac07`，只讀說明文件與部分程式，未實際執行）：它以「人在環上」讓多 agent 自主規劃、寫程式、跑實驗並寫論文，整體架構與本庫人類在環的邊界相反，**不採用**。只取兩個做法並原創重寫：①先定可檢查的驗收清單、由獨立檢查者核對、最多三輪 → `boya` 過關清單；②從使用經驗整理技能修改提案、人批准才生效 → `CONVENTIONS.md` §11 與 `templates/skill-lesson-proposal.md`。
 
+### 2026-12-29 · research-figure、claim-audit · 成果紀錄與交付前查錯
+
+- claim: 新增 `output_record.py`（執行時記下指令、程式與資料雜湊、套件版本，事後可核對）與 `knowledge/deliverable-check.md`（查錯順序、四類結果、對照表）；`research-code`、`experiment-analysis`、`manuscript-review` 指向同一套。借鑑 Claude Science，只借思路。
+- source: [借鑑登記](docs/borrowing/2026-12-29-Claude-Science.md)、`tests/test_output_record.py`、`evals/fixtures/claim-audit-deliverable/`、六個新案例與路由題 35。
+- check: 離線單元測試 110 項（1 項略過）、技能契約、案例結構、隱私檢查；從安裝後的位置用圖表範本 `dot_ci` 與 matplotlib 3.11.2 實畫一張圖，紀錄含 9 個套件與兩個輔助程式，改一個資料值後 `check` 指出該檔。測試材料的錯誤已用腳本重算確認存在；虛構書目實查 Crossref 與 OpenAlex 無相符條目，Semantic Scholar 回 429。
+- result: 不確定。腳本可用；**沒有**請模型實際照順序表查過測試材料，不證明查錯抓得準。R 只能靠 `--session-info` 附環境資訊，未實跑 R；Windows 未測。遮蔽密碼靠規則，不保證抓到所有寫法。
+- next: 用沒看過答案的模型跑 `claim-audit-deliverable-*` 三個案例，逐項人工判讀。已隨 2.9.0 發布。
+
 ### 2026-12-02 · boya · 過關清單與獨立核對
 
 - claim: 過關產物應按使用者確認過的清單逐條核對，並由只讀的獨立檢查判定，避免「我做完了」式自我回報；清單不得代替研究判斷。

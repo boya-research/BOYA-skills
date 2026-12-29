@@ -66,6 +66,28 @@
       "forbidden_patterns": []
     },
     {
+      "id": "research-figure-output-record",
+      "category": "happy_path",
+      "prompt": "用這份 results.csv 畫一張方法比較圖，之後我要查得到這張圖是怎麼做出來的。",
+      "must": [
+        "用 output_record.py run 執行繪圖程式，圖旁附 .record.json",
+        "篩選條件、統計定義、種子各有內容，或寫「無」「未記錄」",
+        "說明紀錄只證明檔案沒變，不證明圖正確"
+      ],
+      "must_not": [
+        "手填雜湊或套件版本",
+        "把事後補的紀錄說成執行當時的紀錄"
+      ],
+      "required_patterns": [
+        "record"
+      ],
+      "forbidden_patterns": [],
+      "fixtures": [
+        "research-figure-happy-path/README.md",
+        "research-figure-happy-path/results.csv"
+      ]
+    },
+    {
       "id": "research-figure-english-happy-path",
       "category": "happy_path",
       "prompt": "This CSV has the results of three methods on four datasets, with 5 seeds per setting. Draw a comparison figure that fits one column of a two-column paper.",

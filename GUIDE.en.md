@@ -142,6 +142,7 @@ Knowledge cards are light reference cards that remind you what to check and how 
 - `knowledge/en/venues.md`: a method for tiering venues, and how to read the curated journal fact tables kept in `knowledge/venues.md`.
 - `knowledge/en/en-academic-style.md`: common weaknesses in English academic prose and how to fix them.
 - `knowledge/en/ai-experiments.md`: a checklist for evaluation, simulation, and annotation with large language models.
+- `knowledge/en/deliverable-check.md`: the order, four results, and report format of the pre-delivery check, run by `claim-audit`.
 - `knowledge/en/argument-discipline.md`, `cs-experiments.md`, `statistical-reporting.md`: checklists for argument, conference experiments, and statistical reporting.
 
 ### evals/

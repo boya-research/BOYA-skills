@@ -16,6 +16,7 @@ KNOWLEDGE_EN = {
     "ai-experiments.md",
     "argument-discipline.md",
     "cs-experiments.md",
+    "deliverable-check.md",
     "en-academic-style.md",
     "ml-conference-style.md",
     "output-glossary.md",
@@ -41,6 +42,10 @@ GLOSSARY_LABELS = (
     "Exploratory",
     "Your judgment",
     "Discarded",
+    "Error found",
+    "Cannot confirm",
+    "Checked, no error found",
+    "Not checked",
 )
 
 

@@ -179,6 +179,7 @@ manuscript-review
 - `knowledge/venues.md`：選刊方法與帶來源、查證日期的策展期刊事實表；它不是即時完整資料庫，待補／待複查項承重前仍須回官網。
 - `knowledge/zh-academic-style.md`：中文學術寫作常見問題與修法。
 - `knowledge/ai-experiments.md`：用大型語言模型做評測、模擬、標註時的檢查卡（模型設定、失敗處理、模型當標註員、可能看過答案、費用額度、常見誤讀）。
+- `knowledge/deliverable-check.md`：交付前查錯的順序、四類結果與報告格式，由 `claim-audit` 執行。
 - `knowledge/en/`：上述知識卡的英文版、英文學術寫作症狀卡（`en-academic-style.md`）與英文固定標記對照（`output-glossary.md`）。期刊事實表只留 `knowledge/venues.md` 一份，英文卡說明怎麼讀。
 
 ### evals/

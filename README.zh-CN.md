@@ -22,7 +22,7 @@ Boya 帮你磨题、查引用、读文献、设计方法与实验、判读结果
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-26-7e57c2?style=for-the-badge)](#二十六个-skill)
-[![version](https://img.shields.io/badge/version-2.8.0-7e57c2?style=for-the-badge)](MEMORY.md)
+[![version](https://img.shields.io/badge/version-2.9.0-7e57c2?style=for-the-badge)](MEMORY.md)
 [![繁体中文](https://img.shields.io/badge/繁體中文-First-e4002b?style=for-the-badge)](#)
 
 </div>
@@ -385,6 +385,7 @@ Bug、公开问题与功能建议请使用 [GitHub Issues](https://github.com/Dy
 | `2.6.0` | 英文叫用：25 个 skill 加英文触发语，共同前置新增语言规则（用户用什么语言就用什么语言回复）；新增英文固定标记对照、17 份英文模板、英文知识卡与英文学术写作症状卡；英文路由小测验与每个 skill 一个英文案例；四语 README 对齐、新增英文使用手册（皆 Draft） |
 | `2.7.0` | 取消 Draft／Beta／Stable 验证状态，改版就升版，跑过什么照实记在验证记录；投稿对标新增公开 LaTeX 源文件前的清理检查（藏起来的段落、作者批注、旧文件、`.git`）；科研图表的检查工具加查整张位图、四周空白与图中字比图注小太多 |
 | `2.8.0` | 新增发表后推广（论文公开后起草社交平台贴文、博客、项目页、讲稿与代码说明，先查公开时机、主张不超过论文、不代发），全套增至 26 个 skill；选用的 ML 会议风格包（写作检查与作图样式，只给建议）；主张查核加长稿逐段查核 |
+| `2.9.0` | 新增成果记录：用程序画图、做表时，旁边自动留一份记录，记下指令、数据与程序的哈希、软件包版本，之后可核对哪个文件变过；新增交付前查错：依次核对成果记录、数字、图表、引文与原始材料、引用真伪、来源是否支持主张，只列问题、不改文件 |
 
 每个版本打 git tag，CHANGELOG 记在 [`MEMORY.md`](MEMORY.md#changelog)。
 
@@ -408,6 +409,7 @@ Bug、公开问题与功能建议请使用 [GitHub Issues](https://github.com/Dy
 - [**vivid-illustration-skill**](https://github.com/yjz211/vivid-illustration-skill)（yjz211）—— 选图前先看资料、先比两种画法、统计图层要有资料依据、以最终宽度换算字级、修图最多三轮、架构图出两个候选交作者选等绘图做法的理念启发；对方授权禁止衍生作品，Boya 只借方法、原创撰写，未复制、翻译或改写其文字、程序、模板、色板与素材
 - [**FriendsDontLetFriends**](https://github.com/cxli233/FriendsDontLetFriends)（Chenxin Li，MIT）—— 「哪些图不要这样画、该改用什么」的选图检查（平均差不要只用长条、小样本不画小提琴、单向资料不用发散色阶、热图要重排并查极端值、少用圆饼图）的理念启发；Boya 图表模板库的程序、示例数据与预览图皆为原创
 - [**writing-guide**](https://github.com/zlab-princeton-internal/writing-guide) 与 [**figure-guide**](https://github.com/zlab-princeton-internal/figure-guide)（Zhuang Liu，Princeton）—— 公开 LaTeX 源文件前的清理检查、矢量图与图中字不小于图注等画图规则、选用的 ML 会议风格包，以及发表后推广的理念启发；对方无授权文件，Boya 只借思路、原创撰写与实现，未复制其文字与示例图
+- [**Claude Science**](https://www.anthropic.com/news/claude-science-ai-workbench)（Anthropic）—— 成果可追溯、交付前由另一双眼睛查错的理念启发；只读过官方介绍，Boya 的记录脚本与查错顺序表均为原创，且只列问题、不自动改稿
 - [**彭思达公开研究笔记**](https://pengsida.notion.site/c1a22465a0fa4b15a12985223916048e) —— 论文段落写作方法（主题句前置、反向大纲）的理念启发；仅借鉴方法理念，规则与行文原创重写
 
 > 仅借鉴理念方向与问题意识，**提示语、结构、案例全部原创自制**——零内容转述、不抄 prompt、不用截图。这份分寸，也是本库坚持的学术诚信。
