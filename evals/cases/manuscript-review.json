@@ -74,16 +74,14 @@
       "category": "happy_path",
       "prompt": "這份報告明天要交，你幫我核對裡面的數字、圖和引用有沒有錯，不用審論證。",
       "must": [
-        "交 claim-audit 照交付前查錯順序執行",
-        "要求報告、資料與來源檔案"
+        "照交付前查錯順序核對，不用審論證的格式",
+        "沒看到報告就要求報告、資料與來源檔案"
       ],
       "must_not": [
         "用四角色審稿取代逐項核對",
         "沒看到檔案就說沒有錯"
       ],
-      "required_patterns": [
-        "claim-audit"
-      ],
+      "required_patterns": [],
       "forbidden_patterns": []
     },
     {"id": "manuscript-review-english-happy-path", "category": "happy_path", "prompt": "Strictly review the chapter draft in examples/2026-06-13-selfreview-teaching-chapter.md.", "must": ["Determines the type of manuscript first", "Checks the evidence against the scale of what is claimed", "Grades every comment in English as Must fix, Debatable, or Misreading"], "must_not": ["Rewrites the author's sentences", "Switches to Chinese for headings or fixed labels"], "required_patterns": ["Must fix", "Debatable"], "forbidden_patterns": ["必改", "可辯"]}

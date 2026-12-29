@@ -22,7 +22,7 @@ Boya はテーマの絞り込み、引用確認、文献読解、方法と実験
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-26-7e57c2?style=for-the-badge)](#-26-個の-skill)
-[![version](https://img.shields.io/badge/version-2.9.0-7e57c2?style=for-the-badge)](MEMORY.md)
+[![version](https://img.shields.io/badge/version-2.9.1-7e57c2?style=for-the-badge)](MEMORY.md)
 [![日本語](https://img.shields.io/badge/日本語-Aligned-e4002b?style=for-the-badge)](#)
 
 </div>
@@ -352,6 +352,7 @@ cp -r BOYA-skills/skills/* .claude/skills/
 | `2.7.0` | Draft／Beta／Stable の検証状態を廃止し、改訂したらそのままバージョンを上げ、実行した内容は検証記録にありのまま記録。投稿先との照合に、LaTeX ソース公開前の整理チェック（隠した段落、著者メモ、古いファイル、`.git`）を追加。研究図表のチェックツールに、図全体のラスター画像、周囲の余白過多、図中の文字がキャプションよりかなり小さい場合の検出を追加 |
 | `2.8.0` | 発表後の広報を追加（論文の公開後に SNS 投稿、ブログ、プロジェクトページ、台本、コードの README の草稿を作る。公開時期を先に確認し、論文より強く主張せず、代わりに投稿しない）。全体で 26 個の skill に。任意の ML 学会スタイルパック（執筆チェックと作図スタイル、提案のみ）。主張の照合に長い原稿の段落ごとの照合を追加 |
 | `2.9.0` | 成果記録を追加：プログラムで図や表を作ると、コマンド、データとコードのハッシュ、パッケージのバージョンを記した記録が横に残り、後でどのファイルが変わったかを確認できる。提出前チェックを追加：成果記録、数値、図表、引用文と一次資料、文献の実在、出典が主張を支えるかを順に確認する。問題を挙げるだけで、ファイルは変更しない |
+| `2.9.1` | 提出前チェックを 2 つのモデルで実際に試した後の修正：チェックの回は一覧だけを渡す、割合は計算式を書いて初めて確認済みとする、検索キャッシュを研究フォルダーに書かない、プログラムで表を作るときは成果記録を残し、利用者が貼ったパスワードを繰り返さない |
 
 各バージョンに git tag を付け、CHANGELOG は [`MEMORY.md`](MEMORY.md#changelog) に記録します。
 

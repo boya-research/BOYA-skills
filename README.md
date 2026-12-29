@@ -22,7 +22,7 @@ Boya 幫你磨題、查引用、讀文獻、設計方法與實驗、判讀結果
 [![Forks](https://img.shields.io/github/forks/DylanChiang-Dev/BOYA-skills?style=for-the-badge&logo=github&color=42a5f5)](https://github.com/DylanChiang-Dev/BOYA-skills/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-4caf50?style=for-the-badge)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-26-7e57c2?style=for-the-badge)](#二十六個-skill)
-[![version](https://img.shields.io/badge/version-2.9.0-7e57c2?style=for-the-badge)](MEMORY.md)
+[![version](https://img.shields.io/badge/version-2.9.1-7e57c2?style=for-the-badge)](MEMORY.md)
 [![繁體中文](https://img.shields.io/badge/繁體中文-First-e4002b?style=for-the-badge)](#)
 
 </div>
@@ -315,6 +315,7 @@ Bug、公開問題與功能建議請使用 [GitHub Issues](https://github.com/Dy
 | `2.7.0` | 取消 Draft／Beta／Stable 驗證狀態，改版就升版，跑過什麼照實記在驗證紀錄；投稿對標新增公開 LaTeX 原始檔前清理檢查（藏起來的段落、作者批註、舊檔、`.git`）；科研圖表的檢查工具加查整張點陣圖、四周空白與圖中字比圖說小太多 |
 | `2.8.0` | 新增發表後推廣（論文公開後起草社群貼文、部落格、專案頁、講稿與程式說明，先查公開時機、主張不超過論文、不代發），全套增至 26 個 skill；選用的 ML 會議風格包（寫作檢查與作圖樣式，只給建議）；主張查核加長稿逐段查核 |
 | `2.9.0` | 新增成果紀錄：用程式畫圖、做表時，旁邊自動留一份紀錄，記下指令、資料與程式的雜湊、套件版本，之後可核對哪個檔案變過；新增交付前查錯：依序核對成果紀錄、數字、圖表、引文與原始材料、引用真偽、來源是否支持主張，只列問題、不改檔案 |
+| `2.9.1` | 用兩個模型實跑交付前查錯後的修正：查錯一輪只交清單、百分比要寫出算式才算核對、查詢快取不再寫進研究資料夾、跑程式做表時會自動留成果紀錄且不重複使用者貼出的密碼 |
 
 每個版本打 git tag，CHANGELOG 記在 [`MEMORY.md`](MEMORY.md#changelog)。
 

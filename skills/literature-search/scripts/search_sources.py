@@ -10,6 +10,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -233,7 +234,8 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, required=True, help="search strategy JSON")
     parser.add_argument("--output", type=Path, required=True, help="candidate evidence JSON")
-    parser.add_argument("--cache-dir", type=Path, default=Path(".boya-cache/literature-search"))
+    parser.add_argument("--cache-dir", type=Path, default=Path(tempfile.gettempdir()) / "boya-cache" / "literature-search",
+                        help="查詢快取，預設放系統暫存資料夾，不寫進研究資料夾")
     parser.add_argument("--sources", nargs="+", choices=DEFAULT_SOURCES, default=list(DEFAULT_SOURCES))
     parser.add_argument("--timeout", type=float, default=20.0)
     parser.add_argument("--retries", type=int, default=2)

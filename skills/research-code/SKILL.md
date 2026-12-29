@@ -1,6 +1,6 @@
 ---
 name: research-code
-description: 在既有研究程式專案中實作方法、重現基線、除錯與優化訓練。當使用者說「幫我實作這個模組」「復現這篇論文」「訓練報錯了」「訓練太慢」時使用。不改評估與資料切分，絕不編造執行結果，沒跑就說沒跑。 English — Implements methods, reproduces baselines, debugs, and speeds up training inside an existing research codebase. Use when the user says "implement this module", "reproduce this paper", "my training throws an error", "training is too slow". Does not change evaluation or data splits, and never fabricates run results.
+description: 在既有研究程式專案中實作方法、重現基線、除錯與優化訓練，或跑程式產出論文的表與數據並留下成果紀錄。當使用者說「幫我實作這個模組」「復現這篇論文」「訓練報錯了」「訓練太慢」「跑這支程式做出表 2」「之後要查得到這張表怎麼做的」時使用。不改評估與資料切分，絕不編造執行結果，沒跑就說沒跑。 English — Implements methods, reproduces baselines, debugs, and speeds up training inside an existing research codebase, or runs a program to produce a paper's tables and data with an output record. Use when the user says "implement this module", "reproduce this paper", "my training throws an error", "training is too slow", "run this script to make Table 2", "I need to trace how this table was made". Does not change evaluation or data splits, and never fabricates run results.
 ---
 
 # 研究程式與訓練
@@ -52,7 +52,7 @@ description: 在既有研究程式專案中實作方法、重現基線、除錯�
 
 ### 第 6 步：交接
 
-交付改動的檔案清單、執行指令、參數、種子、版本、輸出路徑與目前狀態；產出論文要用的表、圖或數據檔時，用 [output_record.py](../research-figure/scripts/output_record.py) 的 `run` 執行，附上 `.record.json`（用法見 `research-figure` 第 5 步）；密碼與金鑰從環境變數讀，不寫進指令。正式實驗的紀錄與判讀交 `experiment-analysis`。實驗節奏（先跑基線、一次只改一個變數、失敗也算次數）照 [knowledge/cs-experiments.md](../../knowledge/cs-experiments.md)。
+交付改動的檔案清單、執行指令、參數、種子、版本、輸出路徑與目前狀態；產出論文要用的表、圖或數據檔時，用 [output_record.py](../research-figure/scripts/output_record.py) 的 `run` 執行，附上 `.record.json`（用法見 `research-figure` 第 5 步）；密碼與金鑰從環境變數讀，不寫進指令；使用者貼出的密碼不在回覆或檔案裡重複，示範一律寫 `<你的密碼>`，並提醒他更換。正式實驗的紀錄與判讀交 `experiment-analysis`。實驗節奏（先跑基線、一次只改一個變數、失敗也算次數）照 [knowledge/cs-experiments.md](../../knowledge/cs-experiments.md)。
 
 ### 第 7 步（選用）：有預算的探索迭代
 
